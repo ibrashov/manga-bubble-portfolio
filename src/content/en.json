@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "about": [
+      { "label": "Public name and introduction", "id": "CNT-01" },
+      { "label": "Biography", "id": "CNT-02" },
+      { "label": "Profile photograph or illustration", "id": "CNT-03" }
+    ],
+    "skills": [{ "label": "Technical skills", "id": "CNT-08" }],
+    "education": [
+      { "label": "KBTU education", "id": "CNT-04" },
+      { "label": "University major", "id": "CNT-05" },
+      { "label": "Previous high school", "id": "CNT-06" },
+      { "label": "Coursework and learning portfolio", "id": "CNT-07" }
+    ],
+    "achievements": [{ "label": "Selected achievements", "id": "CNT-10" }],
+    "activities": [
+      { "label": "Hobbies", "id": "CNT-11" },
+      { "label": "Extracurricular activities", "id": "CNT-12" }
+    ],
+    "future": [
+      { "label": "Study plans", "id": "CNT-13" },
+      { "label": "Career plans", "id": "CNT-14" }
+    ],
+    "contact": [{ "label": "Professional links", "id": "CNT-15" }]
+  },
+  "projects": {
+    "PRJ-01": "AI Clip Finder",
+    "PRJ-02": "Study Materials Exchange",
+    "PRJ-03": "Smart Campus Booking System",
+    "PRJ-04": "OCR Project",
+    "PRJ-05": "CNN vs MLP classification experiment",
+    "PRJ-06": "RNN and LSTM learning project"
+  },
+  "projectFields": ["Problem", "Proposed description", "Personal contribution", "Technologies", "Results", "Supporting media", "Repository link"],
+  "privacy": [
+    "This draft describes the intended portfolio. The local prototype has no accounts or contact form. Professional contact options are pending owner approval.",
+    "Hosting providers and linked services may process technical or contact information. Hosting practices and external services will be reviewed before the final privacy statement is approved."
+  ]
+}

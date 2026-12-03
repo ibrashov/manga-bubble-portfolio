@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #222;
+  background: #fff;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.container {
+  width: min(100% - 2rem, 66rem);
+  margin-inline: auto;
+}
+
+a {
+  color: #263851;
+  text-underline-offset: 0.17em;
+}
+
+:focus-visible {
+  outline: 3px solid #173f75;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  inset: 0 auto auto 1rem;
+  padding: 0.75rem;
+  background: #fff;
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: none;
+  z-index: 1;
+}
+
+.site-header,
+.site-footer {
+  background: #f6f6f6;
+  border-block: 1px solid #ddd;
+}
+
+.site-header .container,
+.site-footer .container {
+  padding-block: 0.75rem;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.main-nav,
+.bubble-hub {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav,
+.site-footer .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.875rem;
+}
+
+.main-nav a,
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+[aria-current="page"] {
+  font-weight: 700;
+}
+
+main {
+  padding-block: 1.5rem 2rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  margin-block: 0 0.65rem;
+}
+
+.bubble-hub {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-width: 26rem;
+  margin: 1.5rem auto 0;
+  justify-items: center;
+  align-items: center;
+}
+
+.bubble-hub li {
+  width: min(100%, 7.5rem);
+}
+
+.bubble-hub .profile {
+  grid-column: 1 / -1;
+  width: min(100%, 11rem);
+}
+
+.bubble {
+  display: grid;
+  place-content: center;
+  min-height: 44px;
+  aspect-ratio: 1;
+  padding: 0.65rem;
+  border: 1px solid #777;
+  border-radius: 50%;
+  background: #f6f6f6;
+  text-align: center;
+}
+
+.bubble:hover {
+  background: #ebebeb;
+}
+
+.profile span {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+}
+
+.project-list li,
+.fields > div {
+  border: 1px solid #ddd;
+  padding: 0.875rem;
+}
+
+.project-list h2 {
+  font-size: 1.125rem;
+}
+
+.project-list p {
+  margin: 0;
+}
+
+.fields {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 42rem;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .bubble-hub {
+    max-width: 47rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-areas:
+      ". projects skills education ."
+      "achievements profile profile profile activities"
+      ". future . contact .";
+  }
+
+  .bubble-hub .profile { grid-area: profile; }
+  .bubble-projects { grid-area: projects; }
+  .bubble-skills { grid-area: skills; }
+  .bubble-education { grid-area: education; }
+  .bubble-achievements { grid-area: achievements; }
+  .bubble-activities { grid-area: activities; }
+  .bubble-future { grid-area: future; }
+  .bubble-contact { grid-area: contact; }
+}

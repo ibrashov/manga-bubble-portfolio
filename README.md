@@ -2,7 +2,20 @@
 
 An interactive manga-inspired personal portfolio for KBTU Software Engineering TSIS #01, Vibe-Coded Personal Website. The planned experience uses bubble navigation with Kazakh, Russian and English content.
 
-Step 01 defines the planning baseline. Step 02 prepared the content and privacy drafts. Step 03 proposes the design for review. Website implementation and teacher review are pending.
+Step 04 provides the local functional prototype v0.1.0. It uses static links and draft English content. Teacher review and publication approval are pending.
+
+## Run the prototype
+
+Use Node.js 22 or later and Python 3. No package installation is needed. From the repository root in PowerShell:
+
+```powershell
+npm.cmd run build
+python -m http.server 4173 --bind 127.0.0.1 --directory dist
+```
+
+Open [the local preview](http://127.0.0.1:4173/en/). Rebuild after editing content or styles. The build writes static HTML and CSS to `dist/`. The prototype contains development placeholders and is intended for local review.
+
+- [Prototype implementation](docs/04-prototype/implementation-summary.md), [requirements status](docs/04-prototype/requirements-status.md), and [verification](docs/04-prototype/baseline-verification.md)
 
 - [Project scope](docs/01-requirements/project-scope.md)
 - [Functional requirements](docs/01-requirements/functional-requirements.md) and [quality targets](docs/01-requirements/non-functional-requirements.md)

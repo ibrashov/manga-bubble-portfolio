@@ -3,8 +3,13 @@
 - [Step 01 planning prompt](01-planning-prompt.md)
 - [Step 02 content, privacy and ethics prompt](02-content-prompt.md)
 - [Step 03 software design, architecture and UML prompt](03-design-prompt.md)
+- [Step 04 initial functional prototype prompt](04-initial-prototype-prompt.md)
 
 The files preserve the original requests. The [Step 03 experiment protocol](../03-design/design-experiment-plan.md) sets the comparison conditions and weights. The planned experiments below have no results yet.
+
+## Step 04 AI-use record
+
+On 2026-12-03, Codex generated the initial functional prototype from the saved prompt and the requirements and design baseline. The resulting source is in `src/` and `scripts/`. The [implementation summary](../04-prototype/implementation-summary.md) records the scope and decisions. The [verification record](../04-prototype/baseline-verification.md) records the checks and limitations.
 
 | Candidate | Planned role | Status |
 | --- | --- | --- |
