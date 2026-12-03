@@ -1,0 +1,31 @@
+stateDiagram-v2
+    [*] --> Idle
+    Idle --> Hover : pointer enters
+    Hover --> Idle : pointer leaves
+    Idle --> Focus : keyboard enters
+    Hover --> Focus : keyboard focus
+    Focus --> Idle : focus leaves
+    Idle --> Selected : activate
+    Hover --> Selected : activate
+    Focus --> Selected : activate
+    Idle --> Dragging : optional deliberate drag
+    Hover --> Dragging : optional deliberate drag
+    Dragging --> Idle : release or cancel
+    Selected --> Expanding : motion permitted
+    Selected --> Expanded : reduced motion or narrow layout
+    Expanding --> Expanded : completion or motion disabled
+    Expanded --> Navigating : activate detail link
+    Navigating --> Idle : new Home document
+    Navigating --> Expanded : navigation canceled
+    Expanding --> Collapsing : close or replace
+    Expanded --> Collapsing : close or replace
+    Collapsing --> Idle : dismissal complete
+    Collapsing --> Selected : pending replacement
+    state "Reduced motion preference" as ReducedMotion {
+        [*] --> SystemDefault
+        SystemDefault --> MotionDisabled : preference requests less motion
+        MotionDisabled --> SystemDefault : preference cleared
+    }
+    note right of ReducedMotion
+        Independent setting. Skip animation and stop continuous drift.
+    end note

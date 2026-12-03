@@ -1,0 +1,26 @@
+flowchart TD
+    root["Root language entry"] --> home
+    home["Home · /{locale}/"]
+    about["About Me · /{locale}/about/"]
+    projects["Projects · /{locale}/projects/"]
+    project["Project detail · /{locale}/projects/{slug}/"]
+    skills["Skills · /{locale}/skills/"]
+    education["Education and Coursework · /{locale}/education/"]
+    achievements["Achievements · /{locale}/achievements/"]
+    activities["Hobbies and Extracurricular Activities · /{locale}/activities/"]
+    future["Future Plans · /{locale}/future/"]
+    contact["Contact · /{locale}/contact/"]
+    privacy["Privacy · /{locale}/privacy/"]
+    home <--> about
+    home <--> projects
+    home <--> skills
+    home <--> education
+    home <--> achievements
+    home <--> activities
+    home <--> future
+    home <--> contact
+    home <--> privacy
+    projects <--> project
+    project --> home
+    contact --> privacy
+    locale["Language selector on every page"] -.-> same["Same route and project ID in chosen locale"]
