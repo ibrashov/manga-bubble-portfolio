@@ -43,4 +43,9 @@ await writePage('', `<!doctype html>
 const assets = new URL('assets/', output);
 await mkdir(assets, { recursive: true });
 await copyFile(new URL('../src/styles/site.css', import.meta.url), new URL('site.css', assets));
+const images = new URL('images/', assets);
+await mkdir(images, { recursive: true });
+for (const name of ['manga-campus-desktop.webp', 'manga-campus-mobile.webp']) {
+  await copyFile(new URL(`../src/assets/images/${name}`, import.meta.url), new URL(name, images));
+}
 console.log(`Built ${activeLocales.length * (pages.length + 1) + 1} static HTML files in dist/.`);

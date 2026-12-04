@@ -39,3 +39,7 @@ Preserved the [independent Antigravity evaluation](05-experiments/comparison/com
 Merged the tagged Impeccable commit into main with both parents preserved. Resolved the development-log conflict by retaining both histories. Node syntax checks and `npm.cmd run build` passed. The separate build from the Impeccable tag produced matching HTML and CSS after line-ending normalization. Local HTTP checks passed for 12 routes and their internal links, and the unknown route returned 404.
 
 Headless Edge verified all eight bubble destinations, Home links, the six Projects entries, project detail reload and return, and keyboard focus. All 11 English pages passed the horizontal-overflow check at 320, 375, 768 and 1440 CSS pixels. Bubble targets measured at least 44 × 44 CSS pixels and did not overlap at those widths. Home and Projects produced eight identical PNG comparisons against the tagged Impeccable build. Performance and hosting remain unverified.
+
+## 2026-12-04 — Step 06B original manga background integration
+
+Integrated the owner-selected ChatGPT Image Generation illustration, retained the original PNG and added desktop and mobile WebPs. Preserved the Impeccable bubble hierarchy and adjusted Projects emphasis and Achievements label spacing. The build, route checks and five viewport checks passed in local Edge. See the [capture and verification record](06-visual-design/verification.md). Changes are pending owner review.

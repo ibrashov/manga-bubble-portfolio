@@ -6,7 +6,7 @@ Potential assets are placeholders for later sourcing. Record the original source
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AST-01 | Profile photograph | Owner-supplied candidate TBD | Owner and photographer TBD | Photographer permission and subject consent pending | TBD, review crop and metadata | Profile bubble and About Me | Pending |
 | AST-02 | Original manga-style profile illustration | Original commission, owner work or later AI candidate, TBD | Artist or generating owner TBD | Permission or tool terms pending | TBD | Alternative profile image | Pending |
-| AST-03 | Manga-inspired backgrounds | Original or licensed source TBD | Creator TBD | License pending | TBD | Illustrated campus or sky backdrop | Pending |
+| AST-03 | Manga campus and Almaty-inspired skyline | [Step 06B provenance](../06-visual-design/asset-provenance.md) | ChatGPT Image Generation, selected by the site owner | Owner approved homepage use | Original preserved and two WebP derivatives | Homepage backdrop | Approved for homepage integration |
 | AST-04 | Halftone textures | Original or licensed source TBD | Creator TBD | License pending | TBD | Surface textures | Pending |
 | AST-05 | Bubble icons | Original or licensed icon set TBD | Creator TBD | License pending | TBD | Identify bubble topics | Pending |
 | AST-06 | Project screenshots | Owner or team project evidence TBD | Project creator or team TBD | Team and rights-holder clearance pending | TBD, sanitize and check metadata | Project detail pages | Pending |

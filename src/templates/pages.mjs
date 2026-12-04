@@ -1,5 +1,5 @@
 import { exampleProject, pages, routeUrl } from '../navigation/routes.mjs';
-import { campusScene, sectionIcon } from './manga-art.mjs';
+import { sectionIcon } from './manga-art.mjs';
 
 export function escapeHtml(value) {
   return value.replace(/[&<>"']/g, (character) => ({
@@ -30,8 +30,7 @@ export function renderPage({ locale, page, strings, content }) {
   function pageBody() {
     switch (page.id) {
       case 'home':
-        return `${campusScene}
-      <nav aria-label="${t('nav.bubbles')}">
+        return `<nav aria-label="${t('nav.bubbles')}">
         <ul class="bubble-hub">
           <li class="profile"><a class="bubble" href="${url('about/')}">
             <span class="portrait-frame">${sectionIcon('about')}</span>
@@ -70,6 +69,7 @@ export function renderPage({ locale, page, strings, content }) {
     <meta name="robots" content="noindex">
     <title>${title} | ${t('site.title')}</title>
     <link rel="stylesheet" href="/assets/site.css">
+    <link rel="icon" href="data:,">
   </head>
   <body class="${page.id === 'home' ? 'home-page' : 'inner-page'}">
     <a class="skip-link" href="#main">${t('nav.skip')}</a>

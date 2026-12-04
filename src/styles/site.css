@@ -135,16 +135,7 @@ h1, h2 {
   align-items: center;
   min-height: calc(100svh - 70px);
   padding: 24px 16px;
-  background: linear-gradient(156deg, #c2b9e9, #e1dcf9 60%, #f6e6f5);
-}
-
-.campus-art {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -1;
-  pointer-events: none;
+  background: #dfd5f6 url("images/manga-campus-desktop.webp") center 56% / cover no-repeat;
 }
 
 .bubble-hub {
@@ -235,6 +226,16 @@ h1, h2 {
 .bubble-contact .bubble { --tint: #f1d2eb; }
 .bubble-education .bubble, .bubble-skills .bubble { --tint: #cdd2f7; }
 
+@media (max-width: 45.99rem) {
+  .manga-scene { background-image: url("images/manga-campus-mobile.webp"); background-position: 37% center; }
+}
+
+@media (max-width: 62rem) {
+  .bubble-hub .bubble-projects { width: min(100%, 8.8rem); }
+  .bubble-projects .bubble { font-size: 1.25rem; }
+  .bubble-achievements .bubble { font-size: 0.95rem; }
+}
+
 .project-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
@@ -304,7 +305,7 @@ dd {
   .bubble-skills { --x: 24%; --y: 10%; --size: 12%; }
   .bubble-education { --x: 67%; --y: 91%; --size: 14%; }
   .bubble-achievements { --x: 23%; --y: 37%; --size: 14%; }
-  .bubble-achievements .bubble { font-size: clamp(1rem, 1.45vw, 1.3rem); }
+  .bubble-achievements .bubble { font-size: clamp(1rem, 1.35vw, 1.2rem); }
   .bubble-activities { --x: 24%; --y: 74%; --size: 12%; }
   .bubble-future { --x: 83%; --y: 69%; --size: 13%; }
   .bubble-contact { --x: 42%; --y: 90%; --size: 10%; }
