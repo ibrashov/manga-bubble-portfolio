@@ -230,10 +230,15 @@ h1, h2 {
   .manga-scene { background-image: url("images/manga-campus-mobile.webp"); background-position: 37% center; }
 }
 
-@media (max-width: 62rem) {
+@media (max-width: 45.99rem) {
   .bubble-hub .bubble-projects { width: min(100%, 8.8rem); }
   .bubble-projects .bubble { font-size: 1.25rem; }
   .bubble-achievements .bubble { font-size: 0.95rem; }
+}
+
+@media (min-width: 46rem) and (max-width: 62rem) {
+  .bubble-projects .bubble { font-size: 1.35rem; }
+  .bubble-achievements .bubble { font-size: 0.92rem; }
 }
 
 .project-list {
@@ -272,24 +277,14 @@ dd {
   margin: 0;
 }
 
-@media (min-width: 46rem) and (max-width: 62rem) {
-  .manga-scene { min-height: calc(100svh - 138px); }
-  .bubble-hub {
-    max-width: 42rem;
-    grid-template-columns: repeat(8, minmax(0, 1fr));
-    gap: 1rem;
-  }
-  .bubble-hub li { grid-column: span 2; }
-  .bubble-hub .bubble-activities { grid-column: 2 / span 2; }
-}
-
-@media (min-width: 62.01rem) {
+@media (min-width: 46rem) {
+  .manga-scene { min-height: calc(100svh - 110px); }
   .bubble-hub {
     display: block;
     position: relative;
     width: min(100%, 76rem);
     max-width: none;
-    aspect-ratio: 1200 / 690;
+    aspect-ratio: 4 / 4.2;
   }
   .bubble-hub li,
   .bubble-hub .profile {
@@ -298,6 +293,21 @@ dd {
     top: var(--y);
     width: var(--size);
     transform: translate(-50%, -50%);
+  }
+  .bubble-hub .profile { --x: 50%; --y: 44%; --size: 36%; }
+  .bubble-projects { --x: 78%; --y: 26%; --size: 20%; }
+  .bubble-skills { --x: 23%; --y: 15%; --size: 16%; }
+  .bubble-education { --x: 73%; --y: 82%; --size: 17%; }
+  .bubble-achievements { --x: 20%; --y: 44%; --size: 17%; }
+  .bubble-activities { --x: 22%; --y: 77%; --size: 16%; }
+  .bubble-future { --x: 82%; --y: 57%; --size: 17%; }
+  .bubble-contact { --x: 45%; --y: 86%; --size: 15%; }
+}
+
+@media (min-width: 62.01rem) {
+  .manga-scene { min-height: calc(100svh - 70px); }
+  .bubble-hub {
+    aspect-ratio: 1200 / 690;
   }
   .bubble-hub .profile { --x: 48%; --y: 48%; --size: 33%; }
   .bubble-projects { --x: 76%; --y: 37%; --size: 19%; }

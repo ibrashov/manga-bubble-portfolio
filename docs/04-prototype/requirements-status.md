@@ -2,7 +2,7 @@
 
 Statuses apply to v0.1.0. Product acceptance and teacher review are pending.
 
-The [Step 07 requirements status](../07-bubble-expansion/implementation-summary.md#requirements-status) records subsequent preview, collapse and navigation work.
+The [Step 07 requirements status](../07-bubble-expansion/implementation-summary.md#requirements-status) records subsequent preview, collapse and navigation work. The [Step 08 trace](../08-bubble-physics/requirements-change.md) and [Step 08B in-place expansion architecture](../08-bubble-physics/in-place-expansion.md) record native 8-body physics and seamless in-place bubble expansion without duplication.
 
 | Requirements | Status | Prototype evidence or remaining work |
 | --- | --- | --- |

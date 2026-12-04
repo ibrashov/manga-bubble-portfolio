@@ -1,0 +1,21 @@
+.motion-control {
+  position: absolute;
+  inset: .5rem 1rem auto auto;
+  z-index: 8;
+  min-height: 44px;
+  padding: .4rem 1rem;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: #fbf3ff;
+  color: var(--ink);
+  box-shadow: inset 0 -2px #d4b3e6;
+  font: italic 700 1rem var(--display);
+  cursor: pointer;
+}
+.motion-control:hover { background: #eddcf7; }
+[data-motion="running"] .bubble,
+[data-draggable="true"] .bubble { cursor: grab; user-select: none; touch-action: none; }
+[data-motion="running"] .bubble:active,
+[data-draggable="true"] .bubble:active,
+.bubble[data-dragging] { cursor: grabbing; }
+.bubble[data-dragging] { box-shadow: inset 0 0 0 4px #fff, 0 12px 24px #4f2a6955; }

@@ -59,7 +59,7 @@ export function renderPage({ locale, page, strings, content }) {
     <meta name="robots" content="noindex">
     <title>${title} | ${t('site.title')}</title>
     <link rel="stylesheet" href="/assets/site.css">
-    ${page.id === 'home' ? '<link rel="stylesheet" href="/assets/bubble-preview.css">\n    <script type="module" src="/assets/bubble-preview.mjs"></script>' : ''}
+    ${page.id === 'home' ? '<link rel="stylesheet" href="/assets/bubble-preview.css">\n    <link rel="stylesheet" href="/assets/bubble-motion.css">\n    <script type="module" src="/assets/bubble-preview.mjs"></script>' : ''}
     <link rel="icon" href="data:,">
   </head>
   <body class="${page.id === 'home' ? 'home-page' : 'inner-page'}">

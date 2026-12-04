@@ -10,6 +10,10 @@
 - [Step 05D design selection prompt](05d-design-selection-prompt.md) and [owner decision](../05-experiments/comparison/final-design-selection.md)
 - [Step 06B background integration prompt](06b-background-integration-prompt.md), [full implementation response](06b-background-integration-response.md) and [image provenance](../06-visual-design/asset-provenance.md)
 - [Step 07 bubble expansion prompt](07-bubble-expansion-prompt.md), [implementation response](07-bubble-expansion-response.md) and [verification](../07-bubble-expansion/verification.md)
+- [Step 08 physics prompt](08-bubble-physics-prompt.md), [implementation response](08-bubble-physics-response.md) and [verification](../08-bubble-physics/verification.md)
+- [Step 08B in-place expansion prompt](08b-in-place-expansion-prompt.md), [Antigravity implementation response](08b-in-place-expansion-response.md), [architecture notes](../08-bubble-physics/in-place-expansion.md) and [updated verification](../08-bubble-physics/verification.md)
+- [Step 08C regression fix prompt](08c-regression-fix-prompt.md), [Antigravity regression response](08c-regression-fix-response.md), [root-cause analysis](../08-bubble-physics/08c-regression-fixes.md) and [Step 08C verification](../08-bubble-physics/08c-verification.md)
+- [Step 08D physics restoration prompt](08d-physics-restoration-prompt.md), [Antigravity response](08d-physics-restoration-response.md), [architecture & outside-click notes](../08-bubble-physics/08d-physics-restoration.md), [environment diagnostics](../08-bubble-physics/08d-environment-diagnostics.md) and [Step 08D verification](../08-bubble-physics/08d-verification.md)
 
 The [Step 03 experiment protocol](../03-design/design-experiment-plan.md) sets the comparison conditions and weights. The Step 05C prompt record provides the available summary.
 
@@ -24,3 +28,7 @@ On 2026-12-03, Codex generated the initial functional prototype from the saved p
 | Hallmark or Uizze | Secondary review and polish candidate, selection TBD | Planned |
 
 Both experiments branched from `v0.1.0-baseline` and used the [visual reference](../references/concept-01.png). The independent scorecard excludes the unverified performance criterion. No secondary polish experiment has run.
+
+## Step 08B AI-use handover record
+
+On 2026-12-04, development transitioned from Codex to **Antigravity** for Step 08B, Step 08C, and Step 08D. Antigravity preserved all existing Codex Step 08 physics work and historical evidence, replaced the rejected separate right-hand preview layout with continuous in-place bubble expansion coupled to the 8-body collision solver, resolved the Step 08C dragging and collapse ghost-bubble regressions, restored decoupled live physics with pointer-validated outside-click dismissal in Step 08D, and verified all criteria across deterministic and live-browser test suites. On 2026-12-04, the owner manually tested Step 08D and accepted Steps 08, 08B, 08C, and 08D under tag `v0.5.0-interactive-physics`.

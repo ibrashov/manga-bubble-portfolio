@@ -30,3 +30,7 @@ Reviewed the official TSIS #01 PDF, pp. 22–23. Task 03 requires a sitemap, des
 | NFR-09 | Static navigation and planned Chrome, Edge, Firefox, Safari, Android Chrome and iOS Safari checks | [Design](navigation-design.md) | AC-10 |
 
 The following remain design proposals. CR-02-01 keeps achievements and activities separate for the seven-category desktop design. Under CR-02-02, previous high school is a required assignment category with owner confirmation and publication approval pending. CR-02-03 and CR-02-04 retain options for the portrait medium and approved project roster. Hosting, content, dependencies and teacher review remain pending.
+
+## Step 08 and Step 08B–08D implementation trace
+
+The owner extended FR-14 to all eight bubbles, including the Profile, and in Step 08B–08D required FR-10, FR-11 and FR-14 previews to expand the selected bubble in place from its live coordinate without duplicate bubbles or left-side grid rearrangement, support outside-click dismissal, and preserve 1-click direct switching. Accepted by the owner at `v0.5.0-interactive-physics`. See [requirements-change.md](../08-bubble-physics/requirements-change.md), [in-place-expansion.md](../08-bubble-physics/in-place-expansion.md), and [08d-physics-restoration.md](../08-bubble-physics/08d-physics-restoration.md). The original design mappings above record the Step 03 proposal.
