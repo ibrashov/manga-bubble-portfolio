@@ -25,3 +25,9 @@ Final design review cross-checked the sitemap, six wireframes, architecture, int
 ## 2026-12-03 — Step 04 initial functional prototype v0.1.0
 
 Built a dependency-free static prototype covering PB-01–PB-03. The homepage has a central profile link and seven static category links. All section routes and one draft project detail are available locally. English is active, and the locale configuration reserves Russian and Kazakh. Saved the original prompt and documented [implementation](04-prototype/implementation-summary.md) and [verification](04-prototype/baseline-verification.md). Teacher review, personal content approval and design experiments remain pending.
+
+## 2026-12-04 — Step 05A Impeccable design experiment
+
+Built a lavender manga-inspired homepage on `experiment/impeccable` from `v0.1.0-baseline`, then adjusted desktop spacing and tablet alignment after inspecting the running site. The local production build, route and reload checks, bubble activation and four viewport checks passed. Saved the [experiment results](05-experiments/impeccable/experiment-summary.md) and [browser evidence](05-experiments/impeccable/verification.md). Owner review is pending.
+
+The owner authorized final preservation as `v0.2.0-impeccable`. Repeated the production and browser checks, preserved the original captures and saved the [complete implementation response](ai-evidence/05a-impeccable-response.md).

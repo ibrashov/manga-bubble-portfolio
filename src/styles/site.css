@@ -1,11 +1,18 @@
+:root {
+  --ink: #251932;
+  --paper: #fcf8ff;
+  --lavender: #dcc7f2;
+  --display: Georgia, "Times New Roman", serif;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  color: #222;
-  background: #fff;
+  color: var(--ink);
+  background: var(--paper);
   font: 1rem/1.5 system-ui, sans-serif;
 }
 
@@ -15,12 +22,12 @@ body {
 }
 
 a {
-  color: #263851;
+  color: #503173;
   text-underline-offset: 0.17em;
 }
 
 :focus-visible {
-  outline: 3px solid #173f75;
+  outline: 3px solid #66319a;
   outline-offset: 3px;
 }
 
@@ -39,8 +46,18 @@ a {
 
 .site-header,
 .site-footer {
-  background: #f6f6f6;
-  border-block: 1px solid #ddd;
+  background: var(--paper);
+  border-block: 1px solid #c9badb;
+}
+
+.site-header { border-bottom: 2px solid var(--ink); }
+.site-header .container {
+  width: min(100% - 2rem, 83rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 1.4rem;
 }
 
 .site-header .container,
@@ -50,8 +67,7 @@ a {
 
 .site-title {
   margin: 0;
-  font-size: 1.125rem;
-  font-weight: 700;
+  font: italic 700 clamp(1.3rem, 2.5vw, 1.85rem)/1.1 var(--display);
 }
 
 .main-nav,
@@ -80,6 +96,20 @@ a {
   font-weight: 700;
 }
 
+.main-nav { column-gap: .2rem; }
+.main-nav a {
+  padding-inline: .55rem;
+  border-radius: .45rem;
+  color: var(--ink);
+  font-size: .9rem;
+  text-decoration: none;
+}
+.main-nav a:hover { text-decoration: underline; }
+.main-nav [aria-current="page"] {
+  background: #ecdaf9;
+  box-shadow: inset 0 -2px #9c73c6;
+}
+
 main {
   padding-block: 1.5rem 2rem;
 }
@@ -89,45 +119,121 @@ h1, h2 {
   margin-block: 0 0.65rem;
 }
 
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.manga-scene {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: calc(100svh - 70px);
+  padding: 24px 16px;
+  background: linear-gradient(156deg, #c2b9e9, #e1dcf9 60%, #f6e6f5);
+}
+
+.campus-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
 .bubble-hub {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.75rem;
-  max-width: 26rem;
-  margin: 1.5rem auto 0;
+  gap: .8rem;
+  max-width: 24rem;
+  margin-inline: auto;
   justify-items: center;
   align-items: center;
 }
 
-.bubble-hub li {
-  width: min(100%, 7.5rem);
-}
-
+.bubble-hub li { width: min(100%, 8.3rem); }
 .bubble-hub .profile {
   grid-column: 1 / -1;
-  width: min(100%, 11rem);
+  width: min(80%, 16rem);
 }
+.bubble-contact { grid-column: 1 / -1; }
 
 .bubble {
+  --tint: #dfcef4;
+  position: relative;
+  isolation: isolate;
   display: grid;
   place-content: center;
-  min-height: 44px;
+  justify-items: center;
+  gap: .36em;
   aspect-ratio: 1;
-  padding: 0.65rem;
-  border: 1px solid #777;
+  padding: .65rem;
+  border: 2px solid var(--ink);
   border-radius: 50%;
-  background: #f6f6f6;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 47% 52%, #fffaff 14%, var(--tint) 82%);
+  box-shadow: inset 0 0 0 4px #fff9, 0 8px 19px #3a235324;
   text-align: center;
+  text-decoration: none;
+  font: italic 700 clamp(1rem, 2vw, 1.55rem)/1 var(--display);
 }
 
-.bubble:hover {
-  background: #ebebeb;
+.bubble::before,
+.bubble::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+.bubble::before {
+  inset: 5%;
+  border-radius: inherit;
+  background: radial-gradient(circle, #65438480 .65px, transparent 1px) 0 0 / 4px 4px;
+  mask-image: radial-gradient(ellipse at 17% 92%, #000, transparent 37%);
+}
+.bubble::after {
+  inset: 12% auto auto 14%;
+  width: 21%;
+  height: 6%;
+  border-radius: 50%;
+  background: #fff;
+  transform: rotate(-39deg);
 }
 
-.profile span {
-  margin-top: 0.25rem;
-  font-size: 0.875rem;
+.bubble:hover,
+.bubble:focus-visible {
+  box-shadow: inset 0 0 0 4px #fff, 0 9px 23px #4f2a6955;
+  text-decoration: underline;
 }
+
+.section-icon { width: 1.35em; height: 1.35em; }
+.profile .bubble {
+  --tint: #d5beed;
+  font-size: clamp(1.75rem, 4vw, 3.2rem);
+}
+.portrait-frame {
+  display: grid;
+  place-items: center;
+  width: 2.35em;
+  aspect-ratio: 1;
+  border: 1px dashed #765990;
+  border-radius: 50%;
+  background: #f5e9fd;
+  color: #5e4673;
+}
+.profile-note {
+  font: 600 .85rem/1.2 system-ui, sans-serif;
+  color: #543d68;
+}
+.bubble-projects .bubble { --tint: #e9bdf3; border-width: 3px; }
+.bubble-contact .bubble { --tint: #f1d2eb; }
+.bubble-education .bubble, .bubble-skills .bubble { --tint: #cdd2f7; }
 
 .project-list {
   display: grid;
@@ -165,22 +271,41 @@ dd {
   margin: 0;
 }
 
-@media (min-width: 48rem) {
+@media (min-width: 46rem) and (max-width: 62rem) {
+  .manga-scene { min-height: calc(100svh - 138px); }
   .bubble-hub {
-    max-width: 47rem;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    grid-template-areas:
-      ". projects skills education ."
-      "achievements profile profile profile activities"
-      ". future . contact .";
+    max-width: 42rem;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 1rem;
   }
+  .bubble-hub li { grid-column: span 2; }
+  .bubble-hub .bubble-activities { grid-column: 2 / span 2; }
+}
 
-  .bubble-hub .profile { grid-area: profile; }
-  .bubble-projects { grid-area: projects; }
-  .bubble-skills { grid-area: skills; }
-  .bubble-education { grid-area: education; }
-  .bubble-achievements { grid-area: achievements; }
-  .bubble-activities { grid-area: activities; }
-  .bubble-future { grid-area: future; }
-  .bubble-contact { grid-area: contact; }
+@media (min-width: 62.01rem) {
+  .bubble-hub {
+    display: block;
+    position: relative;
+    width: min(100%, 76rem);
+    max-width: none;
+    aspect-ratio: 1200 / 690;
+  }
+  .bubble-hub li,
+  .bubble-hub .profile {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: var(--size);
+    transform: translate(-50%, -50%);
+  }
+  .bubble-hub .profile { --x: 48%; --y: 48%; --size: 33%; }
+  .bubble-projects { --x: 76%; --y: 37%; --size: 19%; }
+  .bubble-projects .bubble { font-size: clamp(1.9rem, 3vw, 2.7rem); }
+  .bubble-skills { --x: 24%; --y: 10%; --size: 12%; }
+  .bubble-education { --x: 67%; --y: 91%; --size: 14%; }
+  .bubble-achievements { --x: 23%; --y: 37%; --size: 14%; }
+  .bubble-achievements .bubble { font-size: clamp(1rem, 1.45vw, 1.3rem); }
+  .bubble-activities { --x: 24%; --y: 74%; --size: 12%; }
+  .bubble-future { --x: 83%; --y: 69%; --size: 13%; }
+  .bubble-contact { --x: 42%; --y: 90%; --size: 10%; }
 }
