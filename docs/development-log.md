@@ -25,3 +25,9 @@ Final design review cross-checked the sitemap, six wireframes, architecture, int
 ## 2026-12-03 — Step 04 initial functional prototype v0.1.0
 
 Built a dependency-free static prototype covering PB-01–PB-03. The homepage has a central profile link and seven static category links. All section routes and one draft project detail are available locally. English is active, and the locale configuration reserves Russian and Kazakh. Saved the original prompt and documented [implementation](04-prototype/implementation-summary.md) and [verification](04-prototype/baseline-verification.md). Teacher review, personal content approval and design experiments remain pending.
+
+## 2026-12-04 — Step 05B Taste Skill design experiment
+
+Built the illustrated portfolio scene independently from the frozen Step 04 prototype. Preserved the English static routes and draft content. Recorded the browser checks, build sizes, screenshots and skill deviations in the [experiment evidence](05-experiments/taste-skill/experiment-summary.md). Owner review is pending.
+
+The owner approved local finalization. Repeated the production and browser checks, preserved the screenshots, archived the implementation response, and recorded the individual gate findings for the tagged experiment.
