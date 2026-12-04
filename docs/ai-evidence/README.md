@@ -4,8 +4,12 @@
 - [Step 02 content, privacy and ethics prompt](02-content-prompt.md)
 - [Step 03 software design, architecture and UML prompt](03-design-prompt.md)
 - [Step 04 initial functional prototype prompt](04-initial-prototype-prompt.md)
+- [Step 05A Impeccable prompt](05a-impeccable-prompt.md) and [response](05a-impeccable-response.md)
+- Step 05B Taste Skill prompt and response are preserved at `v0.2.0-taste-skill`.
+- [Step 05C comparative review prompt record](05c-comparative-review-prompt.md) and [available Antigravity response](../05-experiments/comparison/comparative-evaluation.md)
+- [Step 05D design selection prompt](05d-design-selection-prompt.md) and [owner decision](../05-experiments/comparison/final-design-selection.md)
 
-The files preserve the original requests. The [Step 03 experiment protocol](../03-design/design-experiment-plan.md) sets the comparison conditions and weights. The planned experiments below have no results yet.
+The [Step 03 experiment protocol](../03-design/design-experiment-plan.md) sets the comparison conditions and weights. The Step 05C prompt record provides the available summary.
 
 ## Step 04 AI-use record
 
@@ -13,8 +17,8 @@ On 2026-12-03, Codex generated the initial functional prototype from the saved p
 
 | Candidate | Planned role | Status |
 | --- | --- | --- |
-| Impeccable | Primary design candidate | Planned |
-| Taste Skill | Second design candidate | Planned |
+| Impeccable | Selected foundation | Evaluated |
+| Taste Skill | Alternative preserved for later consideration | Evaluated |
 | Hallmark or Uizze | Secondary review and polish candidate, selection TBD | Planned |
 
-After authorization, freeze one baseline prototype revision and use the same [visual reference](../references/concept-01.png), brief, screens, content, languages and time budget for each candidate. Create isolated variants from that revision. Use a shared rubric for visual fit, interaction clarity, accessibility, mobile layout, performance and maintainability. Record the exact prompt, tool and version, baseline revision, actual artifacts, settings, observed results and decision. Candidate tools are optional experiments. Installation and execution are pending.
+Both experiments branched from `v0.1.0-baseline` and used the [visual reference](../references/concept-01.png). The independent scorecard excludes the unverified performance criterion. No secondary polish experiment has run.

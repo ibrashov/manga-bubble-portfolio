@@ -25,3 +25,7 @@ Final design review cross-checked the sitemap, six wireframes, architecture, int
 ## 2026-12-03 — Step 04 initial functional prototype v0.1.0
 
 Built a dependency-free static prototype covering PB-01–PB-03. The homepage has a central profile link and seven static category links. All section routes and one draft project detail are available locally. English is active, and the locale configuration reserves Russian and Kazakh. Saved the original prompt and documented [implementation](04-prototype/implementation-summary.md) and [verification](04-prototype/baseline-verification.md). Teacher review, personal content approval and design experiments remain pending.
+
+## 2026-12-04 — Steps 05C and 05D comparative evaluation and design selection
+
+Preserved the [independent Antigravity evaluation](05-experiments/comparison/comparative-evaluation.md), its reports and browser captures. Verified the evaluated totals of 68.25/90 for Impeccable and 57.75/90 for Taste Skill. Performance remains unverified. The owner [selected Impeccable](05-experiments/comparison/final-design-selection.md) and approved consideration of specified Taste Skill elements in a later stage.
