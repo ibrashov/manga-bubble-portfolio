@@ -19,6 +19,11 @@
   "home.intro": "Choose a section to explore the portfolio structure.",
   "profile.pending": "Profile pending",
   "content.pending": "Development placeholder. Pending owner confirmation and publication approval.",
+  "preview.close": "Close preview",
+  "preview.pending": "Details pending owner approval.",
+  "preview.candidates": "Draft project candidates",
+  "preview.learn": "View full page",
+  "preview.projects": "View all projects",
   "project.draft": "Draft candidate",
   "project.open": "View prototype detail",
   "project.back": "Back to Projects"

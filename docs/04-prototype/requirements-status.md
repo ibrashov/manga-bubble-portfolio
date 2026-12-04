@@ -2,6 +2,8 @@
 
 Statuses apply to v0.1.0. Product acceptance and teacher review are pending.
 
+The [Step 07 requirements status](../07-bubble-expansion/implementation-summary.md#requirements-status) records subsequent preview, collapse and navigation work.
+
 | Requirements | Status | Prototype evidence or remaining work |
 | --- | --- | --- |
 | FR-02 | Implemented | Shared labeled navigation and Home links on every section and the sample detail. |

@@ -43,3 +43,7 @@ Headless Edge verified all eight bubble destinations, Home links, the six Projec
 ## 2026-12-04 — Step 06B original manga background integration
 
 Integrated the owner-selected ChatGPT Image Generation illustration, retained the original PNG and added desktop and mobile WebPs. Preserved the Impeccable bubble hierarchy and adjusted Projects emphasis and Achievements label spacing. The build, route checks and five viewport checks passed in local Edge. See the [capture and verification record](06-visual-design/verification.md). Changes are pending owner review.
+
+## 2026-12-04 — Step 07 interactive bubble expansion
+
+Added eight progressively enhanced previews, one active section, keyboard focus restoration and reduced-motion transitions. Preserved the original navigation links for script-free use and kept the campus artwork and static detail pages. The local build, 12-route check and 40 preview geometry checks passed. Saved the [prompt](ai-evidence/07-bubble-expansion-prompt.md), [implementation response](ai-evidence/07-bubble-expansion-response.md) and [browser evidence](07-bubble-expansion/verification.md). Owner review remains pending.

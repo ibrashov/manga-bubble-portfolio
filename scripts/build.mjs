@@ -43,6 +43,8 @@ await writePage('', `<!doctype html>
 const assets = new URL('assets/', output);
 await mkdir(assets, { recursive: true });
 await copyFile(new URL('../src/styles/site.css', import.meta.url), new URL('site.css', assets));
+await copyFile(new URL('../src/styles/bubble-preview.css', import.meta.url), new URL('bubble-preview.css', assets));
+await copyFile(new URL('../src/interaction/bubble-preview.mjs', import.meta.url), new URL('bubble-preview.mjs', assets));
 const images = new URL('images/', assets);
 await mkdir(images, { recursive: true });
 for (const name of ['manga-campus-desktop.webp', 'manga-campus-mobile.webp']) {

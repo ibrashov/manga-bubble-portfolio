@@ -23,6 +23,15 @@
     ],
     "contact": [{ "label": "Professional links", "id": "CNT-15" }]
   },
+  "previews": {
+    "about": ["Introduction", "About Me", "Personal background"],
+    "skills": ["Programming", "Machine learning", "Development tools"],
+    "education": ["University and major", "Previous high school", "Coursework"],
+    "achievements": ["Academic achievements", "Other achievements"],
+    "activities": ["Hobbies", "Interests", "Extracurricular activities"],
+    "future": ["Learning goals", "Career goals"],
+    "contact": ["Professional links"]
+  },
   "projects": {
     "PRJ-01": "AI Clip Finder",
     "PRJ-02": "Study Materials Exchange",

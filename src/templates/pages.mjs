@@ -1,5 +1,5 @@
 import { exampleProject, pages, routeUrl } from '../navigation/routes.mjs';
-import { sectionIcon } from './manga-art.mjs';
+import { renderBubbleHub } from './bubble-hub.mjs';
 
 export function escapeHtml(value) {
   return value.replace(/[&<>"']/g, (character) => ({
@@ -30,17 +30,7 @@ export function renderPage({ locale, page, strings, content }) {
   function pageBody() {
     switch (page.id) {
       case 'home':
-        return `<nav aria-label="${t('nav.bubbles')}">
-        <ul class="bubble-hub">
-          <li class="profile"><a class="bubble" href="${url('about/')}">
-            <span class="portrait-frame">${sectionIcon('about')}</span>
-            <strong>${t('nav.about')}</strong><span class="profile-note">${t('profile.pending')}</span>
-          </a></li>
-          ${pages.filter(({ bubble }) => bubble).map(({ id, path, bubbleKey }) => (
-            `<li class="bubble-${id}"><a class="bubble" href="${url(path)}">${sectionIcon(id)}<span>${t(bubbleKey ?? `nav.${id}`)}</span></a></li>`
-          )).join('\n          ')}
-        </ul>
-      </nav>`;
+        return renderBubbleHub({ content, t, url, escapeHtml });
       case 'projects':
         return `<ul class="project-list">
         ${Object.entries(content.projects).map(([id, name]) => `<li>
@@ -69,6 +59,7 @@ export function renderPage({ locale, page, strings, content }) {
     <meta name="robots" content="noindex">
     <title>${title} | ${t('site.title')}</title>
     <link rel="stylesheet" href="/assets/site.css">
+    ${page.id === 'home' ? '<link rel="stylesheet" href="/assets/bubble-preview.css">\n    <script type="module" src="/assets/bubble-preview.mjs"></script>' : ''}
     <link rel="icon" href="data:,">
   </head>
   <body class="${page.id === 'home' ? 'home-page' : 'inner-page'}">
