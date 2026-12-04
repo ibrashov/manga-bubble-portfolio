@@ -26,6 +26,16 @@ Final design review cross-checked the sitemap, six wireframes, architecture, int
 
 Built a dependency-free static prototype covering PB-01–PB-03. The homepage has a central profile link and seven static category links. All section routes and one draft project detail are available locally. English is active, and the locale configuration reserves Russian and Kazakh. Saved the original prompt and documented [implementation](04-prototype/implementation-summary.md) and [verification](04-prototype/baseline-verification.md). Teacher review, personal content approval and design experiments remain pending.
 
+## 2026-12-04 — Step 05A Impeccable design experiment
+
+Built a lavender manga-inspired homepage on `experiment/impeccable` from `v0.1.0-baseline`, then adjusted desktop spacing and tablet alignment after inspecting the running site. The local production build, route and reload checks, bubble activation and four viewport checks passed. Saved the [experiment results](05-experiments/impeccable/experiment-summary.md) and [browser evidence](05-experiments/impeccable/verification.md). Owner review is pending.
+
+The owner authorized final preservation as `v0.2.0-impeccable`. Repeated the production and browser checks, preserved the original captures and saved the [complete implementation response](ai-evidence/05a-impeccable-response.md).
+
 ## 2026-12-04 — Steps 05C and 05D comparative evaluation and design selection
 
 Preserved the [independent Antigravity evaluation](05-experiments/comparison/comparative-evaluation.md), its reports and browser captures. Verified the evaluated totals of 68.25/90 for Impeccable and 57.75/90 for Taste Skill. Performance remains unverified. The owner [selected Impeccable](05-experiments/comparison/final-design-selection.md) and approved consideration of specified Taste Skill elements in a later stage.
+
+Merged the tagged Impeccable commit into main with both parents preserved. Resolved the development-log conflict by retaining both histories. Node syntax checks and `npm.cmd run build` passed. The separate build from the Impeccable tag produced matching HTML and CSS after line-ending normalization. Local HTTP checks passed for 12 routes and their internal links, and the unknown route returned 404.
+
+Headless Edge verified all eight bubble destinations, Home links, the six Projects entries, project detail reload and return, and keyboard focus. All 11 English pages passed the horizontal-overflow check at 320, 375, 768 and 1440 CSS pixels. Bubble targets measured at least 44 × 44 CSS pixels and did not overlap at those widths. Home and Projects produced eight identical PNG comparisons against the tagged Impeccable build. Performance and hosting remain unverified.

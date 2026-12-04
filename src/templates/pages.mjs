@@ -1,4 +1,5 @@
 import { exampleProject, pages, routeUrl } from '../navigation/routes.mjs';
+import { campusScene, sectionIcon } from './manga-art.mjs';
 
 export function escapeHtml(value) {
   return value.replace(/[&<>"']/g, (character) => ({
@@ -29,14 +30,15 @@ export function renderPage({ locale, page, strings, content }) {
   function pageBody() {
     switch (page.id) {
       case 'home':
-        return `<p>${t('home.intro')}</p>
+        return `${campusScene}
       <nav aria-label="${t('nav.bubbles')}">
         <ul class="bubble-hub">
           <li class="profile"><a class="bubble" href="${url('about/')}">
-            <strong>${t('nav.about')}</strong><span>${t('profile.pending')}</span>
+            <span class="portrait-frame">${sectionIcon('about')}</span>
+            <strong>${t('nav.about')}</strong><span class="profile-note">${t('profile.pending')}</span>
           </a></li>
           ${pages.filter(({ bubble }) => bubble).map(({ id, path, bubbleKey }) => (
-            `<li class="bubble-${id}"><a class="bubble" href="${url(path)}">${t(bubbleKey ?? `nav.${id}`)}</a></li>`
+            `<li class="bubble-${id}"><a class="bubble" href="${url(path)}">${sectionIcon(id)}<span>${t(bubbleKey ?? `nav.${id}`)}</span></a></li>`
           )).join('\n          ')}
         </ul>
       </nav>`;
@@ -69,20 +71,20 @@ export function renderPage({ locale, page, strings, content }) {
     <title>${title} | ${t('site.title')}</title>
     <link rel="stylesheet" href="/assets/site.css">
   </head>
-  <body>
+  <body class="${page.id === 'home' ? 'home-page' : 'inner-page'}">
     <a class="skip-link" href="#main">${t('nav.skip')}</a>
     <header class="site-header">
       <div class="container">
         <p class="site-title">${t('site.title')}</p>
         <nav aria-label="${t('nav.main')}">
           <ul class="main-nav">
-            ${pages.map(({ id, path }) => `<li><a href="${url(path)}"${id === page.id ? ' aria-current="page"' : ''}>${t(`nav.${id}`)}</a></li>`).join('\n            ')}
+            ${pages.map(({ id, path, bubbleKey }) => `<li><a href="${url(path)}"${id === page.id ? ' aria-current="page"' : ''}>${t(bubbleKey ?? `nav.${id}`)}</a></li>`).join('\n            ')}
           </ul>
         </nav>
       </div>
     </header>
-    <main class="container" id="main" tabindex="-1">
-      <h1>${title}</h1>
+     <main class="${page.id === 'home' ? 'manga-scene' : 'container'}" id="main" tabindex="-1">
+       <h1${page.id === 'home' ? ' class="visually-hidden"' : ''}>${page.id === 'home' ? t('site.title') : title}</h1>
       ${pageBody()}
     </main>
     <footer class="site-footer">
