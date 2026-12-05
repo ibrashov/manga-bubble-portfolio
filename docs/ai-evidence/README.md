@@ -14,6 +14,8 @@
 - [Step 08B in-place expansion prompt](08b-in-place-expansion-prompt.md), [Antigravity implementation response](08b-in-place-expansion-response.md), [architecture notes](../08-bubble-physics/in-place-expansion.md) and [updated verification](../08-bubble-physics/verification.md)
 - [Step 08C regression fix prompt](08c-regression-fix-prompt.md), [Antigravity regression response](08c-regression-fix-response.md), [root-cause analysis](../08-bubble-physics/08c-regression-fixes.md) and [Step 08C verification](../08-bubble-physics/08c-verification.md)
 - [Step 08D physics restoration prompt](08d-physics-restoration-prompt.md), [Antigravity response](08d-physics-restoration-response.md), [architecture & outside-click notes](../08-bubble-physics/08d-physics-restoration.md), [environment diagnostics](../08-bubble-physics/08d-environment-diagnostics.md) and [Step 08D verification](../08-bubble-physics/08d-verification.md)
+- [Step 09 premium design prompt](09-premium-design-prompt.md), [Antigravity response](09-premium-design-response.md), [visual audit](../09-premium-design/visual-audit.md), [before-and-after comparison](../09-premium-design/before-after-comparison.md) and [verification](../09-premium-design/verification.md)
+- [Step 09A first-load & touchpad regression prompt](09a-regression-fix-prompt.md), [Antigravity response](09a-regression-fix-response.md), [root-cause analysis](../09-premium-design/09a-regression-fixes.md) and [Step 09A verification](../09-premium-design/09a-verification.md)
 
 The [Step 03 experiment protocol](../03-design/design-experiment-plan.md) sets the comparison conditions and weights. The Step 05C prompt record provides the available summary.
 

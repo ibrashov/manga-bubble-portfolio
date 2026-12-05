@@ -36,9 +36,14 @@ export function renderBubbleHub({ content, t, url, escapeHtml }) {
       + privacy + '</div></div></template>';
   });
 
+  const sakura = '<div class="sakura-layer" aria-hidden="true">'
+    + '<span class="sakura-petal p1"></span><span class="sakura-petal p2"></span>'
+    + '<span class="sakura-petal p3"></span><span class="sakura-petal p4"></span>'
+    + '<span class="sakura-petal p5"></span><span class="sakura-petal p6"></span>'
+    + '</div>';
   const motion = '<button class="motion-control" type="button" data-motion-control hidden'
     + ' data-pause="' + t('motion.pause') + '" data-resume="' + t('motion.resume') + '">' + t('motion.pause') + '</button>';
-  return '<div class="bubble-layout" data-bubble-layout>' + motion + '<nav aria-label="' + t('nav.bubbles') + '">'
+  return sakura + '<div class="bubble-layout" data-bubble-layout>' + motion + '<nav aria-label="' + t('nav.bubbles') + '">'
     + '<ul class="bubble-hub">' + links.join('\n') + '</ul></nav>'
     + '<section id="bubble-preview" class="bubble-preview" hidden></section>'
     + previews.join('\n') + '</div>';

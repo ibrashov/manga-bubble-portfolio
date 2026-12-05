@@ -13,8 +13,8 @@ function easeInOutCubic(t) {
 
 export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = {}) {
   const scene = layout.closest('.manga-scene');
+  const hub = layout.querySelector('.bubble-hub');
   const control = layout.querySelector('[data-motion-control]');
-  const desktopMotion = matchMedia('(min-width: 62.01rem) and (min-height: 30rem) and (any-pointer: fine)');
   const finePointer = matchMedia('(any-pointer: fine)');
   const spatialScene = matchMedia('(min-width: 46rem)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -23,6 +23,7 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
 
   let simulation;
   let bounds;
+  let sceneCapacityOk = false;
   let frame = null;
   let frameCount = 0;
   let previousTime;
@@ -35,10 +36,14 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
   const collapsingMap = new Map();
   let settleRemaining = 0;
 
+  function isMotionSupported() {
+    return Boolean(sceneCapacityOk && finePointer.matches && !reduced.matches);
+  }
+
   function canDrag() {
     return Boolean(
       simulation
-      && spatialScene.matches
+      && sceneCapacityOk
       && finePointer.matches
       && !reduced.matches
       && !activeState
@@ -55,7 +60,11 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
       if (!body || body.pinned || collapsingMap.has(body.id)) return undefined;
       return body;
     },
-    canDrag
+    canDrag,
+    () => {
+      settleRemaining = Math.max(settleRemaining, 1.5);
+      ensureLoop();
+    }
   );
 
   function computeBounds(sceneBounds) {
@@ -184,8 +193,7 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
   function isAutonomousRunning() {
     return Boolean(
       simulation
-      && desktopMotion.matches
-      && !reduced.matches
+      && isMotionSupported()
       && !userPaused
       && !keyboardFocus
       && !document.hidden
@@ -262,12 +270,13 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
   }
 
   function sync() {
-    control.hidden = !desktopMotion.matches || reduced.matches;
+    const supported = isMotionSupported();
+    control.hidden = !supported;
     control.textContent = userPaused ? control.dataset.resume : control.dataset.pause;
     const autonomous = isAutonomousRunning();
     layout.dataset.motion = autonomous
       ? 'running'
-      : (!desktopMotion.matches || reduced.matches)
+      : !supported
         ? 'static'
         : 'paused';
     layout.dataset.draggable = canDrag() ? 'true' : 'false';
@@ -306,8 +315,9 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
   }
 
   function refresh() {
-    control.hidden = !desktopMotion.matches || reduced.matches;
     if (!spatialScene.matches) {
+      sceneCapacityOk = false;
+      control.hidden = true;
       stop();
       activeState = null;
       collapsingMap.clear();
@@ -321,8 +331,15 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
 
     layout.dataset.sceneMode = 'spatial';
     const sceneBounds = scene.getBoundingClientRect();
+    sceneCapacityOk = sceneBounds.width >= 680 && sceneBounds.height >= 350;
+    control.hidden = !isMotionSupported();
     bounds = computeBounds(sceneBounds);
     const anchors = measureBaseAnchors(sceneBounds);
+    const cssReady = anchors.every((a) => a.radius > 8 && a.radius < sceneBounds.width * 0.42);
+    if (!cssReady) {
+      sync();
+      return;
+    }
 
     if (simulation) {
       simulation.resize(anchors, bounds, { preserveOffsets: true });
@@ -345,7 +362,7 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
         settleRemaining = Math.max(settleRemaining, 0.35);
       }
     } else {
-      simulation = createSimulation(anchors, bounds, { floating: desktopMotion.matches && !reduced.matches });
+      simulation = createSimulation(anchors, bounds, { floating: isMotionSupported() });
       simulation.resize(anchors, bounds);
       if (layout.dataset.expanded) {
         const expId = layout.dataset.expanded;
@@ -584,18 +601,20 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
   window.addEventListener('blur', drag.cancel);
   window.addEventListener('pagehide', stop);
   window.addEventListener('pageshow', refresh);
-  desktopMotion.addEventListener('change', refresh);
+  window.addEventListener('load', refresh);
   finePointer.addEventListener('change', refresh);
   spatialScene.addEventListener('change', refresh);
   reduced.addEventListener('change', refresh);
-  new ResizeObserver(refresh).observe(scene);
+  const observer = new ResizeObserver(refresh);
+  observer.observe(scene);
+  if (hub) observer.observe(hub);
   refresh();
 
   function getDiagnostics() {
     const sceneRect = scene.getBoundingClientRect();
     const suspensionReasons = [];
     if (!spatialScene.matches) suspensionReasons.push('viewport-narrow');
-    if (!desktopMotion.matches) suspensionReasons.push('desktop-motion-ineligible');
+    else if (!sceneCapacityOk) suspensionReasons.push('scene-capacity-insufficient');
     if (!finePointer.matches) suspensionReasons.push('no-fine-pointer');
     if (reduced.matches) suspensionReasons.push('reduced-motion');
     if (userPaused) suspensionReasons.push('user-paused');
@@ -614,7 +633,9 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
         top: Math.round(sceneRect.top),
         bottom: Math.round(sceneRect.bottom)
       },
+      layoutMode: layout.dataset.sceneMode || 'unknown',
       spatialLayout: spatialScene.matches,
+      sceneCapacityOk,
       physicsSupported: spatialScene.matches,
       physicsInitialized: Boolean(simulation),
       continuousMotionRunning: isAutonomousRunning(),
@@ -624,8 +645,9 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
       reducedMotion: reduced.matches,
       pointerCapabilities: {
         fine: finePointer.matches,
-        desktopMotion: desktopMotion.matches
+        desktopMotion: isMotionSupported()
       },
+      pointerState: drag.getState(),
       expandedBubble: layout.dataset.expanded || null,
       animationState: {
         activePhase: activeState?.phase || null,

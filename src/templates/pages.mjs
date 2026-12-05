@@ -66,12 +66,19 @@ export function renderPage({ locale, page, strings, content }) {
     <a class="skip-link" href="#main">${t('nav.skip')}</a>
     <header class="site-header">
       <div class="container">
-        <p class="site-title">${t('site.title')}</p>
+        <p class="site-title"><span class="title-mark" aria-hidden="true">✦</span>${t('site.title')}</p>
         <nav aria-label="${t('nav.main')}">
           <ul class="main-nav">
             ${pages.map(({ id, path, bubbleKey }) => `<li><a href="${url(path)}"${id === page.id ? ' aria-current="page"' : ''}>${t(bubbleKey ?? `nav.${id}`)}</a></li>`).join('\n            ')}
           </ul>
         </nav>
+        <div class="locale-badge" aria-label="Language" title="${t('locale.pending')}">
+          <span class="locale-future" aria-disabled="true">KZ</span>
+          <span class="locale-sep" aria-hidden="true">/</span>
+          <span class="locale-future" aria-disabled="true">RU</span>
+          <span class="locale-sep" aria-hidden="true">/</span>
+          <span class="locale-active" aria-current="true">EN</span>
+        </div>
       </div>
     </header>
      <main class="${page.id === 'home' ? 'manga-scene' : 'container'}" id="main" tabindex="-1">
@@ -80,7 +87,7 @@ export function renderPage({ locale, page, strings, content }) {
     </main>
     <footer class="site-footer">
       <div class="container">
-        <span>${t('site.version')}</span>
+        <span class="footer-brand">${t('site.title')}</span>
         <a href="${url('privacy/')}">${t('nav.privacy')}</a>
       </div>
     </footer>

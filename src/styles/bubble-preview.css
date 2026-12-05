@@ -33,6 +33,7 @@ button.bubble[hidden] {
 
 .bubble-preview {
   --preview-tint: #dfcef4;
+  --preview-deep: #c4a7e7;
   position: relative;
   isolation: isolate;
   display: grid;
@@ -42,17 +43,22 @@ button.bubble[hidden] {
   color: var(--ink);
   border: 2.5px solid var(--ink);
   border-radius: 46% 46% 24% 24% / 12% 12% 9% 9%;
-  background: radial-gradient(ellipse at 48% 46%, #fffaff 22%, var(--preview-tint) 84%);
-  box-shadow: inset 0 0 0 5px #fff9, 0 14px 32px #35204945;
+  background:
+    radial-gradient(circle at 74% 78%, #fff3 0%, transparent 40%),
+    radial-gradient(ellipse at 42% 38%, #ffffffed 18%, #fcf7ffdf 52%, var(--preview-tint) 82%, var(--preview-deep) 100%);
+  box-shadow:
+    inset 0 0 0 5px #ffffffbf,
+    inset -12px -14px 26px #5d3a821f,
+    0 16px 36px #311a4747;
   transition: transform 420ms cubic-bezier(.2, .76, .25, 1), opacity 340ms ease;
 }
 
 /* Category-specific subtle tints matching the collapsed bubble visual identity */
-.profile .bubble-preview { --preview-tint: #d5beed; }
-.bubble-projects .bubble-preview { --preview-tint: #e9bdf3; border-width: 3px; }
-.bubble-contact .bubble-preview { --preview-tint: #f1d2eb; }
+.profile .bubble-preview { --preview-tint: #d8c0f0; --preview-deep: #be9de2; }
+.bubble-projects .bubble-preview { --preview-tint: #eec3f6; --preview-deep: #da9ee7; border-width: 3px; }
+.bubble-contact .bubble-preview { --preview-tint: #f4d4ec; --preview-deep: #e2b4d7; }
 .bubble-education .bubble-preview,
-.bubble-skills .bubble-preview { --preview-tint: #cdd2f7; }
+.bubble-skills .bubble-preview { --preview-tint: #d1d6fa; --preview-deep: #b3bceb; }
 
 .bubble-preview[hidden] {
   display: none;
@@ -189,17 +195,19 @@ button.bubble[hidden] {
   display: grid;
   place-items: center;
   padding: 0;
-  background: #fff8ff;
+  background: linear-gradient(180deg, #ffffff, #f6eafa);
   color: var(--ink);
-  border: 1.5px solid #6e508b;
+  border: 1.8px solid var(--ink);
   border-radius: 50%;
+  box-shadow: 0 3px 8px #3c215522;
   font: 1.45rem/1 system-ui, sans-serif;
   cursor: pointer;
   z-index: 2;
+  transition: background-color 140ms ease, transform 140ms ease;
 }
 
 .preview-close:hover {
-  background: #e9d5fa;
+  background: #ead4fb;
 }
 
 .preview-rows {
@@ -218,9 +226,16 @@ button.bubble[hidden] {
   width: auto;
   display: flex;
   min-width: 0;
-  background: #fffaff;
-  border: 1px solid #c3a9d9;
+  background: #fffafff2;
+  border: 1.2px solid #bda1d6;
   border-radius: .75rem;
+  box-shadow: 0 2px 5px #44285e10;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.preview-rows li:has(> a):hover {
+  border-color: #6b4191;
+  background: #fdf6ff;
 }
 
 .preview-rows li > * {
