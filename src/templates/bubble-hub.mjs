@@ -1,16 +1,18 @@
 import { exampleProject, pages } from '../navigation/routes.mjs';
-import { sectionIcon } from './manga-art.mjs';
+import { profileEmblem, sectionIcon } from './manga-art.mjs';
 
 const sections = pages.filter(({ id, bubble }) => id === 'about' || bubble);
 
 export function renderBubbleHub({ content, t, url, escapeHtml }) {
+  const sectionLabel = (id, bubbleKey) => t(id === 'about' ? 'bubble.profile' : (bubbleKey ?? 'nav.' + id));
   const links = sections.map(({ id, path, bubbleKey }) => {
-    const label = t(bubbleKey ?? 'nav.' + id);
+    const label = sectionLabel(id, bubbleKey);
     const icon = sectionIcon(id);
     const body = id === 'about'
-      ? '<span class="portrait-frame">' + icon + '</span><strong>' + label + '</strong><span class="profile-note">' + t('profile.pending') + '</span>'
-      : icon + '<span>' + label + '</span>';
-    return '<li class="' + (id === 'about' ? 'profile' : 'bubble-' + id) + '"><a class="bubble" data-bubble="' + id + '" href="' + url(path) + '">' + body + '</a></li>';
+      ? profileEmblem() + '<strong class="bubble-label">' + label + '</strong>'
+      : icon + '<span class="bubble-label">' + label + '</span>';
+    return '<li class="' + (id === 'about' ? 'profile' : 'bubble-' + id) + '"><a class="bubble" data-bubble="' + id + '" href="' + url(path) + '">'
+      + '<span class="bubble-screentone" aria-hidden="true"></span>' + body + '</a></li>';
   });
 
   const previews = sections.map(({ id, path, bubbleKey }) => {
@@ -24,26 +26,26 @@ export function renderBubbleHub({ content, t, url, escapeHtml }) {
     const privacy = id === 'contact'
       ? '<a class="preview-secondary" href="' + url('privacy/') + '">' + t('nav.privacy') + '</a>'
       : '';
+    const rowList = projects ? 'ol' : 'ul';
 
     return '<template data-preview="' + id + '"><div class="preview-content">'
-      + '<h2 id="preview-title" tabindex="-1">' + sectionIcon(id) + t(bubbleKey ?? 'nav.' + id) + '</h2>'
-      + '<button class="preview-close" type="button" aria-label="' + t('preview.close') + '">×</button>'
+      + '<h2 id="preview-title" tabindex="-1">' + sectionIcon(id) + sectionLabel(id, bubbleKey) + '</h2>'
+      + '<button class="preview-close" type="button" aria-label="' + t('preview.close') + '"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10m0-10L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>'
       + '<p>' + t(projects ? 'preview.candidates' : 'preview.pending') + '</p>'
-      + '<ul class="preview-rows' + (projects ? ' preview-projects' : '') + '">'
-      + rows.map((row) => '<li>' + row + '</li>').join('\n') + '</ul>'
+      + '<' + rowList + ' class="preview-rows' + (projects ? ' preview-projects' : '') + '" role="list">'
+      + rows.map((row, index) => '<li>' + (projects ? '<span class="project-index" aria-hidden="true">' + String(index + 1).padStart(2, '0') + '</span>' : '') + row + '</li>').join('\n') + '</' + rowList + '>'
       + '<div class="preview-actions"><a class="preview-primary" href="' + url(path) + '">'
       + t(projects ? 'preview.projects' : 'preview.learn') + ' <span aria-hidden="true">↗</span></a>'
       + privacy + '</div></div></template>';
   });
 
-  const sakura = '<div class="sakura-layer" aria-hidden="true">'
-    + '<span class="sakura-petal p1"></span><span class="sakura-petal p2"></span>'
-    + '<span class="sakura-petal p3"></span><span class="sakura-petal p4"></span>'
-    + '<span class="sakura-petal p5"></span><span class="sakura-petal p6"></span>'
+  const accents = '<div class="scene-ink" aria-hidden="true">'
+    + '<svg viewBox="0 0 64 50"><path d="M25 3c0 14 6 21 20 22-14 1-20 8-20 22C24 33 18 26 4 25 18 24 24 17 25 3Zm26 2c0 6 3 9 9 9-6 1-9 4-9 10-1-6-4-9-10-10 6 0 9-3 10-9Z"/></svg>'
+    + '<svg viewBox="0 0 64 50"><path d="M26 7c0 12 6 18 18 19-12 1-18 7-18 19-1-12-7-18-19-19 12-1 18-7 19-19Zm23-3c0 5 2 8 8 8-6 1-8 4-8 9-1-5-4-8-9-9 5 0 8-3 9-8Z"/></svg>'
     + '</div>';
   const motion = '<button class="motion-control" type="button" data-motion-control hidden'
     + ' data-pause="' + t('motion.pause') + '" data-resume="' + t('motion.resume') + '">' + t('motion.pause') + '</button>';
-  return sakura + '<div class="bubble-layout" data-bubble-layout>' + motion + '<nav aria-label="' + t('nav.bubbles') + '">'
+  return accents + '<div class="bubble-layout" data-bubble-layout>' + motion + '<nav aria-label="' + t('nav.bubbles') + '">'
     + '<ul class="bubble-hub">' + links.join('\n') + '</ul></nav>'
     + '<section id="bubble-preview" class="bubble-preview" hidden></section>'
     + previews.join('\n') + '</div>';

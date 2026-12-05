@@ -9,14 +9,6 @@ const templates = new Map(
 
 let active;
 let revision = 0;
-let contentRevealTimer = null;
-
-function clearRevealTimer() {
-  if (contentRevealTimer !== null) {
-    clearTimeout(contentRevealTimer);
-    contentRevealTimer = null;
-  }
-}
 
 for (const link of layout.querySelectorAll('a[data-bubble]')) {
   const button = document.createElement('button');
@@ -34,6 +26,9 @@ const triggers = [...layout.querySelectorAll('button[data-bubble]')];
 const buttonById = new Map(triggers.map((btn) => [btn.dataset.bubble, btn]));
 
 const physicsController = mountBubblePhysics(layout, triggers, {
+  onContentReveal(token) {
+    if (token === revision) panel.dataset.phase = 'revealing';
+  },
   onTransitionComplete({ type, id, token, viaKeyboard }) {
     if (token !== revision) return;
     if (type === 'open') {
@@ -55,7 +50,6 @@ if (new URLSearchParams(location.search).get('debug') === 'physics') {
 }
 
 function finishClose(trigger, { restoreFocus = false, viaKeyboard = false } = {}) {
-  clearRevealTimer();
   const li = trigger.parentElement;
   delete li.dataset.bubbleState;
   trigger.hidden = false;
@@ -88,7 +82,6 @@ function restorePreviousTrigger(prevButton) {
 
 function close({ viaKeyboard = false } = {}) {
   if (!active) return;
-  clearRevealTimer();
   const token = ++revision;
   const trigger = active;
   const sectionId = trigger.dataset.bubble;
@@ -127,7 +120,6 @@ function open(button) {
     return;
   }
 
-  clearRevealTimer();
   const token = ++revision;
   const sectionId = button.dataset.bubble;
   const li = button.parentElement;
@@ -162,11 +154,6 @@ function open(button) {
     button.hidden = true;
     li.dataset.bubbleState = 'expanding';
     panel.dataset.phase = 'entering';
-    contentRevealTimer = setTimeout(() => {
-      if (revision === token) {
-        panel.dataset.phase = 'revealing';
-      }
-    }, 155);
   } else {
     // Mobile in-flow expansion inside its <li> slot
     button.hidden = true;

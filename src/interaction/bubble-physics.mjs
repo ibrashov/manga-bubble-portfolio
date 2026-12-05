@@ -1,17 +1,13 @@
 import { clampCenterToBounds, createSimulation } from './bubble-simulation.mjs';
 import { bindBubbleDrag } from './bubble-drag.mjs';
 
-function easeOutBack(t) {
-  const c1 = 0.68;
-  const c3 = c1 + 1;
-  return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
-}
+const pauseKey = 'manga-bubble-motion-paused';
 
 function easeInOutCubic(t) {
   return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 }
 
-export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = {}) {
+export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransitionComplete } = {}) {
   const scene = layout.closest('.manga-scene');
   const hub = layout.querySelector('.bubble-hub');
   const control = layout.querySelector('[data-motion-control]');
@@ -29,6 +25,15 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
   let previousTime;
   let userPaused = false;
   let keyboardFocus = false;
+
+  function restorePausePreference() {
+    try {
+      userPaused = sessionStorage.getItem(pauseKey) === 'true';
+    } catch {
+      // Keep the page's preference if storage is unavailable.
+    }
+  }
+  restorePausePreference();
 
   // Active expansion/collapse state for spatial layouts (desktop & tablet).
   let activeState = null;
@@ -140,14 +145,15 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
     const finishedCallbacks = [];
 
     if (activeState && activeState.phase === 'expanding') {
+      const wasBeforeReveal = activeState.elapsed < activeState.duration / 2;
       activeState.elapsed += dt;
       const progress = Math.min(1, activeState.elapsed / activeState.duration);
-      const radiusEase = Math.max(0, easeOutBack(progress));
-      const posEase = easeInOutCubic(progress);
+      // Size and center travel together so the boundary does not abruptly push the bubble inward.
+      const eased = progress * progress * (3 - 2 * progress);
       const body = activeState.body;
-      body.radius = activeState.startRadius + (activeState.targetRadius - activeState.startRadius) * radiusEase;
-      const cx = activeState.startX + (activeState.targetX - activeState.startX) * posEase;
-      const cy = activeState.startY + (activeState.targetY - activeState.startY) * posEase;
+      body.radius = activeState.startRadius + (activeState.targetRadius - activeState.startRadius) * eased;
+      const cx = activeState.startX + (activeState.targetX - activeState.startX) * eased;
+      const cy = activeState.startY + (activeState.targetY - activeState.startY) * eased;
       const clamped = clampCenterToBounds(cx, cy, body.radius, bounds);
       body.x = clamped.x;
       body.y = clamped.y;
@@ -155,6 +161,7 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
       body.vy = 0;
       body.pinned = true;
       changed = true;
+      if (wasBeforeReveal && progress >= .5) onContentReveal?.(activeState.token);
       if (progress >= 1) {
         body.radius = activeState.targetRadius;
         const finalPos = clampCenterToBounds(activeState.targetX, activeState.targetY, body.radius, bounds);
@@ -247,7 +254,8 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
     }
 
     if (needsAnimationFrame()) {
-      frame = requestAnimationFrame(tick);
+      // Completing a preview can restore focus and already queue the next frame.
+      ensureLoop();
     } else {
       previousTime = undefined;
       simulation.setPaused(true);
@@ -535,6 +543,11 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
 
   control.addEventListener('click', () => {
     userPaused = !userPaused;
+    try {
+      sessionStorage.setItem(pauseKey, String(userPaused));
+    } catch {
+      // Pausing still works on this page if storage is unavailable.
+    }
     sync();
   });
   document.addEventListener('pointerdown', (event) => {
@@ -600,7 +613,14 @@ export function mountBubblePhysics(layout, triggers, { onTransitionComplete } = 
   document.addEventListener('visibilitychange', sync);
   window.addEventListener('blur', drag.cancel);
   window.addEventListener('pagehide', stop);
-  window.addEventListener('pageshow', refresh);
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      // The history entry can retain a focus lock from the previous visit.
+      keyboardFocus = false;
+      restorePausePreference();
+    }
+    refresh();
+  });
   window.addEventListener('load', refresh);
   finePointer.addEventListener('change', refresh);
   spatialScene.addEventListener('change', refresh);

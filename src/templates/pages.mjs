@@ -18,6 +18,10 @@ export function renderPage({ locale, page, strings, content }) {
   const title = page.id === exampleProject.id
     ? escapeHtml(content.projects[page.id])
     : t(`nav.${page.id}`);
+  const navLinks = pages.map(({ id, path, bubbleKey }) =>
+    `<li><a href="${url(path)}"${id === page.id ? ' aria-current="page"' : ''}>${t(bubbleKey ?? `nav.${id}`)}</a></li>`
+  ).join('\n            ');
+  const navigation = `<nav aria-label="${t('nav.main')}"><ul class="main-nav">${navLinks}</ul></nav>`;
 
   function pendingFields(fields) {
     return `<dl class="fields">
@@ -66,18 +70,26 @@ export function renderPage({ locale, page, strings, content }) {
     <a class="skip-link" href="#main">${t('nav.skip')}</a>
     <header class="site-header">
       <div class="container">
-        <p class="site-title"><span class="title-mark" aria-hidden="true">✦</span>${t('site.title')}</p>
-        <nav aria-label="${t('nav.main')}">
-          <ul class="main-nav">
-            ${pages.map(({ id, path, bubbleKey }) => `<li><a href="${url(path)}"${id === page.id ? ' aria-current="page"' : ''}>${t(bubbleKey ?? `nav.${id}`)}</a></li>`).join('\n            ')}
-          </ul>
-        </nav>
-        <div class="locale-badge" aria-label="Language" title="${t('locale.pending')}">
-          <span class="locale-future" aria-disabled="true">KZ</span>
-          <span class="locale-sep" aria-hidden="true">/</span>
-          <span class="locale-future" aria-disabled="true">RU</span>
-          <span class="locale-sep" aria-hidden="true">/</span>
-          <span class="locale-active" aria-current="true">EN</span>
+        <a class="site-title" href="${url('')}">
+          <svg class="title-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M5 8 22 5l-2 20-15 2V8Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M14 9c.8 4.8 2.1 6 7 7-4.9.9-6.2 2.2-7 7-.9-4.8-2.2-6.1-7-7 4.8-1 6.1-2.2 7-7Z" fill="currentColor"/>
+            <path d="m24 10 3-2m-3 15 3 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>${t('site.title')}</span>
+        </a>
+        <div class="wide-navigation">${navigation}</div>
+        <div class="header-tools">
+          <span class="locale-badge" title="${t('locale.pending')}">
+            <span class="visually-hidden">${t('locale.current')}</span><span aria-hidden="true">${locale.toUpperCase()}</span>
+          </span>
+          <details class="section-menu">
+            <summary>
+              <span>${t('nav.menu')}</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            ${navigation}
+          </details>
         </div>
       </div>
     </header>

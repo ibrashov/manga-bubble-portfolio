@@ -210,6 +210,8 @@ export function createSimulation(anchors, initialBounds, { floating = true } = {
       solveContacts();
     },
     setPaused(value) {
+      // Keep substep time across consecutive running frames on fast displays.
+      if (paused === value) return;
       paused = value;
       remainder = 0;
     },

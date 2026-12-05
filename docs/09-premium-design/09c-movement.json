@@ -1,0 +1,3796 @@
+[
+  {
+    "label": "fresh direct entry",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 1,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.18,
+          363.07
+        ],
+        [
+          "skills",
+          403.8,
+          188.95
+        ],
+        [
+          "education",
+          926.74,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.07
+        ],
+        [
+          "activities",
+          403.81,
+          621.81
+        ],
+        [
+          "future",
+          1121.3,
+          586.85
+        ],
+        [
+          "contact",
+          622.69,
+          733.65
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 38,
+      "centers": [
+        [
+          "about",
+          696.42,
+          440.44
+        ],
+        [
+          "projects",
+          1039.29,
+          359.01
+        ],
+        [
+          "skills",
+          398.07,
+          188.95
+        ],
+        [
+          "education",
+          932.17,
+          742.66
+        ],
+        [
+          "achievements",
+          389.31,
+          358.89
+        ],
+        [
+          "activities",
+          401.9,
+          623.14
+        ],
+        [
+          "future",
+          1126.5,
+          589.98
+        ],
+        [
+          "contact",
+          616.86,
+          729.84
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.86,
+      "projects": 5.11,
+      "skills": 5.73,
+      "education": 5.78,
+      "achievements": 4.8,
+      "activities": 2.33,
+      "future": 6.07,
+      "contact": 6.96
+    },
+    "firstDragDisplacement": 42.16
+  },
+  {
+    "label": "reload",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 1,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.18,
+          363.07
+        ],
+        [
+          "skills",
+          403.8,
+          188.95
+        ],
+        [
+          "education",
+          926.74,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.07
+        ],
+        [
+          "activities",
+          403.81,
+          621.81
+        ],
+        [
+          "future",
+          1121.3,
+          586.85
+        ],
+        [
+          "contact",
+          622.69,
+          733.65
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 40,
+      "centers": [
+        [
+          "about",
+          696.57,
+          440.52
+        ],
+        [
+          "projects",
+          1039.24,
+          358.82
+        ],
+        [
+          "skills",
+          397.91,
+          188.95
+        ],
+        [
+          "education",
+          932.48,
+          742.85
+        ],
+        [
+          "achievements",
+          389,
+          358.74
+        ],
+        [
+          "activities",
+          402.07,
+          623.05
+        ],
+        [
+          "future",
+          1126.57,
+          590.2
+        ],
+        [
+          "contact",
+          616.58,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.03,
+      "projects": 5.24,
+      "skills": 5.89,
+      "education": 6.14,
+      "achievements": 5.08,
+      "activities": 2.14,
+      "future": 6.24,
+      "contact": 7.24
+    },
+    "firstDragDisplacement": 47.79
+  },
+  {
+    "label": "header return 1 from /en/about/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 0,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.16,
+          363.09
+        ],
+        [
+          "skills",
+          403.83,
+          188.95
+        ],
+        [
+          "education",
+          926.72,
+          740.66
+        ],
+        [
+          "achievements",
+          391.67,
+          363.09
+        ],
+        [
+          "activities",
+          403.83,
+          621.8
+        ],
+        [
+          "future",
+          1121.27,
+          586.84
+        ],
+        [
+          "contact",
+          622.72,
+          733.67
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 39,
+      "centers": [
+        [
+          "about",
+          696.48,
+          440.47
+        ],
+        [
+          "projects",
+          1039.28,
+          358.93
+        ],
+        [
+          "skills",
+          397.99,
+          188.95
+        ],
+        [
+          "education",
+          932.3,
+          742.73
+        ],
+        [
+          "achievements",
+          389.19,
+          358.82
+        ],
+        [
+          "activities",
+          401.95,
+          623.11
+        ],
+        [
+          "future",
+          1126.54,
+          590.07
+        ],
+        [
+          "contact",
+          616.74,
+          729.8
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.93,
+      "projects": 5.2,
+      "skills": 5.84,
+      "education": 5.95,
+      "achievements": 4.94,
+      "activities": 2.29,
+      "future": 6.18,
+      "contact": 7.12
+    },
+    "firstDragDisplacement": 44.32
+  },
+  {
+    "label": "header return 2 from /en/projects/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.2,
+          363.05
+        ],
+        [
+          "skills",
+          403.77,
+          188.95
+        ],
+        [
+          "education",
+          926.77,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.05
+        ],
+        [
+          "activities",
+          403.8,
+          621.82
+        ],
+        [
+          "future",
+          1121.33,
+          586.86
+        ],
+        [
+          "contact",
+          622.67,
+          733.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 42,
+      "centers": [
+        [
+          "about",
+          696.44,
+          440.45
+        ],
+        [
+          "projects",
+          1039.29,
+          358.98
+        ],
+        [
+          "skills",
+          398.04,
+          188.95
+        ],
+        [
+          "education",
+          932.21,
+          742.68
+        ],
+        [
+          "achievements",
+          389.27,
+          358.86
+        ],
+        [
+          "activities",
+          401.91,
+          623.13
+        ],
+        [
+          "future",
+          1126.52,
+          590.01
+        ],
+        [
+          "contact",
+          616.82,
+          729.83
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.88,
+      "projects": 5.11,
+      "skills": 5.73,
+      "education": 5.8,
+      "achievements": 4.82,
+      "activities": 2.3,
+      "future": 6.07,
+      "contact": 6.98
+    },
+    "firstDragDisplacement": 45.82
+  },
+  {
+    "label": "header return 3 from /en/skills/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 1,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.18,
+          363.07
+        ],
+        [
+          "skills",
+          403.8,
+          188.95
+        ],
+        [
+          "education",
+          926.74,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.07
+        ],
+        [
+          "activities",
+          403.81,
+          621.81
+        ],
+        [
+          "future",
+          1121.3,
+          586.85
+        ],
+        [
+          "contact",
+          622.69,
+          733.65
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 40,
+      "centers": [
+        [
+          "about",
+          696.44,
+          440.45
+        ],
+        [
+          "projects",
+          1039.29,
+          358.98
+        ],
+        [
+          "skills",
+          398.04,
+          188.95
+        ],
+        [
+          "education",
+          932.21,
+          742.68
+        ],
+        [
+          "achievements",
+          389.27,
+          358.86
+        ],
+        [
+          "activities",
+          401.91,
+          623.13
+        ],
+        [
+          "future",
+          1126.52,
+          590.01
+        ],
+        [
+          "contact",
+          616.82,
+          729.83
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.88,
+      "projects": 5.14,
+      "skills": 5.76,
+      "education": 5.83,
+      "achievements": 4.84,
+      "activities": 2.31,
+      "future": 6.1,
+      "contact": 7
+    },
+    "firstDragDisplacement": 43.81
+  },
+  {
+    "label": "header return 4 from /en/education/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 1,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.18,
+          363.07
+        ],
+        [
+          "skills",
+          403.8,
+          188.95
+        ],
+        [
+          "education",
+          926.74,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.07
+        ],
+        [
+          "activities",
+          403.81,
+          621.81
+        ],
+        [
+          "future",
+          1121.3,
+          586.85
+        ],
+        [
+          "contact",
+          622.69,
+          733.65
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 37,
+      "centers": [
+        [
+          "about",
+          696.4,
+          440.43
+        ],
+        [
+          "projects",
+          1039.3,
+          359.04
+        ],
+        [
+          "skills",
+          398.1,
+          188.95
+        ],
+        [
+          "education",
+          932.12,
+          742.63
+        ],
+        [
+          "achievements",
+          389.35,
+          358.91
+        ],
+        [
+          "activities",
+          401.88,
+          623.14
+        ],
+        [
+          "future",
+          1126.49,
+          589.95
+        ],
+        [
+          "contact",
+          616.9,
+          729.86
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.84,
+      "projects": 5.1,
+      "skills": 5.7,
+      "education": 5.73,
+      "achievements": 4.76,
+      "activities": 2.34,
+      "future": 6.05,
+      "contact": 6.92
+    },
+    "firstDragDisplacement": 40.17
+  },
+  {
+    "label": "header return 5 from /en/achievements/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.2,
+          363.05
+        ],
+        [
+          "skills",
+          403.77,
+          188.95
+        ],
+        [
+          "education",
+          926.77,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.05
+        ],
+        [
+          "activities",
+          403.8,
+          621.82
+        ],
+        [
+          "future",
+          1121.33,
+          586.86
+        ],
+        [
+          "contact",
+          622.67,
+          733.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 44,
+      "centers": [
+        [
+          "about",
+          696.5,
+          440.48
+        ],
+        [
+          "projects",
+          1039.28,
+          358.91
+        ],
+        [
+          "skills",
+          397.97,
+          188.95
+        ],
+        [
+          "education",
+          932.34,
+          742.75
+        ],
+        [
+          "achievements",
+          389.15,
+          358.8
+        ],
+        [
+          "activities",
+          401.97,
+          623.1
+        ],
+        [
+          "future",
+          1126.55,
+          590.1
+        ],
+        [
+          "contact",
+          616.7,
+          729.79
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.95,
+      "projects": 5.16,
+      "skills": 5.8,
+      "education": 5.95,
+      "achievements": 4.94,
+      "activities": 2.23,
+      "future": 6.14,
+      "contact": 7.1
+    },
+    "firstDragDisplacement": 41.9
+  },
+  {
+    "label": "header return 6 from /en/activities/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.2,
+          363.05
+        ],
+        [
+          "skills",
+          403.77,
+          188.95
+        ],
+        [
+          "education",
+          926.77,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.05
+        ],
+        [
+          "activities",
+          403.8,
+          621.82
+        ],
+        [
+          "future",
+          1121.33,
+          586.86
+        ],
+        [
+          "contact",
+          622.67,
+          733.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 44,
+      "centers": [
+        [
+          "about",
+          696.52,
+          440.49
+        ],
+        [
+          "projects",
+          1039.27,
+          358.89
+        ],
+        [
+          "skills",
+          397.95,
+          188.95
+        ],
+        [
+          "education",
+          932.37,
+          742.78
+        ],
+        [
+          "achievements",
+          389.11,
+          358.78
+        ],
+        [
+          "activities",
+          401.99,
+          623.09
+        ],
+        [
+          "future",
+          1126.56,
+          590.12
+        ],
+        [
+          "contact",
+          616.67,
+          729.78
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.97,
+      "projects": 5.17,
+      "skills": 5.82,
+      "education": 5.98,
+      "achievements": 4.97,
+      "activities": 2.21,
+      "future": 6.16,
+      "contact": 7.13
+    },
+    "firstDragDisplacement": 43.18
+  },
+  {
+    "label": "header return 7 from /en/future/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 1,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.18,
+          363.07
+        ],
+        [
+          "skills",
+          403.8,
+          188.95
+        ],
+        [
+          "education",
+          926.74,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.07
+        ],
+        [
+          "activities",
+          403.81,
+          621.81
+        ],
+        [
+          "future",
+          1121.3,
+          586.85
+        ],
+        [
+          "contact",
+          622.69,
+          733.65
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 37,
+      "centers": [
+        [
+          "about",
+          696.4,
+          440.43
+        ],
+        [
+          "projects",
+          1039.3,
+          359.04
+        ],
+        [
+          "skills",
+          398.1,
+          188.95
+        ],
+        [
+          "education",
+          932.12,
+          742.63
+        ],
+        [
+          "achievements",
+          389.35,
+          358.91
+        ],
+        [
+          "activities",
+          401.88,
+          623.14
+        ],
+        [
+          "future",
+          1126.49,
+          589.95
+        ],
+        [
+          "contact",
+          616.9,
+          729.86
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.84,
+      "projects": 5.1,
+      "skills": 5.7,
+      "education": 5.73,
+      "achievements": 4.76,
+      "activities": 2.34,
+      "future": 6.05,
+      "contact": 6.92
+    },
+    "firstDragDisplacement": 40.77
+  },
+  {
+    "label": "header return 8 from /en/contact/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.2,
+          363.05
+        ],
+        [
+          "skills",
+          403.77,
+          188.95
+        ],
+        [
+          "education",
+          926.77,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.05
+        ],
+        [
+          "activities",
+          403.8,
+          621.82
+        ],
+        [
+          "future",
+          1121.33,
+          586.86
+        ],
+        [
+          "contact",
+          622.67,
+          733.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 44,
+      "centers": [
+        [
+          "about",
+          696.52,
+          440.49
+        ],
+        [
+          "projects",
+          1039.27,
+          358.89
+        ],
+        [
+          "skills",
+          397.95,
+          188.95
+        ],
+        [
+          "education",
+          932.37,
+          742.78
+        ],
+        [
+          "achievements",
+          389.11,
+          358.78
+        ],
+        [
+          "activities",
+          401.99,
+          623.09
+        ],
+        [
+          "future",
+          1126.56,
+          590.12
+        ],
+        [
+          "contact",
+          616.67,
+          729.78
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.97,
+      "projects": 5.17,
+      "skills": 5.82,
+      "education": 5.98,
+      "achievements": 4.97,
+      "activities": 2.21,
+      "future": 6.16,
+      "contact": 7.13
+    },
+    "firstDragDisplacement": 40.37
+  },
+  {
+    "label": "header return 9 from /en/privacy/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.22,
+          363.03
+        ],
+        [
+          "skills",
+          403.74,
+          188.95
+        ],
+        [
+          "education",
+          926.8,
+          740.68
+        ],
+        [
+          "achievements",
+          391.65,
+          363.02
+        ],
+        [
+          "activities",
+          403.78,
+          621.83
+        ],
+        [
+          "future",
+          1121.36,
+          586.88
+        ],
+        [
+          "contact",
+          622.64,
+          733.61
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 45,
+      "centers": [
+        [
+          "about",
+          696.57,
+          440.52
+        ],
+        [
+          "projects",
+          1039.24,
+          358.82
+        ],
+        [
+          "skills",
+          397.91,
+          188.95
+        ],
+        [
+          "education",
+          932.48,
+          742.85
+        ],
+        [
+          "achievements",
+          389,
+          358.74
+        ],
+        [
+          "activities",
+          402.07,
+          623.05
+        ],
+        [
+          "future",
+          1126.57,
+          590.2
+        ],
+        [
+          "contact",
+          616.58,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.03,
+      "projects": 5.18,
+      "skills": 5.83,
+      "education": 6.08,
+      "achievements": 5.03,
+      "activities": 2.1,
+      "future": 6.18,
+      "contact": 7.18
+    },
+    "firstDragDisplacement": 36.54
+  },
+  {
+    "label": "header return 10 from /en/about/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.22,
+          363.03
+        ],
+        [
+          "skills",
+          403.74,
+          188.95
+        ],
+        [
+          "education",
+          926.8,
+          740.68
+        ],
+        [
+          "achievements",
+          391.65,
+          363.02
+        ],
+        [
+          "activities",
+          403.78,
+          621.83
+        ],
+        [
+          "future",
+          1121.36,
+          586.88
+        ],
+        [
+          "contact",
+          622.64,
+          733.61
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 44,
+      "centers": [
+        [
+          "about",
+          696.57,
+          440.52
+        ],
+        [
+          "projects",
+          1039.24,
+          358.82
+        ],
+        [
+          "skills",
+          397.91,
+          188.95
+        ],
+        [
+          "education",
+          932.48,
+          742.85
+        ],
+        [
+          "achievements",
+          389,
+          358.74
+        ],
+        [
+          "activities",
+          402.07,
+          623.05
+        ],
+        [
+          "future",
+          1126.57,
+          590.2
+        ],
+        [
+          "contact",
+          616.58,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.03,
+      "projects": 5.18,
+      "skills": 5.83,
+      "education": 6.08,
+      "achievements": 5.03,
+      "activities": 2.1,
+      "future": 6.18,
+      "contact": 7.18
+    },
+    "firstDragDisplacement": 37.01
+  },
+  {
+    "label": "header return 11 from /en/projects/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.22,
+          363.03
+        ],
+        [
+          "skills",
+          403.74,
+          188.95
+        ],
+        [
+          "education",
+          926.8,
+          740.68
+        ],
+        [
+          "achievements",
+          391.65,
+          363.02
+        ],
+        [
+          "activities",
+          403.78,
+          621.83
+        ],
+        [
+          "future",
+          1121.36,
+          586.88
+        ],
+        [
+          "contact",
+          622.64,
+          733.61
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 45,
+      "centers": [
+        [
+          "about",
+          696.59,
+          440.53
+        ],
+        [
+          "projects",
+          1039.22,
+          358.81
+        ],
+        [
+          "skills",
+          397.9,
+          188.95
+        ],
+        [
+          "education",
+          932.51,
+          742.87
+        ],
+        [
+          "achievements",
+          388.96,
+          358.72
+        ],
+        [
+          "activities",
+          402.09,
+          623.04
+        ],
+        [
+          "future",
+          1126.57,
+          590.22
+        ],
+        [
+          "contact",
+          616.55,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.05,
+      "projects": 5.18,
+      "skills": 5.84,
+      "education": 6.12,
+      "achievements": 5.07,
+      "activities": 2.08,
+      "future": 6.19,
+      "contact": 7.2
+    },
+    "firstDragDisplacement": 41.04
+  },
+  {
+    "label": "header return 12 from /en/skills/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.22,
+          363.03
+        ],
+        [
+          "skills",
+          403.74,
+          188.95
+        ],
+        [
+          "education",
+          926.8,
+          740.68
+        ],
+        [
+          "achievements",
+          391.65,
+          363.02
+        ],
+        [
+          "activities",
+          403.78,
+          621.83
+        ],
+        [
+          "future",
+          1121.36,
+          586.88
+        ],
+        [
+          "contact",
+          622.64,
+          733.61
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 45,
+      "centers": [
+        [
+          "about",
+          696.61,
+          440.54
+        ],
+        [
+          "projects",
+          1039.21,
+          358.79
+        ],
+        [
+          "skills",
+          397.89,
+          188.95
+        ],
+        [
+          "education",
+          932.54,
+          742.89
+        ],
+        [
+          "achievements",
+          388.92,
+          358.71
+        ],
+        [
+          "activities",
+          402.12,
+          623.02
+        ],
+        [
+          "future",
+          1126.56,
+          590.25
+        ],
+        [
+          "contact",
+          616.53,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.07,
+      "projects": 5.19,
+      "skills": 5.85,
+      "education": 6.15,
+      "achievements": 5.1,
+      "activities": 2.04,
+      "future": 6.2,
+      "contact": 7.22
+    },
+    "firstDragDisplacement": 43.9
+  },
+  {
+    "label": "header return 13 from /en/education/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 0,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.16,
+          363.09
+        ],
+        [
+          "skills",
+          403.83,
+          188.95
+        ],
+        [
+          "education",
+          926.72,
+          740.66
+        ],
+        [
+          "achievements",
+          391.67,
+          363.09
+        ],
+        [
+          "activities",
+          403.83,
+          621.8
+        ],
+        [
+          "future",
+          1121.27,
+          586.84
+        ],
+        [
+          "contact",
+          622.72,
+          733.67
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 35,
+      "centers": [
+        [
+          "about",
+          696.35,
+          440.4
+        ],
+        [
+          "projects",
+          1039.29,
+          359.14
+        ],
+        [
+          "skills",
+          398.2,
+          188.95
+        ],
+        [
+          "education",
+          931.98,
+          742.55
+        ],
+        [
+          "achievements",
+          389.48,
+          359
+        ],
+        [
+          "activities",
+          401.84,
+          623.16
+        ],
+        [
+          "future",
+          1126.42,
+          589.85
+        ],
+        [
+          "contact",
+          617.05,
+          729.92
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.78,
+      "projects": 5.04,
+      "skills": 5.63,
+      "education": 5.59,
+      "achievements": 4.64,
+      "activities": 2.41,
+      "future": 5.97,
+      "contact": 6.8
+    },
+    "firstDragDisplacement": 44.14
+  },
+  {
+    "label": "header return 14 from /en/achievements/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.25,
+          363
+        ],
+        [
+          "skills",
+          403.69,
+          188.95
+        ],
+        [
+          "education",
+          926.83,
+          740.69
+        ],
+        [
+          "achievements",
+          391.64,
+          362.99
+        ],
+        [
+          "activities",
+          403.76,
+          621.85
+        ],
+        [
+          "future",
+          1121.4,
+          586.9
+        ],
+        [
+          "contact",
+          622.6,
+          733.58
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 44,
+      "centers": [
+        [
+          "about",
+          696.59,
+          440.53
+        ],
+        [
+          "projects",
+          1039.22,
+          358.81
+        ],
+        [
+          "skills",
+          397.9,
+          188.95
+        ],
+        [
+          "education",
+          932.51,
+          742.87
+        ],
+        [
+          "achievements",
+          388.96,
+          358.72
+        ],
+        [
+          "activities",
+          402.09,
+          623.04
+        ],
+        [
+          "future",
+          1126.57,
+          590.22
+        ],
+        [
+          "contact",
+          616.55,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.05,
+      "projects": 5.14,
+      "skills": 5.79,
+      "education": 6.08,
+      "achievements": 5.04,
+      "activities": 2.05,
+      "future": 6.14,
+      "contact": 7.16
+    },
+    "firstDragDisplacement": 38.52
+  },
+  {
+    "label": "header return 15 from /en/activities/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 1,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.18,
+          363.07
+        ],
+        [
+          "skills",
+          403.8,
+          188.95
+        ],
+        [
+          "education",
+          926.74,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.07
+        ],
+        [
+          "activities",
+          403.81,
+          621.81
+        ],
+        [
+          "future",
+          1121.3,
+          586.85
+        ],
+        [
+          "contact",
+          622.69,
+          733.65
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 36,
+      "centers": [
+        [
+          "about",
+          696.35,
+          440.4
+        ],
+        [
+          "projects",
+          1039.29,
+          359.14
+        ],
+        [
+          "skills",
+          398.2,
+          188.95
+        ],
+        [
+          "education",
+          931.98,
+          742.55
+        ],
+        [
+          "achievements",
+          389.48,
+          359
+        ],
+        [
+          "activities",
+          401.84,
+          623.16
+        ],
+        [
+          "future",
+          1126.42,
+          589.85
+        ],
+        [
+          "contact",
+          617.05,
+          729.92
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.78,
+      "projects": 5.01,
+      "skills": 5.6,
+      "education": 5.57,
+      "achievements": 4.62,
+      "activities": 2.39,
+      "future": 5.93,
+      "contact": 6.76
+    },
+    "firstDragDisplacement": 40.93
+  },
+  {
+    "label": "header return 16 from /en/future/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.2,
+          363.05
+        ],
+        [
+          "skills",
+          403.77,
+          188.95
+        ],
+        [
+          "education",
+          926.77,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.05
+        ],
+        [
+          "activities",
+          403.8,
+          621.82
+        ],
+        [
+          "future",
+          1121.33,
+          586.86
+        ],
+        [
+          "contact",
+          622.67,
+          733.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 45,
+      "centers": [
+        [
+          "about",
+          696.61,
+          440.54
+        ],
+        [
+          "projects",
+          1039.21,
+          358.79
+        ],
+        [
+          "skills",
+          397.89,
+          188.95
+        ],
+        [
+          "education",
+          932.54,
+          742.89
+        ],
+        [
+          "achievements",
+          388.92,
+          358.71
+        ],
+        [
+          "activities",
+          402.12,
+          623.02
+        ],
+        [
+          "future",
+          1126.56,
+          590.25
+        ],
+        [
+          "contact",
+          616.53,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.07,
+      "projects": 5.22,
+      "skills": 5.88,
+      "education": 6.18,
+      "achievements": 5.13,
+      "activities": 2.06,
+      "future": 6.23,
+      "contact": 7.26
+    },
+    "firstDragDisplacement": 36.18
+  },
+  {
+    "label": "header return 17 from /en/contact/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.2,
+          363.05
+        ],
+        [
+          "skills",
+          403.77,
+          188.95
+        ],
+        [
+          "education",
+          926.77,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.05
+        ],
+        [
+          "activities",
+          403.8,
+          621.82
+        ],
+        [
+          "future",
+          1121.33,
+          586.86
+        ],
+        [
+          "contact",
+          622.67,
+          733.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 45,
+      "centers": [
+        [
+          "about",
+          696.63,
+          440.55
+        ],
+        [
+          "projects",
+          1039.19,
+          358.77
+        ],
+        [
+          "skills",
+          397.88,
+          188.95
+        ],
+        [
+          "education",
+          932.57,
+          742.91
+        ],
+        [
+          "achievements",
+          388.88,
+          358.7
+        ],
+        [
+          "activities",
+          402.15,
+          623.01
+        ],
+        [
+          "future",
+          1126.56,
+          590.27
+        ],
+        [
+          "contact",
+          616.5,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.1,
+      "projects": 5.22,
+      "skills": 5.89,
+      "education": 6.22,
+      "achievements": 5.16,
+      "activities": 2.03,
+      "future": 6.24,
+      "contact": 7.28
+    },
+    "firstDragDisplacement": 37.29
+  },
+  {
+    "label": "header return 18 from /en/privacy/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.25,
+          363
+        ],
+        [
+          "skills",
+          403.69,
+          188.95
+        ],
+        [
+          "education",
+          926.83,
+          740.69
+        ],
+        [
+          "achievements",
+          391.64,
+          362.99
+        ],
+        [
+          "activities",
+          403.76,
+          621.85
+        ],
+        [
+          "future",
+          1121.4,
+          586.9
+        ],
+        [
+          "contact",
+          622.6,
+          733.58
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 42,
+      "centers": [
+        [
+          "about",
+          696.53,
+          440.5
+        ],
+        [
+          "projects",
+          1039.26,
+          358.86
+        ],
+        [
+          "skills",
+          397.94,
+          188.95
+        ],
+        [
+          "education",
+          932.41,
+          742.8
+        ],
+        [
+          "achievements",
+          389.07,
+          358.77
+        ],
+        [
+          "activities",
+          402.02,
+          623.08
+        ],
+        [
+          "future",
+          1126.56,
+          590.15
+        ],
+        [
+          "contact",
+          616.64,
+          729.78
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.98,
+      "projects": 5.12,
+      "skills": 5.75,
+      "education": 5.97,
+      "achievements": 4.94,
+      "activities": 2.13,
+      "future": 6.1,
+      "contact": 7.07
+    },
+    "firstDragDisplacement": 45.01
+  },
+  {
+    "label": "header return 19 from /en/about/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.22,
+          363.03
+        ],
+        [
+          "skills",
+          403.74,
+          188.95
+        ],
+        [
+          "education",
+          926.8,
+          740.68
+        ],
+        [
+          "achievements",
+          391.65,
+          363.02
+        ],
+        [
+          "activities",
+          403.78,
+          621.83
+        ],
+        [
+          "future",
+          1121.36,
+          586.88
+        ],
+        [
+          "contact",
+          622.64,
+          733.61
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 42,
+      "centers": [
+        [
+          "about",
+          696.5,
+          440.48
+        ],
+        [
+          "projects",
+          1039.28,
+          358.91
+        ],
+        [
+          "skills",
+          397.97,
+          188.95
+        ],
+        [
+          "education",
+          932.34,
+          742.75
+        ],
+        [
+          "achievements",
+          389.15,
+          358.8
+        ],
+        [
+          "activities",
+          401.97,
+          623.1
+        ],
+        [
+          "future",
+          1126.55,
+          590.1
+        ],
+        [
+          "contact",
+          616.7,
+          729.79
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.95,
+      "projects": 5.13,
+      "skills": 5.77,
+      "education": 5.91,
+      "achievements": 4.9,
+      "activities": 2.21,
+      "future": 6.11,
+      "contact": 7.06
+    },
+    "firstDragDisplacement": 41.48
+  },
+  {
+    "label": "header return 20 from /en/projects/",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.2,
+          363.05
+        ],
+        [
+          "skills",
+          403.77,
+          188.95
+        ],
+        [
+          "education",
+          926.77,
+          740.67
+        ],
+        [
+          "achievements",
+          391.66,
+          363.05
+        ],
+        [
+          "activities",
+          403.8,
+          621.82
+        ],
+        [
+          "future",
+          1121.33,
+          586.86
+        ],
+        [
+          "contact",
+          622.67,
+          733.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 43,
+      "centers": [
+        [
+          "about",
+          696.52,
+          440.49
+        ],
+        [
+          "projects",
+          1039.27,
+          358.89
+        ],
+        [
+          "skills",
+          397.95,
+          188.95
+        ],
+        [
+          "education",
+          932.37,
+          742.78
+        ],
+        [
+          "achievements",
+          389.11,
+          358.78
+        ],
+        [
+          "activities",
+          401.99,
+          623.09
+        ],
+        [
+          "future",
+          1126.56,
+          590.12
+        ],
+        [
+          "contact",
+          616.67,
+          729.78
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.97,
+      "projects": 5.17,
+      "skills": 5.82,
+      "education": 5.98,
+      "achievements": 4.97,
+      "activities": 2.21,
+      "future": 6.16,
+      "contact": 7.13
+    },
+    "firstDragDisplacement": 46.45
+  },
+  {
+    "label": "return from project detail",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.22,
+          363.03
+        ],
+        [
+          "skills",
+          403.74,
+          188.95
+        ],
+        [
+          "education",
+          926.8,
+          740.68
+        ],
+        [
+          "achievements",
+          391.65,
+          363.02
+        ],
+        [
+          "activities",
+          403.78,
+          621.83
+        ],
+        [
+          "future",
+          1121.36,
+          586.88
+        ],
+        [
+          "contact",
+          622.64,
+          733.61
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 43,
+      "centers": [
+        [
+          "about",
+          696.5,
+          440.48
+        ],
+        [
+          "projects",
+          1039.28,
+          358.91
+        ],
+        [
+          "skills",
+          397.97,
+          188.95
+        ],
+        [
+          "education",
+          932.34,
+          742.75
+        ],
+        [
+          "achievements",
+          389.15,
+          358.8
+        ],
+        [
+          "activities",
+          401.97,
+          623.1
+        ],
+        [
+          "future",
+          1126.55,
+          590.1
+        ],
+        [
+          "contact",
+          616.7,
+          729.79
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.95,
+      "projects": 5.13,
+      "skills": 5.77,
+      "education": 5.91,
+      "achievements": 4.9,
+      "activities": 2.21,
+      "future": 6.11,
+      "contact": 7.06
+    },
+    "firstDragDisplacement": 42.08
+  },
+  {
+    "label": "browser Back to Home",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 58,
+      "centers": [
+        [
+          "about",
+          745.45,
+          454.4
+        ],
+        [
+          "projects",
+          1056.31,
+          352.68
+        ],
+        [
+          "skills",
+          398.33,
+          188.95
+        ],
+        [
+          "education",
+          932.95,
+          743.48
+        ],
+        [
+          "achievements",
+          387.78,
+          358.82
+        ],
+        [
+          "activities",
+          403.46,
+          622.29
+        ],
+        [
+          "future",
+          1125.71,
+          590.73
+        ],
+        [
+          "contact",
+          616.4,
+          730.17
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 100,
+      "centers": [
+        [
+          "about",
+          692.85,
+          440.02
+        ],
+        [
+          "projects",
+          1037.18,
+          357.13
+        ],
+        [
+          "skills",
+          400.47,
+          188.95
+        ],
+        [
+          "education",
+          932.49,
+          744.33
+        ],
+        [
+          "achievements",
+          386.16,
+          359.84
+        ],
+        [
+          "activities",
+          406.54,
+          620.54
+        ],
+        [
+          "future",
+          1122.63,
+          591.03
+        ],
+        [
+          "contact",
+          617.92,
+          731.84
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 54.53,
+      "projects": 19.64,
+      "skills": 2.14,
+      "education": 0.97,
+      "achievements": 1.91,
+      "activities": 3.54,
+      "future": 3.09,
+      "contact": 2.26
+    },
+    "firstDragDisplacement": 41.48
+  },
+  {
+    "label": "browser Forward to Home",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 3,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.29,
+          362.97
+        ],
+        [
+          "skills",
+          403.64,
+          188.95
+        ],
+        [
+          "education",
+          926.87,
+          740.7
+        ],
+        [
+          "achievements",
+          391.63,
+          362.96
+        ],
+        [
+          "activities",
+          403.73,
+          621.86
+        ],
+        [
+          "future",
+          1121.45,
+          586.92
+        ],
+        [
+          "contact",
+          622.55,
+          733.54
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 46,
+      "centers": [
+        [
+          "about",
+          696.59,
+          440.53
+        ],
+        [
+          "projects",
+          1039.22,
+          358.81
+        ],
+        [
+          "skills",
+          397.9,
+          188.95
+        ],
+        [
+          "education",
+          932.51,
+          742.87
+        ],
+        [
+          "achievements",
+          388.96,
+          358.72
+        ],
+        [
+          "activities",
+          402.09,
+          623.04
+        ],
+        [
+          "future",
+          1126.57,
+          590.22
+        ],
+        [
+          "contact",
+          616.55,
+          729.76
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 1.05,
+      "projects": 5.09,
+      "skills": 5.74,
+      "education": 6.04,
+      "achievements": 5.01,
+      "activities": 2.02,
+      "future": 6.09,
+      "contact": 7.09
+    },
+    "firstDragDisplacement": 42.62
+  },
+  {
+    "label": "browser Back from preview detail link",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 115,
+      "centers": [
+        [
+          "about",
+          675.2,
+          453.99
+        ],
+        [
+          "projects",
+          1049.95,
+          350.19
+        ],
+        [
+          "skills",
+          404.46,
+          188.95
+        ],
+        [
+          "education",
+          932.26,
+          744.32
+        ],
+        [
+          "achievements",
+          378.61,
+          359.29
+        ],
+        [
+          "activities",
+          394.59,
+          627.25
+        ],
+        [
+          "future",
+          1128.06,
+          608.07
+        ],
+        [
+          "contact",
+          614.64,
+          742.28
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 159,
+      "centers": [
+        [
+          "about",
+          704.71,
+          439.02
+        ],
+        [
+          "projects",
+          1033.73,
+          362.79
+        ],
+        [
+          "skills",
+          403.57,
+          188.95
+        ],
+        [
+          "education",
+          930.52,
+          744.92
+        ],
+        [
+          "achievements",
+          387.66,
+          362.3
+        ],
+        [
+          "activities",
+          411.93,
+          617.04
+        ],
+        [
+          "future",
+          1117.17,
+          586.96
+        ],
+        [
+          "contact",
+          621.4,
+          732.13
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 33.09,
+      "projects": 20.54,
+      "skills": 0.89,
+      "education": 1.84,
+      "achievements": 9.54,
+      "activities": 20.12,
+      "future": 23.75,
+      "contact": 12.2
+    },
+    "firstDragDisplacement": 39.67
+  },
+  {
+    "label": "foreground tab",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 174,
+      "centers": [
+        [
+          "about",
+          750.67,
+          453.08
+        ],
+        [
+          "projects",
+          1056.33,
+          351.58
+        ],
+        [
+          "skills",
+          404.72,
+          188.95
+        ],
+        [
+          "education",
+          929.42,
+          744.84
+        ],
+        [
+          "achievements",
+          386.5,
+          362.18
+        ],
+        [
+          "activities",
+          410.31,
+          617.91
+        ],
+        [
+          "future",
+          1117,
+          589.41
+        ],
+        [
+          "contact",
+          623.47,
+          734.63
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 218,
+      "centers": [
+        [
+          "about",
+          695.61,
+          441.89
+        ],
+        [
+          "projects",
+          1035.17,
+          360.89
+        ],
+        [
+          "skills",
+          407.07,
+          188.95
+        ],
+        [
+          "education",
+          927.12,
+          744.44
+        ],
+        [
+          "achievements",
+          387.69,
+          363.59
+        ],
+        [
+          "activities",
+          409.51,
+          617.78
+        ],
+        [
+          "future",
+          1115.77,
+          589.2
+        ],
+        [
+          "contact",
+          625.88,
+          736.56
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 56.19,
+      "projects": 23.12,
+      "skills": 2.35,
+      "education": 2.33,
+      "achievements": 1.85,
+      "activities": 0.81,
+      "future": 1.25,
+      "contact": 3.09
+    },
+    "firstDragDisplacement": 39.94
+  },
+  {
+    "label": "first visible entry after background reload",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 2,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.22,
+          363.03
+        ],
+        [
+          "skills",
+          403.74,
+          188.95
+        ],
+        [
+          "education",
+          926.8,
+          740.68
+        ],
+        [
+          "achievements",
+          391.65,
+          363.02
+        ],
+        [
+          "activities",
+          403.78,
+          621.83
+        ],
+        [
+          "future",
+          1121.36,
+          586.88
+        ],
+        [
+          "contact",
+          622.64,
+          733.61
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 43,
+      "centers": [
+        [
+          "about",
+          696.5,
+          440.48
+        ],
+        [
+          "projects",
+          1039.28,
+          358.91
+        ],
+        [
+          "skills",
+          397.97,
+          188.95
+        ],
+        [
+          "education",
+          932.34,
+          742.75
+        ],
+        [
+          "achievements",
+          389.15,
+          358.8
+        ],
+        [
+          "activities",
+          401.97,
+          623.1
+        ],
+        [
+          "future",
+          1126.55,
+          590.1
+        ],
+        [
+          "contact",
+          616.7,
+          729.79
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.95,
+      "projects": 5.13,
+      "skills": 5.77,
+      "education": 5.91,
+      "achievements": 4.9,
+      "activities": 2.21,
+      "future": 6.11,
+      "contact": 7.06
+    },
+    "firstDragDisplacement": 41.2
+  },
+  {
+    "label": "motion after direct switch and close",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 170,
+      "centers": [
+        [
+          "about",
+          708.31,
+          465.38
+        ],
+        [
+          "projects",
+          1036.57,
+          355.49
+        ],
+        [
+          "skills",
+          400.08,
+          237.61
+        ],
+        [
+          "education",
+          931.9,
+          746.03
+        ],
+        [
+          "achievements",
+          317.41,
+          424.14
+        ],
+        [
+          "activities",
+          398.89,
+          626.13
+        ],
+        [
+          "future",
+          1126.28,
+          608.08
+        ],
+        [
+          "contact",
+          624.14,
+          757.09
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 214,
+      "centers": [
+        [
+          "about",
+          697.4,
+          437.67
+        ],
+        [
+          "projects",
+          1029.6,
+          362.21
+        ],
+        [
+          "skills",
+          407.3,
+          188.95
+        ],
+        [
+          "education",
+          926.53,
+          744.17
+        ],
+        [
+          "achievements",
+          399.28,
+          353.64
+        ],
+        [
+          "activities",
+          411.74,
+          616.13
+        ],
+        [
+          "future",
+          1113.91,
+          585.4
+        ],
+        [
+          "contact",
+          627.22,
+          733.18
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 29.78,
+      "projects": 9.68,
+      "skills": 49.19,
+      "education": 5.68,
+      "achievements": 108.04,
+      "activities": 16.28,
+      "future": 25.83,
+      "contact": 24.11
+    },
+    "firstDragDisplacement": 44.27
+  },
+  {
+    "label": "history entry after keyboard focus",
+    "start": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 3,
+      "centers": [
+        [
+          "about",
+          695.67,
+          440.02
+        ],
+        [
+          "projects",
+          1036.25,
+          363
+        ],
+        [
+          "skills",
+          403.69,
+          188.95
+        ],
+        [
+          "education",
+          926.83,
+          740.69
+        ],
+        [
+          "achievements",
+          391.64,
+          362.99
+        ],
+        [
+          "activities",
+          403.76,
+          621.85
+        ],
+        [
+          "future",
+          1121.4,
+          586.9
+        ],
+        [
+          "contact",
+          622.6,
+          733.58
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "end": {
+      "physicsInitialized": true,
+      "bodyCount": 8,
+      "continuousMotionRunning": true,
+      "pointerDraggingEnabled": true,
+      "suspensionReasons": [],
+      "recentFrameCount": 39,
+      "centers": [
+        [
+          "about",
+          696.52,
+          440.49
+        ],
+        [
+          "projects",
+          1039.27,
+          358.89
+        ],
+        [
+          "skills",
+          397.95,
+          188.95
+        ],
+        [
+          "education",
+          932.37,
+          742.78
+        ],
+        [
+          "achievements",
+          389.11,
+          358.78
+        ],
+        [
+          "activities",
+          401.99,
+          623.09
+        ],
+        [
+          "future",
+          1126.56,
+          590.12
+        ],
+        [
+          "contact",
+          616.67,
+          729.78
+        ]
+      ],
+      "lifecycle": {
+        "shows": [
+          false,
+          true
+        ],
+        "maxPending": 1
+      }
+    },
+    "displacement": {
+      "about": 0.97,
+      "projects": 5.1,
+      "skills": 5.74,
+      "education": 5.92,
+      "achievements": 4.91,
+      "activities": 2.16,
+      "future": 6.08,
+      "contact": 7.04
+    },
+    "firstDragDisplacement": 63.23
+  }
+]

@@ -79,3 +79,21 @@ Investigated owner-reported first-load and laptop touchpad dragging regressions 
 ## 2026-12-05 — Step 09A owner acceptance and checkpoint (`v0.5.1-physics-stable`)
 
 The owner manually tested the Step 09A fixes and confirmed that first-load floating/dragging and laptop touchpad dragging work as intended. Because Step 09A spatial layout sizing (`src/styles/site.css`) and Step 09 visual edits share the same stylesheet and tested DOM, they are preserved together as a combined working checkpoint on `main` at tag `v0.5.1-physics-stable`. **Important:** Only the Step 09A physics and touchpad fixes are accepted; the initial Step 09 visual improvements remain insufficient and have **not** received owner approval.
+
+## 2026-12-05 — Step 09B major manga visual redesign
+
+Codex resumed from the owner-accepted physics checkpoint `v0.5.1-physics-stable`. Reframed the campus scene with dark plum navigation, a script-free compact menu, translucent iridescent bubbles, a neutral Profile emblem and numbered Projects previews. Used the installed Impeccable 4.13.2 guidance and the approved Taste Skill 2.5 project-list reference. The four physics and interaction modules match the checkpoint. Impeccable reported no mechanical design findings.
+
+Passed the production build, 12 simulation checks and the Step 08B, 08C, 08D and 09A Edge suites. Verified the 13 requested viewport sizes, native menu keyboard and script-free navigation, and matching no-cache production responses. Preserved [the design record](09-premium-design/09b-major-redesign.md), [verification](09-premium-design/09b-verification.md), [before-and-after captures](09-premium-design/09b-before-after.md), [browser recording](09-premium-design/09b-browser-demonstration.mp4), [exact prompt](ai-evidence/09b-major-redesign-prompt.md) and [Codex response](ai-evidence/09b-major-redesign-response.md). Visual approval and physical touchpad retesting of Step 09B are pending owner review.
+
+## 2026-12-05 — Step 09C physics lifecycle and animation smoothness
+
+The owner accepted eight of nine Step 09B checks, including the visual redesign, 58 px masthead, mouse and physical touchpad dragging, movable Profile, expansion/collapse, outside dismissal and direct switching. The owner reported that floating could stall on homepage entry and raised a separate concern about expansion smoothness.
+
+Codex reproduced a native cached Back return held by a stale keyboard lock, a duplicate frame queue during collapse and a lost pause preference. Ordinary untouched foreground visits moved in the test browser. Consolidated lifecycle reconciliation and frame scheduling, preserved same-tab pause and synchronized preview content and compositing with the existing geometry transitions. The settled Step 09B design is preserved.
+
+Passed the build, 12 simulation checks, four existing Edge suites, three new regression cases and 30 rendered movement checks. Verified 13 viewport sizes and all 21 no-cache responses against the build. Preserved [diagnosis](09-premium-design/09c-lifecycle-fix.md), [animation analysis](09-premium-design/09c-animation-analysis.md), [verification and movement](09-premium-design/09c-verification.md), [browser recording](09-premium-design/09c-browser-demonstration.mp4), [exact prompt](ai-evidence/09c-lifecycle-fix-prompt.md) and [Codex response](ai-evidence/09c-lifecycle-fix-response.md). Step 09C is pending owner acceptance.
+
+The owner subsequently reported the same symptom while using port 4210 because port 4216 was unavailable. Direct HTTP requests showed that 4210 served the current files through Python's standard static server without a cache policy. The owner's earlier browser cache state remains unverified. Restored port 4216 and added `scripts/preview.py` so local preview consistently serves the current build with `no-store`, including after conditional requests. All 21 asset responses matched the build. An isolated browser run again observed first-load movement and movement after header and history returns.
+
+The owner rejected the Step 09C motion and requested a rollback. Restored the interaction controllers to v0.5.1-physics-stable and the styles to the saved Step 09B build. The build and both local URLs responded successfully. The owner-reported startup stall on Step 09B remains open. Earlier results are historical evidence.
