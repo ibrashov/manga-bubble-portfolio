@@ -1,0 +1,10 @@
+# Step 14C Prompt Record
+
+Saved owner prompt summary for Step 14C — Cinematic Manga Animations, Page Transitions and Interactive Internal Pages (December 6, 2026):
+
+- Preserve accepted Step 14B in a local checkpoint commit (`feat: preserve interactive spatial bubble experience across mobile and desktop`, local tag `v1.0.1`, not deployed yet; keep `v1.0.0` at `b80af0714ffcc78a208a36309c00e6b646abfe7b` and live InfinityFree deployment untouched).
+- Implement a coherent, lightweight, static-host-compatible manga motion design system across all 9 internal section pages and 5 approved project case-study pages (EN, RU, KK):
+  - Shared CSS motion tokens (`--motion-micro`, `--motion-reveal`, `--motion-entrance`, `--motion-transition`, `--motion-stagger`, `--ease-manga`), View Transitions API cross-document transitions (`@view-transition { navigation: auto; }`) with progressive-enhancement ink-panel entrance fallback.
+  - Strictly protect the homepage lifecycle, `pageshow`/`pagehide`, `visibilitychange`, BFCache, pointer events, reduced motion, Pause/Resume preference, and floating physics.
+  - Sequential editorial heading entrances (chapter number + eyebrow label + heading + self-drawing brush underline + intro + artwork accent), one-shot IntersectionObserver scroll reveals, staggered project catalogue, interactive technical architecture workflow diagrams (with sequential nodes, animated flow paths, stage inspection, and optional Replay button), verified technical metric highlights (`PRJ-01` PoC numbers), sequential About/Skills/Education/Activities/Future/Contact/Privacy storytelling, selective pointer-events-none decorative accents, coordinated tactile hover/focus/active microinteractions, full EN/RU/KK localization, and `prefers-reduced-motion` + JS-disabled accessibility.
+  - Add `tests/browser-14c-page-motion.test.mjs`, verify full Edge & Chrome suites, capture before/after screenshots and interactive MP4 walkthrough, write `docs/14c-page-motion/` documentation, and stop after local preview verification awaiting owner approval before commit/tag/redeploy.

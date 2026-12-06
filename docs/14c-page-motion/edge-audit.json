@@ -1,0 +1,1440 @@
+{
+  "accessibility": [
+    {
+      "locale": "en",
+      "bubbleNames": [
+        "Ibrashov Anuar Aspiring AI Engineer",
+        "Projects",
+        "Skills",
+        "Education",
+        "Achievements",
+        "Activities",
+        "Future Plans",
+        "Contact"
+      ],
+      "landmarks": true,
+      "escapeRestoredVisibleFocus": true,
+      "scaledLayoutWidth": 640
+    },
+    {
+      "locale": "ru",
+      "bubbleNames": [
+        "Ibrashov Anuar Будущий AI-инженер",
+        "Проекты",
+        "Навыки",
+        "Образование",
+        "Достижения",
+        "Увлечения",
+        "Планы на будущее",
+        "Контакты"
+      ],
+      "landmarks": true,
+      "escapeRestoredVisibleFocus": true,
+      "scaledLayoutWidth": 640
+    },
+    {
+      "locale": "kk",
+      "bubbleNames": [
+        "Ibrashov Anuar Болашақ AI инженері",
+        "Жобалар",
+        "Дағдылар",
+        "Білім",
+        "Жетістіктер",
+        "Қызығушылық",
+        "Алдағы жоспарлар",
+        "Байланыс"
+      ],
+      "landmarks": true,
+      "escapeRestoredVisibleFocus": true,
+      "scaledLayoutWidth": 640
+    }
+  ],
+  "performance": [
+    {
+      "locale": "en",
+      "navigation": {
+        "loadMs": 145.9,
+        "lcpCandidateMs": 352,
+        "resources": [
+          {
+            "path": "/en/",
+            "local": true,
+            "encodedBodySize": 19134
+          },
+          {
+            "path": "/assets/site.css",
+            "local": true,
+            "encodedBodySize": 16638
+          },
+          {
+            "path": "/assets/bubble-preview.css",
+            "local": true,
+            "encodedBodySize": 7035
+          },
+          {
+            "path": "/assets/bubble-motion.css",
+            "local": true,
+            "encodedBodySize": 1039
+          },
+          {
+            "path": "/assets/bubble-preview.mjs",
+            "local": true,
+            "encodedBodySize": 8638
+          },
+          {
+            "path": "/assets/bubble-physics.mjs",
+            "local": true,
+            "encodedBodySize": 24590
+          },
+          {
+            "path": "/assets/bubble-simulation.mjs",
+            "local": true,
+            "encodedBodySize": 8782
+          },
+          {
+            "path": "/assets/bubble-drag.mjs",
+            "local": true,
+            "encodedBodySize": 6726
+          },
+          {
+            "path": "/assets/images/manga-campus-desktop.webp",
+            "local": true,
+            "encodedBodySize": 489940
+          }
+        ]
+      },
+      "idle": {
+        "samples": 38,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maximumMs": 16.8,
+        "phases": []
+      },
+      "expanded": {
+        "samples": 33,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maximumMs": 33.3,
+        "phases": [
+          [
+            "entering",
+            55.3
+          ],
+          [
+            "revealing",
+            299.1
+          ],
+          [
+            "open",
+            565.6
+          ]
+        ]
+      },
+      "collapsed": {
+        "samples": 30,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maximumMs": 116.6,
+        "phases": [
+          [
+            "closing",
+            158.8
+          ],
+          [
+            "hidden",
+            585.4
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "locale": "ru",
+      "navigation": {
+        "loadMs": 74.9,
+        "lcpCandidateMs": 172,
+        "resources": [
+          {
+            "path": "/ru/",
+            "local": true,
+            "encodedBodySize": 20603
+          },
+          {
+            "path": "/assets/site.css",
+            "local": true,
+            "encodedBodySize": 16638
+          },
+          {
+            "path": "/assets/bubble-preview.css",
+            "local": true,
+            "encodedBodySize": 7035
+          },
+          {
+            "path": "/assets/bubble-motion.css",
+            "local": true,
+            "encodedBodySize": 1039
+          },
+          {
+            "path": "/assets/bubble-preview.mjs",
+            "local": true,
+            "encodedBodySize": 8638
+          },
+          {
+            "path": "/assets/bubble-physics.mjs",
+            "local": true,
+            "encodedBodySize": 24590
+          },
+          {
+            "path": "/assets/bubble-simulation.mjs",
+            "local": true,
+            "encodedBodySize": 8782
+          },
+          {
+            "path": "/assets/bubble-drag.mjs",
+            "local": true,
+            "encodedBodySize": 6726
+          },
+          {
+            "path": "/assets/images/manga-campus-desktop.webp",
+            "local": true,
+            "encodedBodySize": 489940
+          }
+        ]
+      },
+      "idle": {
+        "samples": 38,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maximumMs": 16.8,
+        "phases": []
+      },
+      "expanded": {
+        "samples": 33,
+        "medianMs": 16.7,
+        "p95Ms": 33.3,
+        "maximumMs": 33.4,
+        "phases": [
+          [
+            "entering",
+            37.1
+          ],
+          [
+            "revealing",
+            296.1
+          ],
+          [
+            "open",
+            562.8
+          ]
+        ]
+      },
+      "collapsed": {
+        "samples": 28,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maximumMs": 33.3,
+        "phases": [
+          [
+            "closing",
+            19
+          ],
+          [
+            "hidden",
+            449.8
+          ]
+        ]
+      },
+      "errors": []
+    },
+    {
+      "locale": "kk",
+      "navigation": {
+        "loadMs": 91.7,
+        "lcpCandidateMs": 188,
+        "resources": [
+          {
+            "path": "/kk/",
+            "local": true,
+            "encodedBodySize": 20454
+          },
+          {
+            "path": "/assets/site.css",
+            "local": true,
+            "encodedBodySize": 16638
+          },
+          {
+            "path": "/assets/bubble-motion.css",
+            "local": true,
+            "encodedBodySize": 1039
+          },
+          {
+            "path": "/assets/bubble-preview.css",
+            "local": true,
+            "encodedBodySize": 7035
+          },
+          {
+            "path": "/assets/bubble-preview.mjs",
+            "local": true,
+            "encodedBodySize": 8638
+          },
+          {
+            "path": "/assets/bubble-physics.mjs",
+            "local": true,
+            "encodedBodySize": 24590
+          },
+          {
+            "path": "/assets/bubble-simulation.mjs",
+            "local": true,
+            "encodedBodySize": 8782
+          },
+          {
+            "path": "/assets/bubble-drag.mjs",
+            "local": true,
+            "encodedBodySize": 6726
+          },
+          {
+            "path": "/assets/images/manga-campus-desktop.webp",
+            "local": true,
+            "encodedBodySize": 489940
+          }
+        ]
+      },
+      "idle": {
+        "samples": 38,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maximumMs": 16.8,
+        "phases": []
+      },
+      "expanded": {
+        "samples": 35,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maximumMs": 33.3,
+        "phases": [
+          [
+            "entering",
+            37.4
+          ],
+          [
+            "revealing",
+            302.1
+          ],
+          [
+            "open",
+            569
+          ]
+        ]
+      },
+      "collapsed": {
+        "samples": 27,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maximumMs": 16.7,
+        "phases": [
+          [
+            "closing",
+            18.7
+          ],
+          [
+            "hidden",
+            449.2
+          ]
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "automatedAccessibility": [
+    {
+      "path": "/en/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "strong"
+            ],
+            [
+              ".bubble-role"
+            ],
+            [
+              "button[data-bubble=\"projects\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"skills\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"education\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"achievements\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"activities\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"future\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"contact\"] > .bubble-label"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/about/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"en/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/projects/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 23,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"en/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-number"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > h2 > a"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-status"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-number"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              "a[href$=\"deep-learning/\"]"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-status"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-number"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              "a[href$=\"unebil/\"]"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-status"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/projects/ai-clip-finder/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 26,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"en/\"]"
+            ],
+            [
+              "ol > li:nth-child(2) > a[href$=\"projects/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".editorial-home > .link-arrow-back[aria-hidden=\"true\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/education/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"en/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/contact/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"en/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/privacy/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"en/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/",
+      "state": "mobile Projects preview",
+      "version": "4.11.4",
+      "passedRules": 26,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "strong"
+            ],
+            [
+              ".bubble-role"
+            ],
+            [
+              "#preview-title"
+            ],
+            [
+              "p"
+            ],
+            [
+              "li:nth-child(1) > .project-index"
+            ],
+            [
+              "ol > li:nth-child(1) > a"
+            ],
+            [
+              "li:nth-child(2) > .project-index"
+            ],
+            [
+              "a[href$=\"ai-clip-finder/\"]"
+            ],
+            [
+              "li:nth-child(3) > .project-index"
+            ],
+            [
+              "a[href$=\"deep-learning/\"]"
+            ],
+            [
+              "li:nth-child(4) > .project-index"
+            ],
+            [
+              "a[href$=\"free-ai/\"]"
+            ],
+            [
+              "li:nth-child(5) > .project-index"
+            ],
+            [
+              "a[href$=\"unebil/\"]"
+            ],
+            [
+              "button[data-bubble=\"skills\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"education\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"achievements\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"activities\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"future\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"contact\"] > .bubble-label"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "strong"
+            ],
+            [
+              ".bubble-role"
+            ],
+            [
+              "button[data-bubble=\"projects\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"skills\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"education\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"achievements\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"activities\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"future\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"contact\"] > .bubble-label"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/about/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"ru/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/projects/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 23,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"ru/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-number"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > h2 > a"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-status"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-number"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              "a[href$=\"deep-learning/\"]"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-status"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-number"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              "a[href$=\"unebil/\"]"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-status"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/projects/ai-clip-finder/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 26,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"ru/\"]"
+            ],
+            [
+              "ol > li:nth-child(2) > a[href$=\"projects/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".editorial-home > .link-arrow-back[aria-hidden=\"true\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/education/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"ru/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/contact/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"ru/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/privacy/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"ru/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/ru/",
+      "state": "mobile Projects preview",
+      "version": "4.11.4",
+      "passedRules": 26,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "strong"
+            ],
+            [
+              ".bubble-role"
+            ],
+            [
+              "#preview-title"
+            ],
+            [
+              "p"
+            ],
+            [
+              "li:nth-child(1) > .project-index"
+            ],
+            [
+              "ol > li:nth-child(1) > a"
+            ],
+            [
+              "li:nth-child(2) > .project-index"
+            ],
+            [
+              "a[href$=\"ai-clip-finder/\"]"
+            ],
+            [
+              "li:nth-child(3) > .project-index"
+            ],
+            [
+              "a[href$=\"deep-learning/\"]"
+            ],
+            [
+              "li:nth-child(4) > .project-index"
+            ],
+            [
+              "a[href$=\"free-ai/\"]"
+            ],
+            [
+              "li:nth-child(5) > .project-index"
+            ],
+            [
+              "a[href$=\"unebil/\"]"
+            ],
+            [
+              "button[data-bubble=\"skills\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"education\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"achievements\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"activities\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"future\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"contact\"] > .bubble-label"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "strong"
+            ],
+            [
+              ".bubble-role"
+            ],
+            [
+              "button[data-bubble=\"projects\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"skills\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"education\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"achievements\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"activities\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"future\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"contact\"] > .bubble-label"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/about/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"kk/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/projects/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 23,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"kk/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-number"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > h2 > a"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-status"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".catalogue-featured.is-revealed.catalogue-entry:nth-child(1) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-number"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              "a[href$=\"deep-learning/\"]"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-status"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(3) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-number"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-copy > .catalogue-category"
+            ],
+            [
+              "a[href$=\"unebil/\"]"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-copy > p:nth-child(3)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-status"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-tools:nth-child(4)"
+            ],
+            [
+              ".is-reveal-pending.catalogue-entry[data-reveal=\"\"]:nth-child(5) > .catalogue-repo-link.catalogue-tools"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/projects/ai-clip-finder/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 26,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"kk/\"]"
+            ],
+            [
+              "ol > li:nth-child(2) > a[href$=\"projects/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".editorial-home > .link-arrow-back[aria-hidden=\"true\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/education/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"kk/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/contact/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"kk/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/privacy/",
+      "state": "desktop",
+      "version": "4.11.4",
+      "passedRules": 21,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "li:nth-child(1) > a[href$=\"kk/\"]"
+            ],
+            [
+              "li[aria-current=\"page\"]"
+            ],
+            [
+              ".chapter-code"
+            ],
+            [
+              ".editorial-home"
+            ],
+            [
+              ".link-arrow-back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/kk/",
+      "state": "mobile Projects preview",
+      "version": "4.11.4",
+      "passedRules": 26,
+      "violations": [],
+      "review": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "targets": [
+            [
+              "strong"
+            ],
+            [
+              ".bubble-role"
+            ],
+            [
+              "#preview-title"
+            ],
+            [
+              "p"
+            ],
+            [
+              "li:nth-child(1) > .project-index"
+            ],
+            [
+              "ol > li:nth-child(1) > a"
+            ],
+            [
+              "li:nth-child(2) > .project-index"
+            ],
+            [
+              "a[href$=\"ai-clip-finder/\"]"
+            ],
+            [
+              "li:nth-child(3) > .project-index"
+            ],
+            [
+              "a[href$=\"deep-learning/\"]"
+            ],
+            [
+              "li:nth-child(4) > .project-index"
+            ],
+            [
+              "a[href$=\"free-ai/\"]"
+            ],
+            [
+              "li:nth-child(5) > .project-index"
+            ],
+            [
+              "a[href$=\"unebil/\"]"
+            ],
+            [
+              "button[data-bubble=\"skills\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"education\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"achievements\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"activities\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"future\"] > .bubble-label"
+            ],
+            [
+              "button[data-bubble=\"contact\"] > .bubble-label"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "nativeZoom": []
+}

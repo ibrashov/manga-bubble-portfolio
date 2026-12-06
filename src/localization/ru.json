@@ -51,5 +51,19 @@
   "project.results": "Результаты и итоги обучения",
   "project.lessons": "Сложности и выводы",
   "project.repository": "Репозиторий исходного кода",
-  "project.visibility": "Доступ к репозиторию"
+  "project.visibility": "Доступ к репозиторию",
+  "chapter.label": "Глава",
+  "diagram.replay": "Повторить схему",
+  "diagram.stage": "Этап",
+  "diagram.hint": "Выберите этап или повторите схему",
+  "metrics.heading": "Логи PoC сцены 4 и ремастера V2.1",
+  "metrics.note": "Значения приведены по логам аудита репозитория (не являются независимо воспроизведённым бенчмарком).",
+  "metrics.brightness": "Перепад яркости Veo → Omni",
+  "metrics.saturation": "Разброс насыщенности",
+  "metrics.audio": "Итоговая громкость (цель -14 LUFS)",
+  "metrics.before": "До",
+  "metrics.after": "После",
+  "skills.practice": "Практика в проектах",
+  "skills.study": "Изучение и эксперименты",
+  "future.goal": "Целевое направление"
 }

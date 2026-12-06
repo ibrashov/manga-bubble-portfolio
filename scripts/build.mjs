@@ -71,7 +71,7 @@ await copyFile(new URL('../src/styles/site.css', import.meta.url), new URL('site
 await copyFile(new URL('../src/styles/internal-pages.css', import.meta.url), new URL('internal-pages.css', assets));
 await copyFile(new URL('../src/styles/bubble-preview.css', import.meta.url), new URL('bubble-preview.css', assets));
 await copyFile(new URL('../src/styles/bubble-motion.css', import.meta.url), new URL('bubble-motion.css', assets));
-for (const name of ['bubble-preview.mjs', 'bubble-physics.mjs', 'bubble-drag.mjs', 'bubble-simulation.mjs']) {
+for (const name of ['bubble-preview.mjs', 'bubble-physics.mjs', 'bubble-drag.mjs', 'bubble-simulation.mjs', 'page-motion.mjs']) {
   await copyFile(new URL('../src/interaction/' + name, import.meta.url), new URL(name, assets));
 }
 const images = new URL('images/', assets);

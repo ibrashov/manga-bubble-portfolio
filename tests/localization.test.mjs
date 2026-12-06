@@ -24,7 +24,7 @@ const approvedExternalLinks = new Set([
 ]);
 const assetPaths = [
   '/assets/site.css', '/assets/internal-pages.css', '/assets/bubble-preview.css', '/assets/bubble-motion.css',
-  '/assets/bubble-preview.mjs', '/assets/bubble-physics.mjs', '/assets/bubble-drag.mjs', '/assets/bubble-simulation.mjs',
+  '/assets/bubble-preview.mjs', '/assets/bubble-physics.mjs', '/assets/bubble-drag.mjs', '/assets/bubble-simulation.mjs', '/assets/page-motion.mjs',
   '/assets/images/manga-campus-desktop.webp', '/assets/images/manga-campus-mobile.webp'
 ];
 

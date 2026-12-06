@@ -51,5 +51,19 @@
   "project.results": "Нәтижелер мен оқу қорытындысы",
   "project.lessons": "Қиындықтар мен түйіндер",
   "project.repository": "Бастапқы код репозиторийі",
-  "project.visibility": "Репозиторийге қолжетімділік"
+  "project.visibility": "Репозиторийге қолжетімділік",
+  "chapter.label": "Тарау",
+  "diagram.replay": "Сызбаны қайталау",
+  "diagram.stage": "Кезең",
+  "diagram.hint": "Кез келген кезеңді таңдаңыз немесе қайталаңыз",
+  "metrics.heading": "4-сахна PoC және V2.1 ремастерінің логтары",
+  "metrics.note": "Мәндер репозиторий аудит логтарынан алынған (тәуелсіз өлшенген бенчмарк емес).",
+  "metrics.brightness": "Veo → Omni жарықтық ауытқуы",
+  "metrics.saturation": "Қанықтылық ауытқуы",
+  "metrics.audio": "Қорытынды дыбыс деңгейі (-14 LUFS межесі)",
+  "metrics.before": "Дейін",
+  "metrics.after": "Кейін",
+  "skills.practice": "Жобалық тәжірибе",
+  "skills.study": "Оқу және зерттеу",
+  "future.goal": "Мақсатты бағыт"
 }

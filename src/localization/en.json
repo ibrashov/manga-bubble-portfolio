@@ -51,5 +51,19 @@
   "project.results": "Results and learning outcomes",
   "project.lessons": "Challenges and lessons",
   "project.repository": "Source repository",
-  "project.visibility": "Repository visibility"
+  "project.visibility": "Repository visibility",
+  "chapter.label": "Chapter",
+  "diagram.replay": "Replay workflow",
+  "diagram.stage": "Stage",
+  "diagram.hint": "Select any stage or replay the flow",
+  "metrics.heading": "Verified Scene 4 PoC & V2.1 Remaster Logs",
+  "metrics.note": "Values reflect repository audit logs (not independently reproduced benchmarks).",
+  "metrics.brightness": "Veo-to-Omni brightness delta",
+  "metrics.saturation": "Saturation variance",
+  "metrics.audio": "Master loudness (target -14 LUFS)",
+  "metrics.before": "Before",
+  "metrics.after": "After",
+  "skills.practice": "Practical build",
+  "skills.study": "Study & research",
+  "future.goal": "Planned direction"
 }
