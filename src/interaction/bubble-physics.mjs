@@ -1,5 +1,5 @@
-import { clampCenterToBounds, createSimulation } from './bubble-simulation.mjs';
-import { bindBubbleDrag } from './bubble-drag.mjs';
+import { clampCenterToBounds, createSimulation } from './bubble-simulation.mjs?v=1.0.2';
+import { bindBubbleDrag } from './bubble-drag.mjs?v=1.0.2';
 
 const pauseKey = 'manga-bubble-motion-paused';
 

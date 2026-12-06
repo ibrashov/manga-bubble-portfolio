@@ -1,4 +1,4 @@
-import { limitSpeed, physics } from './bubble-simulation.mjs';
+import { limitSpeed, physics } from './bubble-simulation.mjs?v=1.0.2';
 
 const mouseThreshold = 7;
 const touchThreshold = 9;

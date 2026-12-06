@@ -58,8 +58,8 @@ export function renderPage({ locale, page, strings, content }) {
     <meta name="description" content="${description}">
     <title>${isHome ? title : `${title} | ${t('site.title')}`}</title>
     ${alternateLinks}
-    <link rel="stylesheet" href="/assets/site.css">
-    ${isHome ? '<link rel="stylesheet" href="/assets/bubble-preview.css">\n    <link rel="stylesheet" href="/assets/bubble-motion.css">\n    <script type="module" src="/assets/bubble-preview.mjs"></script>' : '<link rel="stylesheet" href="/assets/internal-pages.css">\n    <script type="module" src="/assets/page-motion.mjs"></script>'}
+    <link rel="stylesheet" href="/assets/site.css?v=1.0.2">
+    ${isHome ? '<link rel="stylesheet" href="/assets/bubble-preview.css?v=1.0.2">\n    <link rel="stylesheet" href="/assets/bubble-motion.css?v=1.0.2">\n    <script type="module" src="/assets/bubble-preview.mjs?v=1.0.2"></script>' : '<link rel="stylesheet" href="/assets/internal-pages.css?v=1.0.2">\n    <script type="module" src="/assets/page-motion.mjs?v=1.0.2"></script>'}
     <link rel="icon" href="data:,">
   </head>
   <body class="${isHome ? 'home-page' : 'inner-page'}">

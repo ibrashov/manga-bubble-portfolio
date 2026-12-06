@@ -121,8 +121,9 @@ test('The preview serves 46 UTF-8 documents with complete equivalent routes, met
       else if (link.startsWith('https://')) {
         assert.ok(approvedExternalLinks.has(link), 'Only owner-approved external links allowed: ' + link);
       } else if (link !== 'data:,') {
-        assert.ok(expected.has(link) || assetPaths.includes(link), 'Canonical, case-sensitive path: ' + link);
-        links.add(link);
+        const normalized = link.split('?')[0];
+        assert.ok(expected.has(link) || assetPaths.includes(normalized), 'Canonical, case-sensitive path: ' + link);
+        links.add(normalized);
       }
     }
     if (path === '/') assert.ok(html.includes('url=/en/'));

@@ -28,16 +28,16 @@ const materialFields = ['repository', 'visibility'];
 const projectNumber = (index) => String(index + 1).padStart(2, '0');
 
 const activityIcons = {
-  ai_exploration: '<svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5c.6 4.1 2 5.4 6 6-4 .6-5.4 2-6 6-.6-4-2-5.4-6-6 4-.6 5.4-1.9 6-6Z"/></svg>',
-  'CNT-11': '<svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="14" cy="14" r="2.2"/><path d="M8.2 6H12a2 2 0 0 1 2 2v3.8"/></svg>',
-  extensions: '<svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="13" height="11" rx="2"/><path d="M7.5 8.5 5.8 10l1.7 1.5m5-3 1.7 1.5-1.7 1.5"/></svg>',
-  ml_dl: '<svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4.5" cy="6.5" r="1.6"/><circle cx="4.5" cy="13.5" r="1.6"/><circle cx="15.5" cy="10" r="1.8"/><path d="m6.1 6.9 7.8 2.7m-7.8 3.5 7.8-2.7"/></svg>',
-  'CNT-12': '<svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5 8.5 5l3 6.5 2-3.5 2.5 7.5Z"/></svg>'
+  ai_exploration: '<svg class="field-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5c.6 4.1 2 5.4 6 6-4 .6-5.4 2-6 6-.6-4-2-5.4-6-6 4-.6 5.4-1.9 6-6Z"/></svg>',
+  'CNT-11': '<svg class="field-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="14" cy="14" r="2.2"/><path d="M8.2 6H12a2 2 0 0 1 2 2v3.8"/></svg>',
+  extensions: '<svg class="field-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="13" height="11" rx="2"/><path d="M7.5 8.5 5.8 10l1.7 1.5m5-3 1.7 1.5-1.7 1.5"/></svg>',
+  ml_dl: '<svg class="field-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4.5" cy="6.5" r="1.6"/><circle cx="4.5" cy="13.5" r="1.6"/><circle cx="15.5" cy="10" r="1.8"/><path d="m6.1 6.9 7.8 2.7m-7.8 3.5 7.8-2.7"/></svg>',
+  'CNT-12': '<svg class="field-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5 8.5 5l3 6.5 2-3.5 2.5 7.5Z"/></svg>'
 };
 
 const contactIcons = {
-  'CNT-15_github': '<svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 0 0-2.4 14.6c.4.1.5-.2.5-.4v-1.4c-2.1.5-2.5-.9-2.5-.9-.3-.9-.8-1.1-.8-1.1-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.8.8 2.3.6.1-.5.3-.8.5-1-1.7-.2-3.4-.8-3.4-3.7 0-.8.3-1.5.8-2-.1-.2-.3-1 .1-2.1 0 0 .6-.2 2.1.8a7.3 7.3 0 0 1 3.8 0c1.5-1 2.1-.8 2.1-.8.4 1.1.2 1.9.1 2.1.5.5.8 1.2.8 2 0 2.9-1.7 3.5-3.4 3.7.3.2.5.7.5 1.4v2.1c0 .2.1.5.5.4A7.5 7.5 0 0 0 10 2.5Z"/></svg>',
-  'CNT-15_linkedin': '<svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2.5"/><path d="M6.8 8.8v4.6m0-7.1v.2M10 13.4v-3a1.8 1.8 0 0 1 3.5 0v3m-3.5-4.6v1.1"/></svg>'
+  'CNT-15_github': '<svg class="field-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 0 0-2.4 14.6c.4.1.5-.2.5-.4v-1.4c-2.1.5-2.5-.9-2.5-.9-.3-.9-.8-1.1-.8-1.1-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.8.8 2.3.6.1-.5.3-.8.5-1-1.7-.2-3.4-.8-3.4-3.7 0-.8.3-1.5.8-2-.1-.2-.3-1 .1-2.1 0 0 .6-.2 2.1.8a7.3 7.3 0 0 1 3.8 0c1.5-1 2.1-.8 2.1-.8.4 1.1.2 1.9.1 2.1.5.5.8 1.2.8 2 0 2.9-1.7 3.5-3.4 3.7.3.2.5.7.5 1.4v2.1c0 .2.1.5.5.4A7.5 7.5 0 0 0 10 2.5Z"/></svg>',
+  'CNT-15_linkedin': '<svg class="field-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2.5"/><path d="M6.8 8.8v4.6m0-7.1v.2M10 13.4v-3a1.8 1.8 0 0 1 3.5 0v3m-3.5-4.6v1.1"/></svg>'
 };
 
 function approvedProjectUrl(value) {
@@ -51,8 +51,8 @@ function approvedProjectUrl(value) {
 
 function renderHeadingAtmosphere() {
   return `<div class="editorial-atmosphere" aria-hidden="true">
-    <svg class="atmo-sparkle" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3c.9 10.6 3.5 13.2 14 14-10.5.8-13.1 3.4-14 14-.9-10.6-3.5-13.2-14-14 10.5-.8 13.1-3.4 14-14Z" fill="currentColor"/></svg>
-    <svg class="atmo-petal" viewBox="0 0 28 24" fill="none" aria-hidden="true"><path d="M15 2c5.5 1.2 9.8 5.2 9.8 10.4 0 5-4.3 9-10 9.6C8.5 22 4 17.8 4.4 12.2 4.8 7 9.6 3.4 15 2Z" fill="currentColor"/></svg>
+    <svg class="atmo-sparkle" width="24" height="24" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3c.9 10.6 3.5 13.2 14 14-10.5.8-13.1 3.4-14 14-.9-10.6-3.5-13.2-14-14 10.5-.8 13.1-3.4 14-14Z" fill="currentColor"/></svg>
+    <svg class="atmo-petal" width="20" height="18" viewBox="0 0 28 24" fill="none" aria-hidden="true"><path d="M15 2c5.5 1.2 9.8 5.2 9.8 10.4 0 5-4.3 9-10 9.6C8.5 22 4 17.8 4.4 12.2 4.8 7 9.6 3.4 15 2Z" fill="currentColor"/></svg>
   </div>`;
 }
 
