@@ -1,9 +1,9 @@
 flowchart TD
-    root["Root language entry"] --> home
+    root["Root entry redirects to /en/"] --> home
     home["Home · /{locale}/"]
     about["About Me · /{locale}/about/"]
     projects["Projects · /{locale}/projects/"]
-    project["Project detail · /{locale}/projects/{slug}/"]
+    project["Six project details · /{locale}/projects/{slug}/"]
     skills["Skills · /{locale}/skills/"]
     education["Education and Coursework · /{locale}/education/"]
     achievements["Achievements · /{locale}/achievements/"]
@@ -21,6 +21,7 @@ flowchart TD
     home <--> contact
     home <--> privacy
     projects <--> project
+    home -- Projects preview --> project
     project --> home
     contact --> privacy
     locale["Language selector on every page"] -.-> same["Same route and project ID in chosen locale"]

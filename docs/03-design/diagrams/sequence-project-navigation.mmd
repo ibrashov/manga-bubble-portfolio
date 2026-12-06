@@ -3,19 +3,18 @@ sequenceDiagram
     participant Hub as BubbleHub
     participant Controller as BubbleInteractionController
     participant Preview as ExpandedBubble
-    participant Content as ContentProvider
-    participant Router as StaticRouteResolver and browser
+    participant Router as Browser with native links
     participant Detail as ProjectDetailPage
     Visitor->>Hub: Select Projects
     Hub->>Controller: Select projects and remember trigger
     Controller->>Preview: Enter Selected then Expanding
-    Preview->>Content: Request approved localized previews
-    Content-->>Preview: Return project IDs and summaries
-    Preview-->>Visitor: Show preview links and Close
+    Preview-->>Visitor: Show build-rendered project links and Close
     Preview->>Controller: Report Expanded
     Visitor->>Preview: Activate project detail link
     Preview->>Router: Follow generated project URL
     Router-->>Detail: Load static locale-specific document
+    Visitor->>Router: Choose a language on the project page
+    Router-->>Detail: Load same project slug under selected locale
     Detail-->>Visitor: Present project and Home link
     Visitor->>Router: Activate Home link
     Router-->>Hub: Load same-locale Home with previews closed

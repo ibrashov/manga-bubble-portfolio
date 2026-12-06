@@ -34,3 +34,14 @@ The following remain design proposals. CR-02-01 keeps achievements and activitie
 ## Step 08 and Step 08B–08D implementation trace
 
 The owner extended FR-14 to all eight bubbles, including the Profile, and in Step 08B–08D required FR-10, FR-11 and FR-14 previews to expand the selected bubble in place from its live coordinate without duplicate bubbles or left-side grid rearrangement, support outside-click dismissal, and preserve 1-click direct switching. Accepted by the owner at `v0.5.0-interactive-physics`. See [requirements-change.md](../08-bubble-physics/requirements-change.md), [in-place-expansion.md](../08-bubble-physics/in-place-expansion.md), and [08d-physics-restoration.md](../08-bubble-physics/08d-physics-restoration.md). The original design mappings above record the Step 03 proposal.
+
+## Steps 10–11 implementation trace
+
+| Existing requirements | Local implementation and review status | Evidence |
+| --- | --- | --- |
+| FR-01, FR-03, FR-05–FR-08 / AC-01, AC-02, AC-04, AC-05 | Section and profile structures exist. The personal introduction, confirmed education, skills, activities, plans and public contact remain pending owner input. | [Owner checklist](../10-internal-pages/owner-content-checklist.md) |
+| FR-02, FR-04, FR-12 / AC-01, AC-03, AC-06 | Global, breadcrumb and Home navigation connect eight sections and Privacy. Six candidate project routes link from the homepage preview and catalogue. Publication approval remains pending. | [Project pages](../10-internal-pages/project-page-inventory.md) |
+| FR-09, NFR-05 / AC-05 | Privacy describes the local behavior. The hosting statement and release content require review before publication. | [Privacy classifications](../02-content/privacy-classification.md) |
+| FR-13, NFR-08 / AC-08, AC-09, AC-11 | Three equivalent route sets with localized UI, content and metadata share templates and assets. | [Translation coverage](../11-localization/translation-coverage.md), [verification](../11-localization/verification.md) |
+| FR-10, FR-11, FR-14, NFR-01–NFR-04 / AC-06–AC-08 | Existing enhancement controllers drive all localized homepages. Local browser checks and remaining limits are recorded. | [Verification](../11-localization/verification.md) |
+| FR-15, NFR-06, NFR-07, NFR-09 / AC-10 | Local artifact is available. Hosted HTTPS, cross-browser release checks and Lighthouse acceptance remain future stages. | [Route inventory](../11-localization/route-inventory.md) |

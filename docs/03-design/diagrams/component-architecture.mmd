@@ -1,4 +1,8 @@
 flowchart TD
+    Build["Node.js static build"] --> App["Page templates"]
+    Build --> ContentProvider
+    Build --> TranslationProvider
+    Build --> StaticHtml["48 localized HTML documents and root entry"]
     App --> AppLayout
     App --> StaticRouteResolver
     AppLayout --> Navigation
@@ -9,7 +13,6 @@ flowchart TD
     Navigation --> StaticRouteResolver
     LanguageSelector --> StaticRouteResolver
     LanguageSelector --> TranslationProvider
-    LanguageSelector --> StorageAdapter
     AppLayout --> TranslationProvider
     BubbleHub --> ProfileBubble
     BubbleHub --> CategoryBubble
@@ -18,6 +21,7 @@ flowchart TD
     BubbleHub --> BubblePhysicsAdapter
     BubbleInteractionController --> MotionPreferences
     BubblePhysicsAdapter --> MotionPreferences
+    MotionPreferences --> StorageAdapter["Session storage for motion preference"]
     BubbleHub --> AnimationLayer
     AnimationLayer --> MotionPreferences
     ProfileBubble --> ContentProvider
