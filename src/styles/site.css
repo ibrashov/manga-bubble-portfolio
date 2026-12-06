@@ -213,7 +213,7 @@ a {
   html:not(:lang(en)) .wide-navigation a { padding-inline: .38rem; }
 }
 
-.home-page:where(:lang(ru), :lang(kk)) .bubble {
+.home-page:where(:lang(ru), :lang(kk)) .bubble:not(.profile .bubble) {
   container-type: inline-size;
 }
 
@@ -223,10 +223,6 @@ a {
 
 .home-page:where(:lang(ru), :lang(kk)) .bubble-projects .bubble-label {
   font-size: clamp(1.1rem, 17cqi, 1em);
-}
-
-.home-page:where(:lang(ru), :lang(kk)) .profile .bubble-label {
-  font-size: clamp(1.65rem, 22cqi, 1em);
 }
 
 ::selection { background: #dab8f2; color: var(--ink); }
@@ -401,16 +397,33 @@ h1, h2 {
 }
 
 .profile .bubble {
+  container-type: inline-size;
   border-width: 2px;
-  gap: .02em;
+  gap: .14rem;
+  padding-inline: .65rem;
   background:
     radial-gradient(ellipse at 50% 55%, #fffbffe6 12%, #fff5 64%, transparent 73%),
     radial-gradient(circle at 34% 29%, #faf1ffb8 22%, #e4cdffb5 66%, #9d6dcecf 100%);
-  font: italic 700 clamp(1.9rem, 4.4vw, 3.9rem)/1 var(--display);
-  letter-spacing: -.035em;
+  font: italic 700 clamp(.95rem, 8.8cqi, 2.05rem)/1.04 var(--display);
+  letter-spacing: -.03em;
 }
 
-.profile-emblem { display: block; width: 2.56em; height: auto; }
+.profile .bubble-label {
+  font-size: clamp(.95rem, 8.8cqi, 2.05rem);
+  line-height: 1.04;
+}
+
+.profile .bubble-role {
+  position: relative;
+  padding-inline: .35em;
+  font: 650 clamp(.68rem, 4.3cqi, .98rem)/1.14 system-ui, sans-serif;
+  letter-spacing: 0;
+  color: var(--ink-muted);
+  text-wrap: balance;
+  text-shadow: 0 1px 2px #fff, 0 0 7px #fff;
+}
+
+.profile-emblem { display: block; width: 40cqi; height: auto; }
 .bubble-projects .bubble {
   border-width: 2px;
   font-style: italic;

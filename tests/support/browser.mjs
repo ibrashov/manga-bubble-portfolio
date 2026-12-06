@@ -120,7 +120,9 @@ export async function browser(t, { documentScript, onEvent } = {}) {
     await mouse('mouseReleased', point);
   }
   async function link(path) {
-    const selector = '.wide-navigation a[href="' + path + '"]';
+    const selector = /^\/(?:en|ru|kk)\/$/.test(path)
+      ? '.site-title[href="' + path + '"]'
+      : '.wide-navigation a[href="' + path + '"]';
     await click(selector);
     await ready(path);
   }

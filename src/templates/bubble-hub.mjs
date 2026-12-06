@@ -9,7 +9,9 @@ export function renderBubbleHub({ content, t, url, escapeHtml }) {
     const label = sectionLabel(id, bubbleKey);
     const icon = sectionIcon(id);
     const body = id === 'about'
-      ? profileEmblem() + '<strong class="bubble-label">' + label + '</strong>'
+      ? profileEmblem()
+        + '<strong class="bubble-label">' + t('profile.name') + '</strong>'
+        + '<span class="bubble-role">' + t('profile.role') + '</span>'
       : icon + '<span class="bubble-label">' + label + '</span>';
     return '<li class="' + (id === 'about' ? 'profile' : 'bubble-' + id) + '"><a class="bubble" data-bubble="' + id + '" href="' + url(path) + '">'
       + '<span class="bubble-screentone" aria-hidden="true"></span>' + body + '</a></li>';
@@ -26,10 +28,13 @@ export function renderBubbleHub({ content, t, url, escapeHtml }) {
       : '';
     const rowList = isCatalogue ? 'ol' : 'ul';
 
+    const summary = escapeHtml(content.previewSummaries[id]);
+    const titleText = id === 'about' ? t('profile.name') : sectionLabel(id, bubbleKey);
+
     return '<template data-preview="' + id + '"><div class="preview-content">'
-      + '<h2 id="preview-title" tabindex="-1">' + sectionIcon(id) + sectionLabel(id, bubbleKey) + '</h2>'
+      + '<h2 id="preview-title" tabindex="-1">' + sectionIcon(id) + titleText + '</h2>'
       + '<button class="preview-close" type="button" aria-label="' + t('preview.close') + '"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10m0-10L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>'
-      + '<p>' + t(isCatalogue ? 'preview.candidates' : 'preview.pending') + '</p>'
+      + '<p>' + summary + '</p>'
       + '<' + rowList + ' class="preview-rows' + (isCatalogue ? ' preview-projects' : '') + '" role="list">'
       + rows.map((row, index) => '<li>' + (isCatalogue ? '<span class="project-index" aria-hidden="true">' + String(index + 1).padStart(2, '0') + '</span>' : '') + row + '</li>').join('\n') + '</' + rowList + '>'
       + '<div class="preview-actions"><a class="preview-primary" href="' + url(path) + '">'

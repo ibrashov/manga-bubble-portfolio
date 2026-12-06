@@ -161,7 +161,7 @@ test('All localized pages reflow and all localized homepages fit their bubble la
   assert.deepEqual(page.errors, []);
 });
 
-test('The six localized preview links and Close remain reachable on short and narrow screens', async (t) => {
+test('The five localized preview links and Close remain reachable on short and narrow screens', async (t) => {
   const page = await browser(t);
   const findings = [];
   for (const locale of supportedLocales) {
@@ -295,6 +295,6 @@ test('Keyboard and script-free navigation work in the compact header', async (t)
   await page.click('.section-menu summary');
   await routeByClick(page, '.section-menu a[href="/ru/projects/"]', '/ru/projects/');
   await switchLocale(page, '/kk/projects/');
-  await routeByClick(page, '.catalogue h2 a', '/kk/projects/ai-clip-finder/');
+  await routeByClick(page, '.catalogue h2 a', '/kk/projects/ai-video-production-pipeline/');
   assert.deepEqual(page.errors, []);
 });

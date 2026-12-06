@@ -527,11 +527,11 @@ test('Step 07 & Step 08B full browser regression and in-place expansion verifica
     await browser.evaluate(`document.querySelector('button[data-bubble="projects"]').click()`);
     await delay(600);
     const detailHref = await browser.evaluate(`document.querySelector('.preview-rows a').getAttribute('href')`);
-    assert.equal(detailHref, '/en/projects/ai-clip-finder/');
+    assert.equal(detailHref, '/en/projects/ai-video-production-pipeline/');
     await browser.evaluate(`document.querySelector('.preview-rows a').click()`);
     await delay(300);
     const currentPath = await browser.evaluate('location.pathname');
-    assert.equal(currentPath, '/en/projects/ai-clip-finder/');
+    assert.equal(currentPath, '/en/projects/ai-video-production-pipeline/');
 
     // 9. Script-free navigation check
     await browser.send('Emulation.setScriptExecutionDisabled', { value: true });

@@ -37,7 +37,8 @@ export function renderPage({ locale, page, strings, content }) {
   const project = content.projects[page.id];
   const title = isHome ? t('site.title') : project ? escapeHtml(project.title) : t(`nav.${page.id}`);
   const description = isHome ? t('home.description') : escapeHtml(project?.overview ?? content.sections[page.id].intro);
-  const navLinks = pages.map(({ id, path, bubbleKey }) =>
+  const headerPages = pages.filter(({ id }) => id !== 'home');
+  const navLinks = headerPages.map(({ id, path, bubbleKey }) =>
     `<li><a href="${url(path)}"${id === page.id ? ' aria-current="page"' : ''}>${t(bubbleKey ?? `nav.${id}`)}</a></li>`
   ).join('\n            ');
   const navigation = `<nav aria-label="${t('nav.main')}"><ul class="main-nav">${navLinks}</ul></nav>`;
@@ -65,7 +66,7 @@ export function renderPage({ locale, page, strings, content }) {
     <a class="skip-link" href="#main">${t('nav.skip')}</a>
     <header class="site-header">
       <div class="container">
-        <a class="site-title" href="${url('')}">
+        <a class="site-title" href="${url('')}" aria-label="${t('site.homeLink')}"${isHome ? ' aria-current="page"' : ''}>
           <svg class="title-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
             <path d="M5 8 22 5l-2 20-15 2V8Z" stroke="currentColor" stroke-width="1.5"/>
             <path d="M14 9c.8 4.8 2.1 6 7 7-4.9.9-6.2 2.2-7 7-.9-4.8-2.2-6.1-7-7 4.8-1 6.1-2.2 7-7Z" fill="currentColor"/>

@@ -1,341 +1,432 @@
 {
   "sections": {
     "about": {
-      "intro": "This student portfolio brings together projects, education and technical interests. The personal profile is awaiting confirmation.",
+      "intro": "Information Systems Student | Aspiring AI Engineer",
       "heading": "Personal profile",
       "fields": {
         "CNT-01": {
           "label": "Public name",
-          "value": null
+          "value": "Ibrashov Anuar"
+        },
+        "headline": {
+          "label": "Professional direction",
+          "value": "Aspiring AI Engineer, Machine Learning & Deep Learning Engineer"
         },
         "CNT-02": {
           "label": "Introduction",
-          "value": null
+          "value": "I am an Information Systems student at KBTU with a strong interest in artificial intelligence, machine learning and deep learning. I enjoy experimenting with AI models, intelligent agents and emerging development tools. My goal is to become a versatile AI engineer capable of building intelligent systems and turning ideas into practical products. My projects allow me to explore different areas of technology, including AI-assisted video production, machine learning, developer tools and mobile applications. I am interested in internship and employment opportunities while continuing to develop my own projects and improve my technical knowledge."
         },
         "academic": {
           "label": "Academic background",
-          "value": null
-        },
-        "interests": {
-          "label": "Technical interests",
-          "value": null
+          "value": "Current student in Information Systems at KBTU (Kazakh-British Technical University). Previous education: 178 Lyceum and University School SITE (School of Information Technology and Engineering)."
         },
         "development": {
-          "label": "Current learning focus",
-          "value": null
+          "label": "Independent learning focus",
+          "value": "Artificial Intelligence, Machine Learning, Deep Learning, AI agents, and intelligent software systems."
         }
       }
     },
     "projects": {
-      "intro": "Explore six candidate projects. Their working titles and topics are available, with case-study details awaiting confirmation."
+      "intro": "Five owner-approved engineering and learning projects spanning multi-agent AI video production, highlight discovery, deep learning study, developer tooling, and mobile learning."
     },
     "skills": {
-      "intro": "Technical skills will appear here once the owner confirms which ones to share.",
-      "heading": "Technical skills",
+      "intro": "Technical skills verified against the five portfolio repositories, distinguishing technologies used in practical builds from topics studied through coursework and independent practice.",
+      "heading": "Technical profile and evidence",
       "fields": {
         "CNT-08": {
-          "label": "Programming languages",
-          "value": null
+          "label": "Programming languages (practical projects)",
+          "value": "Python (AI Video Production Pipeline, AI Clip Finder, DeepLearning), JavaScript (Free AI extension, UneBil Node.js backend), Dart (UneBil Flutter app), PowerShell (Free AI and UneBil automation scripts)."
         },
-        "web": {
-          "label": "Web development",
-          "value": null
+        "ml_study": {
+          "label": "Machine Learning & Deep Learning (study & experiments)",
+          "value": "Libraries practiced: PyTorch, NumPy, pandas, Matplotlib, torchvision, scikit-learn, RapidFuzz. Topics studied in DeepLearning and experimental rankers: numerical differentiation, perceptrons, gradient descent, backpropagation, loss functions, MLPs, CNNs, transfer learning, OCR and CTC/CER evaluation, RNNs, and LSTMs."
+        },
+        "genai": {
+          "label": "Generative AI & structured prompting (projects)",
+          "value": "Multi-model creative pipelines (Gemini Web, Nano Banana Pro, Veo 3.1 Lite, Omni 1.2 Flash), 18-point structured video prompt templates, cross-provider continuity rules, and API/local provider integration (Inception, Cerebras, Groq, OpenRouter, Ollama)."
+        },
+        "agents": {
+          "label": "AI agents & automation (projects)",
+          "value": "Role-specialized agent skills (8-role film studio in video-maker), quota-aware model routing with cooldowns and local Ollama fallback, Step Agent plan-execute-verify loops, and strict separation of chat providers from workspace-editing agents (Free AI)."
+        },
+        "mobile": {
+          "label": "Mobile development (UneBil)",
+          "value": "Flutter UI development, local notification scheduling (flutter_local_notifications, timezone), local persistence (shared_preferences), and Android/iOS project configuration."
+        },
+        "backend": {
+          "label": "Backend & local tooling (projects)",
+          "value": "Node.js, Express 5 REST APIs (/api/generate-facts, /health, /ready), local Streamlit dashboards and Altair charts (AI Clip Finder), and VS Code Extension API Webview panels (Free AI)."
+        },
+        "media": {
+          "label": "Video & media engineering (projects)",
+          "value": "FFmpeg assembly, Python Pillow deterministic 1080p graphics, Rec.709 color and luminance normalization, -14 LUFS audio mastering, Shorts vertical rendering, and SRT subtitle QA."
         },
         "engineering": {
-          "label": "Software engineering",
-          "value": null
-        },
-        "ai": {
-          "label": "AI and machine learning",
-          "value": null
-        },
-        "databases": {
-          "label": "Databases",
-          "value": null
-        },
-        "tools": {
-          "label": "Development tools",
-          "value": null
+          "label": "Software engineering & technical interests",
+          "value": "Git and GitHub workflows, automated testing (pytest, node --test, flutter test), linting (ruff, flutter_lints), modular architecture, and technical documentation. Ongoing interests include testing new AI models, agent skills, and IDE integrations."
         }
       }
     },
     "education": {
-      "intro": "University, academic program, previous high school and coursework are awaiting confirmation for publication.",
-      "heading": "Academic background",
+      "intro": "Confirmed education at KBTU and previous institutions, separated from independent study and repository-backed technical learning.",
+      "heading": "Education and independent learning",
       "fields": {
         "CNT-04": {
-          "label": "University",
-          "value": null
+          "label": "Higher education",
+          "value": "Kazakh-British Technical University (KBTU) — Current student"
         },
         "CNT-05": {
-          "label": "Major or academic program",
-          "value": null
+          "label": "Academic program",
+          "value": "Information Systems"
         },
         "CNT-06": {
-          "label": "Previous high school",
-          "value": null
+          "label": "Previous education",
+          "value": "178 Lyceum; University School SITE (School of Information Technology and Engineering)"
+        },
+        "independent": {
+          "label": "Independent learning focus",
+          "value": "Independent study of Artificial Intelligence, Machine Learning, Deep Learning, AI agents, and intelligent software systems."
+        },
+        "topics": {
+          "label": "Repository-evidenced study topics",
+          "value": "Verified in DeepLearning and project repositories: numerical derivatives, chain rule, NumPy broadcasting, perceptrons, gradient descent, backpropagation, optimization and loss functions, MLPs, CNNs and transfer learning, OCR and CTC/CER evaluation, RNNs and LSTMs, multi-agent model routing, and mobile/backend architecture."
         },
         "CNT-07": {
-          "label": "Completed coursework",
-          "value": null
-        },
-        "interests": {
-          "label": "Learning interests",
-          "value": null
+          "label": "Formal coursework scope",
+          "value": "Formal university course lists, grades, transcripts, and enrollment dates are intentionally omitted; independent learning and practical repositories are documented separately from formal coursework."
         }
       }
     },
     "achievements": {
-      "intro": "The owner is reviewing which achievements to share here.",
-      "heading": "Achievements by area",
+      "intro": "Personal approach to sharing achievements publicly.",
+      "heading": "Development focus",
       "fields": {
         "CNT-10": {
-          "label": "Academic achievements",
-          "value": null
-        },
-        "technical": {
-          "label": "Technical achievements",
-          "value": null
-        },
-        "competitions": {
-          "label": "Competitions",
-          "value": null
-        },
-        "certificates": {
-          "label": "Certifications",
-          "value": null
-        },
-        "other": {
-          "label": "Other accomplishments",
-          "value": null
+          "label": "Public disclosure preference",
+          "value": "I prefer to let my projects and continuous learning reflect my development rather than publicly listing personal achievements."
         }
       }
     },
     "activities": {
-      "intro": "This section will bring together hobbies, interests and activities outside class once the owner confirms them.",
-      "heading": "Interests outside class",
+      "intro": "Genuine technical interests and hands-on experimentation outside formal classwork.",
+      "heading": "Interests and exploration",
       "fields": {
-        "CNT-11": {
-          "label": "Hobbies",
-          "value": null
+        "ai_exploration": {
+          "label": "AI Exploration",
+          "value": "Testing and comparing different AI tools and models across coding, reasoning, and creative workflows."
         },
-        "interests": {
-          "label": "Personal interests",
-          "value": null
+        "CNT-11": {
+          "label": "AI Agents and Skills",
+          "value": "Exploring AI agents, specialized agent skills, and discovering new AI-assisted development workflows."
+        },
+        "extensions": {
+          "label": "Extensions and Integrations",
+          "value": "Experimenting with AI extensions, IDE panels, and practical software integrations."
+        },
+        "ml_dl": {
+          "label": "Machine Learning and Deep Learning",
+          "value": "Experimenting with Machine Learning and Deep Learning models, architectures, and evaluation tasks."
         },
         "CNT-12": {
-          "label": "Extracurricular activities",
-          "value": null
+          "label": "Personal Development",
+          "value": "Developing personal intelligent software projects and refining practical engineering workflows."
         }
       }
     },
     "future": {
-      "intro": "The owner is confirming which learning goals and future plans to share.",
-      "heading": "Goals and directions",
+      "intro": "Four practical career and learning directions guiding upcoming engineering work.",
+      "heading": "Future directions",
       "fields": {
-        "CNT-13": {
-          "label": "Academic goals",
-          "value": null
-        },
         "CNT-14": {
-          "label": "Professional development",
-          "value": null
+          "label": "Internship and Employment",
+          "value": "Find an internship or stable employment opportunity that supports practical technical development."
         },
-        "learning": {
-          "label": "Technical learning goals",
-          "value": null
+        "CNT-13": {
+          "label": "AI Engineering",
+          "value": "Continue developing knowledge and practical skills in Artificial Intelligence, Machine Learning, and Deep Learning."
         },
         "projects": {
-          "label": "Future project directions",
-          "value": null
+          "label": "Personal Projects",
+          "value": "Continue and complete personally meaningful software projects."
+        },
+        "startup": {
+          "label": "Startup Exploration",
+          "value": "Explore the possibility of developing a technology startup in the future."
         }
       }
     },
     "contact": {
-      "intro": "Public contact details and professional links are awaiting approval.",
-      "heading": "Professional contact",
+      "intro": "I am interested in internship opportunities, professional development and meaningful technical collaborations. You can connect with me through GitHub or LinkedIn.",
+      "heading": "Approved public profiles",
       "fields": {
-        "CNT-15": {
-          "label": "Public contact methods",
-          "value": null
+        "CNT-15_github": {
+          "label": "GitHub",
+          "value": "https://github.com/ibrashov",
+          "url": "https://github.com/ibrashov"
+        },
+        "CNT-15_linkedin": {
+          "label": "LinkedIn",
+          "value": "https://www.linkedin.com/in/anuar-ibrashov-846427401/",
+          "url": "https://www.linkedin.com/in/anuar-ibrashov-846427401/"
         }
       }
     },
     "privacy": {
-      "intro": "How this student portfolio handles information and browser preferences.",
+      "intro": "How this portfolio handles published personal information, browser state, and external links.",
       "heading": "Information on this site",
       "fields": {
         "displayed": {
-          "label": "Portfolio content",
-          "value": "The site displays portfolio sections and project working titles. Personal details and contact information are shown only after the owner approves them for publication."
+          "label": "Published portfolio content",
+          "value": "Displays owner-approved biographical details, confirmed education, and five selected projects. Private personal identifiers (date of birth, address, phone number, student ID, grades, personal photos), credentials, confidential corporate media, and private repository source code (AI Clip Finder) are excluded."
         },
         "collection": {
-          "label": "Visitor information",
-          "value": "The portfolio has no accounts, forms, analytics or third-party scripts. Its pages make no requests to external services. A hosting provider may log requests. Its practices will be reviewed before public deployment."
+          "label": "Visitor data and hosting",
+          "value": "The portfolio has no user accounts, forms, analytics, or third-party scripts. Its pages make no requests to external APIs. The static web host may record standard server access logs."
         },
         "storage": {
-          "label": "Cookies and preferences",
-          "value": "The site sets no cookies and does not use local storage. When you pause or resume the bubbles, session storage remembers that choice in the current tab. The page URL determines the language."
+          "label": "Cookies and browser storage",
+          "value": "The site sets no cookies and does not use localStorage. Pausing or resuming bubble motion stores one Boolean value in sessionStorage for the current tab only. The URL path selects the language."
         },
         "links": {
-          "label": "External links and privacy questions",
-          "value": "This preview contains no links to external websites. The Contact page shows whether a public contact method is available."
+          "label": "External links",
+          "value": "Links point only to the owner's approved GitHub and LinkedIn profiles and four public GitHub repositories. External platforms apply their own privacy policies when visited."
         }
       }
     }
   },
+  "previewSummaries": {
+    "about": "Information Systems Student · Aspiring AI Engineer",
+    "projects": "Five approved AI, ML, tool, and mobile projects",
+    "skills": "Skills evidenced across five repositories",
+    "education": "KBTU student & independent AI study",
+    "achievements": "Growth reflected through projects and study",
+    "activities": "AI tools, agents, extensions & personal builds",
+    "future": "Internship, AI engineering, projects & startup",
+    "contact": "Connect via GitHub or LinkedIn"
+  },
   "previews": {
     "about": [
-      "Introduction",
-      "Personal profile",
-      "Academic background"
+      "KBTU · Information Systems",
+      "Artificial Intelligence & Machine Learning",
+      "Deep Learning & AI Agents"
     ],
     "skills": [
-      "Programming",
-      "Machine learning",
-      "Development tools"
+      "Python · JavaScript · Dart · PowerShell",
+      "PyTorch · FFmpeg · Flutter · Node.js",
+      "AI Agents · Model Routing · Prompting"
     ],
     "education": [
-      "University and major",
-      "Previous high school",
-      "Coursework"
+      "KBTU — Information Systems",
+      "178 Lyceum & University School SITE",
+      "Independent AI, ML & Deep Learning study"
     ],
     "achievements": [
-      "Academic achievements",
-      "Other achievements"
+      "Focus on practical engineering projects",
+      "Continuous AI & Deep Learning study"
     ],
     "activities": [
-      "Hobbies",
-      "Interests",
-      "Extracurricular activities"
+      "Testing AI models, tools & agent skills",
+      "IDE extensions & software integrations",
+      "ML/DL experiments & personal projects"
     ],
     "future": [
-      "Learning goals",
-      "Career goals"
+      "Internship or engineering role",
+      "AI, ML & Deep Learning skills",
+      "Personal projects & startup exploration"
     ],
     "contact": [
-      "Professional links"
+      "GitHub · github.com/ibrashov",
+      "LinkedIn · Anuar Ibrashov"
     ]
   },
   "projects": {
     "PRJ-01": {
-      "title": "AI Clip Finder",
-      "category": "Artificial intelligence",
-      "overview": "Finding video clips with AI is the topic suggested by this working title.",
+      "title": "AI Video Production Pipeline",
+      "category": "Multi-Agent AI Filmmaking Studio",
+      "overview": "A virtual film studio workflow combining multi-provider generative video/image models, eight specialized AI agent skills, and deterministic Python/FFmpeg post-production.",
       "fields": {
-        "status": null,
-        "technologies": null,
-        "problem": null,
-        "objective": null,
-        "solution": null,
-        "workflow": null,
-        "implementation": null,
-        "contribution": null,
-        "results": null,
-        "lessons": null,
-        "media": null,
-        "repository": null,
-        "demo": null
+        "status": "Active pipeline with verified PoC remaster (public repository)",
+        "technologies": "Python, Pillow, FFmpeg, Gemini Web, Nano Banana Pro, Veo 3.1 Lite, Omni 1.2 Flash, AI Agent Skills",
+        "problem": "Relying on a single prompt-to-video generator leads to face and costume drift, luminance/color jumps between shots, garbled text overlays, and wasted generation credits.",
+        "objective": "Orchestrate multi-provider AI video generation like a structured studio so character continuity, quota budgets, legible overlays, and broadcast-style mastering are controlled end-to-end.",
+        "solution": "Split the workflow across eight specialized agent roles (.agents/skills/: Director, Cinematographer, Continuity Supervisor, Prompter, Sound Designer, Editor, Quality Control, Production Manager), dual-pool model routing, and zero-credit Python/FFmpeg post-production. (Built for a corporate-film production workflow; implies no employment, sponsorship, or endorsement, and excludes confidential footage and identifiable cast details.)",
+        "functionality": "Dual-pool routing across Gemini Web (Pool A dialogue/acting) and Google Flow Nano Banana Pro, Veo 3.1 Lite, and Omni 1.2 Flash (Pool B keyframes and action), an 18-point prompt template, a 54-shot × 38-column shot list, deterministic Pillow 1080p graphics, Rec.709 normalization, -14 LUFS audio mixing, and a 16-point QC rejection gate.",
+        "workflow": "Pre-production bibles and shot schema feed specialized studio skills and model routing rules; generated clips pass through deterministic FFmpeg color/audio normalization and transition audits before master assembly.",
+        "implementation": "Modular Python scripts for deterministic Pillow overlays, audio layering, transition auditing, and FFmpeg assembly, paired with Markdown production bibles and CSV shot contracts.",
+        "contribution": "Designed and authored the multi-agent studio skill architecture, routing and budget documentation, 18-point prompting standard, and Python/FFmpeg post-production scripts.",
+        "results": "Repository-reported Scene 4 PoC and V2.1 remaster measurements recorded Veo-to-Omni brightness jump reduced from +28.9 to +4.2, saturation variance reduced from 8.5 to 1.1, Rec.709 (bt709) alignment, and -14.03 LUFS audio mastering targeting Full HD 1080p / -14 LUFS output. (Reported from repository audit logs, not independently reproduced benchmarks.)",
+        "lessons": "Rendering all readable text deterministically in Pillow removes AI typography errors, while Start-Frame anchoring and explicit shot contracts stabilize cross-provider continuity.",
+        "repository": "https://github.com/ibrashov/video-maker",
+        "visibility": "Public GitHub repository"
+      },
+      "diagram": {
+        "title": "Pipeline architecture",
+        "caption": "Structured studio stages from pre-production planning through deterministic post-production and QC.",
+        "lanes": [
+          {
+            "label": "Studio workflow",
+            "steps": [
+              "Pre-production",
+              "Multi-Agent Studio",
+              "Model Routing",
+              "AI Video Generation",
+              "Deterministic Post-production",
+              "Quality Control",
+              "Film Output"
+            ]
+          }
+        ]
       }
     },
     "PRJ-02": {
-      "title": "Study Materials Exchange",
-      "category": "Education",
-      "overview": "This candidate focuses on the exchange of study materials.",
+      "title": "AI Clip Finder",
+      "category": "Livestream Highlight Discovery & Shorts Workflow",
+      "overview": "A local AI-oriented system for discovering interesting moments in long-form livestream VODs through chat heuristics, optional audio analysis, human review, and approved Shorts rendering.",
       "fields": {
-        "status": null,
-        "technologies": null,
-        "problem": null,
-        "objective": null,
-        "solution": null,
-        "workflow": null,
-        "implementation": null,
-        "contribution": null,
-        "results": null,
-        "lessons": null,
-        "media": null,
+        "status": "Active local system (Private repository)",
+        "technologies": "Python, Streamlit, pandas, Altair, Faster-Whisper, PyTorch, scikit-learn, FFmpeg/Remotion",
+        "problem": "Finding engaging or funny moments inside multi-hour livestream recordings manually requires scrubbing hours of footage and chat logs.",
+        "objective": "Accelerate highlight discovery while keeping human verification mandatory for clip selection, editing boundaries, and subtitle accuracy.",
+        "solution": "Started with a transparent statistical heuristic detector for Twitch VOD chat exports in a local Streamlit app and CLI—explicitly not a trained deep-learning humor detector—and expanded it with optional local audio/speech evidence, experimental auxiliary ranking models, and an approved vertical Shorts editing workflow.",
+        "functionality": "Local Twitch chat analysis (median/MAD spike detection and multi-signal heuristic ranking), optional waveform and Faster-Whisper speech transcription, experimental auxiliary ML ranking hidden during blind review, human-in-the-loop clip approval, vertical Shorts rendering, SRT subtitle correction, and technical QA checks.",
+        "workflow": "Local chat and audio inputs pass through deterministic feature extraction and experimental ranking into a blind human review queue; only explicitly approved moments proceed to Shorts layout planning, rendering, subtitle review, and QA.",
+        "implementation": "Decoupled Python analysis package and local Streamlit dashboard, using reproducible offline processing without automatic publication or cloud uploads.",
+        "contribution": "Designed and built the local detection heuristics, review dashboard, experimental model evaluation workflow, and approved Shorts editing/QA pipeline.",
+        "results": "Separates transparent statistical scoring from experimental auxiliary rankers and enforces human-in-the-loop verification before rendering. (Accuracy metrics, dataset sizes, and benchmarks are intentionally omitted due to private repository status.)",
+        "lessons": "Hiding model scores during blind human review prevents confirmation bias, and requiring explicit audio verification of speech drafts prevents hallucinated subtitles.",
         "repository": null,
-        "demo": null
+        "visibility": "Private repository — source code and internal media remain private"
+      },
+      "diagram": {
+        "title": "Highlight & review workflow",
+        "caption": "High-level stages keeping human review mandatory between candidate discovery and final rendering.",
+        "lanes": [
+          {
+            "label": "Local pipeline",
+            "steps": [
+              "VOD Chat & Audio",
+              "Statistical & Experimental Ranking",
+              "Blind Human Review",
+              "Approved Shorts Editing",
+              "SRT Correction & QA"
+            ]
+          }
+        ]
       }
     },
     "PRJ-03": {
-      "title": "Smart Campus Booking System",
-      "category": "Campus systems",
-      "overview": "This candidate explores booking in a campus setting.",
+      "title": "DeepLearning",
+      "category": "Deep Learning Experimentation Portfolio",
+      "overview": "A practical repository of Python scripts, reflection notes, and PyTorch notebooks covering neural network math, optimization, CNNs, OCR evaluation, and RNN/LSTM sequence models.",
       "fields": {
-        "status": null,
-        "technologies": null,
-        "problem": null,
-        "objective": null,
-        "solution": null,
-        "workflow": null,
-        "implementation": null,
-        "contribution": null,
-        "results": null,
-        "lessons": null,
-        "media": null,
-        "repository": null,
-        "demo": null
+        "status": "Active learning and experimentation portfolio (public repository)",
+        "technologies": "Python, NumPy, PyTorch, torchvision, pandas, Matplotlib, Pillow, scikit-learn, RapidFuzz, Jupyter Notebooks",
+        "problem": "Relying solely on high-level deep learning APIs makes it easy to miss tensor shape bugs, gradient errors, optimizer dynamics, and evaluation pitfalls.",
+        "objective": "Build hands-on mastery of neural network foundations and core architectures by implementing calculations from scratch before scaling up to PyTorch experiments.",
+        "solution": "Structured progressive exercises and mini-projects moving from finite-difference derivatives and NumPy perceptrons to PyTorch MLPs, CNNs, transfer learning, OCR decoding, and RNN/LSTM sequence tasks.",
+        "functionality": "Verified exercises cover: numerical derivatives, chain rule, and broadcasting pitfalls (hw1); binary perceptrons for AND/XOR, manual backpropagation, and gradient checks (hw2); ReLU MLPs and MSE/MAE/BCE/cross-entropy losses (hw3); gradient descent stability across learning rates (hw4); FashionMNIST MLP optimizer comparisons between SGD and Adam (sis1); hand-coded convolutions, MNIST/CIFAR-10 CNNs with Dropout, and transfer learning (hw5, hw6, pr6, sis2); OCR CTC decoding and CER evaluation (hw9, pr9); and step-by-step RNNs, LSTMs, and sequence-order detection (hw10, pr10, sis3).",
+        "workflow": "Topic-based progression: mathematical foundations and NumPy debugging → perceptrons and manual backpropagation → optimization experiments → PyTorch vision/OCR tasks → sequence modeling with RNNs and LSTMs.",
+        "implementation": "Standalone Python scripts paired with explanatory Markdown notes alongside interactive Jupyter Notebooks in PyTorch.",
+        "contribution": "Completed exercises, analytical derivations, debugging experiments, and evaluation notes across the repository.",
+        "results": "Developed practical fluency in numerical gradient checking, training-curve diagnostics, CNN regularization, OCR error metrics (CER), and comparing RNN vs. LSTM memory behavior without fabricating external scores or grades.",
+        "lessons": "Silent NumPy broadcasting bugs can corrupt loss values without raising exceptions, and comparing training vs. validation curves is essential to distinguish underfitting from overfitting.",
+        "repository": "https://github.com/ibrashov/DeepLearning",
+        "visibility": "Public GitHub repository"
+      },
+      "diagram": {
+        "title": "Verified learning progression",
+        "caption": "Topic progression verified directly from repository scripts and notebooks (no invented dates).",
+        "lanes": [
+          {
+            "label": "Study track",
+            "steps": [
+              "Derivatives & NumPy",
+              "Perceptrons & Backprop",
+              "Optimization & Losses",
+              "MLPs & CNNs",
+              "Transfer Learning & OCR",
+              "RNNs & LSTMs"
+            ]
+          }
+        ]
       }
     },
     "PRJ-04": {
-      "title": "OCR Project",
-      "category": "Optical character recognition",
-      "overview": "This candidate focuses on optical character recognition (OCR).",
+      "title": "Free AI — VS Code Chat Extension",
+      "category": "Local Developer Tool & Multi-Provider Panel",
+      "overview": "A local VS Code extension and PowerShell toolkit that routes chat across multiple AI providers through a local gateway while separating chat-only models from authorized file-editing agents.",
       "fields": {
-        "status": null,
-        "technologies": null,
-        "problem": null,
-        "objective": null,
-        "solution": null,
-        "workflow": null,
-        "implementation": null,
-        "contribution": null,
-        "results": null,
-        "lessons": null,
-        "media": null,
-        "repository": null,
-        "demo": null
+        "status": "Working local developer tool v0.2.0 (public repository)",
+        "technologies": "JavaScript, VS Code Extension API, PowerShell, Node.js tests, free-claude-code gateway, Ollama, Odysseus Chat",
+        "problem": "Free or rate-limited AI chat providers often fail when given direct workspace file-editing tools, and switching between provider quotas interrupts coding workflows.",
+        "objective": "Provide a dedicated VS Code side panel for drafting, explaining, and planning across multiple providers with quota cooldowns, local fallback, and explicit agent boundaries.",
+        "solution": "Built an Activity Bar Webview extension (extension.js) connected to a local gateway (127.0.0.1:8082) alongside PowerShell utilities, keeping normal chat providers read-only while delegating file edits only to explicit agent modes without attempting to replace Claude Code or Codex.",
+        "functionality": "Dedicated Free AI VS Code panel, multi-provider routing (Auto, Cerebras, Gemini, Groq, OpenRouter, Ollama), quota cooldown handling and local Ollama fallback, Step Agent plan-execute-verify mode, explicit OpenCode/MiMoCode workspace-editing agent modes, persistent local chat sessions, gateway health checks, Odysseus Chat launcher, and PowerShell provider-testing scripts.",
+        "workflow": "Separates the standard chat path (VS Code Panel → Local Gateway → AI Providers) from the explicitly authorized workspace-agent path (VS Code Panel → Agent Mode → Workspace Files).",
+        "implementation": "Single-extension JavaScript Webview provider, JSON provider catalog, Node unit tests (router.test.js, safety.test.js), and Windows PowerShell setup/switching scripts.",
+        "contribution": "Designed and implemented the VS Code panel, provider routing/cooldown logic, safety boundaries, and PowerShell helper scripts.",
+        "results": "Provides reliable local switching between cloud chat providers and local Ollama without exposing credentials or conflating chat with file-editing agents; availability remains subject to each external provider's limits.",
+        "lessons": "Explicitly isolating read-only chat providers from workspace-modifying agents prevents half-applied edits when smaller or rate-limited models struggle with tool syntax.",
+        "repository": "https://github.com/ibrashov/Free-Ai",
+        "visibility": "Public GitHub repository"
+      },
+      "diagram": {
+        "title": "Dual-path local architecture",
+        "caption": "Normal chat requests stay isolated from explicitly authorized workspace-editing agents.",
+        "lanes": [
+          {
+            "label": "Chat path (read-only)",
+            "steps": [
+              "VS Code Panel",
+              "Local Gateway",
+              "AI Providers (Cloud / Ollama)"
+            ]
+          },
+          {
+            "label": "Authorized agent path",
+            "steps": [
+              "VS Code Panel",
+              "Explicit Agent Mode",
+              "Workspace Files"
+            ]
+          }
+        ]
       }
     },
     "PRJ-05": {
-      "title": "CNN vs MLP",
-      "category": "Model comparison",
-      "overview": "A candidate experiment comparing convolutional networks and multilayer perceptrons for classification.",
+      "title": "UneBil",
+      "category": "AI-Assisted Mobile Learning Application",
+      "overview": "A Flutter mobile app and Node.js AI proxy that turns everyday phone notifications into bite-sized educational facts on user-selected topics in Kazakh, Russian, and English.",
       "fields": {
-        "status": null,
-        "technologies": null,
-        "problem": null,
-        "objective": null,
-        "solution": null,
-        "workflow": null,
-        "implementation": null,
-        "contribution": null,
-        "results": null,
-        "lessons": null,
-        "media": null,
-        "repository": null,
-        "demo": null
-      }
-    },
-    "PRJ-06": {
-      "title": "RNN and LSTM",
-      "category": "Sequence models",
-      "overview": "A candidate learning project on recurrent neural networks and long short-term memory.",
-      "fields": {
-        "status": null,
-        "technologies": null,
-        "problem": null,
-        "objective": null,
-        "solution": null,
-        "workflow": null,
-        "implementation": null,
-        "contribution": null,
-        "results": null,
-        "lessons": null,
-        "media": null,
-        "repository": null,
-        "demo": null
+        "status": "Android prototype & Node.js backend; iOS build config prepared (public repository)",
+        "technologies": "Flutter, Dart, Node.js, Express 5, REST API, flutter_local_notifications, shared_preferences, timezone",
+        "problem": "Building a daily learning habit is difficult when educational apps require dedicated sessions rather than fitting naturally into brief phone interactions.",
+        "objective": "Let learners pick any topic and receive concise, non-duplicate educational facts as scheduled local notifications in their chosen language and length.",
+        "solution": "Developed a Flutter mobile client with local storage and timezone-aware notification scheduling connected to a stateless Node.js/Express backend proxy that calls configured AI providers and deduplicates generated facts.",
+        "functionality": "Create, rename, enable/disable, and delete topics; generate fact batches via POST /api/generate-facts; choose fact language (Kazakh, Russian, English), length (short, medium, detailed), and per-topic intervals (1, 2, or 3 hours); cache facts and settings locally; reject mock responses in production; and inspect backend /health and /ready endpoints.",
+        "workflow": "Flutter app requests fact batches from the Node.js Express proxy, deduplicates and caches results locally via SharedPreferences, and schedules local notifications on-device without continuous backend polling.",
+        "implementation": "Dart/Flutter app architecture (models, services, screens, localization) with unit/widget tests, paired with a Node.js 22+ Express 5 backend, backend tests, Android APK build scripts, and Render blueprint.",
+        "contribution": "Built the Flutter mobile UI, notification scheduler, local storage and deduplication logic, and the Node.js AI proxy backend.",
+        "results": "Includes automated Flutter and Node backend tests and documented Android/Render build setup (the README documents a Render URL for deployment, while physical iPhone builds and App Store/Google Play publication remain unverified without macOS/store release).",
+        "lessons": "Handling multi-language UTF-8 payloads, strict error handling when AI quotas fail, and local caching decouples user notifications from transient network delays.",
+        "repository": "https://github.com/ibrashov/UneBil",
+        "visibility": "Public GitHub repository"
+      },
+      "diagram": {
+        "title": "Mobile & backend data flow",
+        "caption": "Stateless AI fact generation paired with on-device caching and local notification scheduling.",
+        "lanes": [
+          {
+            "label": "Application flow",
+            "steps": [
+              "Flutter Mobile App",
+              "Node.js AI Proxy",
+              "AI Provider",
+              "Local Cache & Deduplication",
+              "Scheduled Notifications"
+            ]
+          }
+        ]
       }
     }
   }

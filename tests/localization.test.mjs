@@ -12,9 +12,16 @@ const dist = new URL('../dist/', import.meta.url);
 const decoder = new TextDecoder('utf-8', { fatal: true });
 const readJson = async (path) => JSON.parse(decoder.decode(await readFile(new URL(path, import.meta.url))));
 const expectedProjects = [
-  'ai-clip-finder', 'study-materials-exchange', 'smart-campus-booking-system',
-  'ocr-project', 'cnn-vs-mlp', 'rnn-and-lstm'
+  'ai-video-production-pipeline', 'ai-clip-finder', 'deep-learning', 'free-ai', 'unebil'
 ];
+const approvedExternalLinks = new Set([
+  'https://github.com/ibrashov',
+  'https://www.linkedin.com/in/anuar-ibrashov-846427401/',
+  'https://github.com/ibrashov/video-maker',
+  'https://github.com/ibrashov/DeepLearning',
+  'https://github.com/ibrashov/Free-Ai',
+  'https://github.com/ibrashov/UneBil'
+]);
 const assetPaths = [
   '/assets/site.css', '/assets/internal-pages.css', '/assets/bubble-preview.css', '/assets/bubble-motion.css',
   '/assets/bubble-preview.mjs', '/assets/bubble-physics.mjs', '/assets/bubble-drag.mjs', '/assets/bubble-simulation.mjs',
@@ -34,7 +41,32 @@ test('Locale datasets cover all keys without accidental English fallback', async
   })));
   assert.deepEqual(supportedLocales, ['en', 'ru', 'kk']);
   const english = new Map(entries(variants[0]));
-  const languageIndependent = new Set(['.strings.site.title', '.content.projects.PRJ-01.title']);
+  const languageIndependent = new Set([
+    '.strings.site.title',
+    '.strings.profile.name',
+    '.content.sections.about.fields.CNT-01.value',
+    '.content.sections.contact.fields.CNT-15_github.label',
+    '.content.sections.contact.fields.CNT-15_github.value',
+    '.content.sections.contact.fields.CNT-15_github.url',
+    '.content.sections.contact.fields.CNT-15_linkedin.label',
+    '.content.sections.contact.fields.CNT-15_linkedin.value',
+    '.content.sections.contact.fields.CNT-15_linkedin.url',
+    '.content.previews.skills.0',
+    '.content.previews.skills.1',
+    '.content.previews.contact.0',
+    '.content.previews.contact.1',
+    '.content.projects.PRJ-01.title',
+    '.content.projects.PRJ-01.fields.repository',
+    '.content.projects.PRJ-02.title',
+    '.content.projects.PRJ-02.fields.technologies',
+    '.content.projects.PRJ-03.title',
+    '.content.projects.PRJ-03.fields.technologies',
+    '.content.projects.PRJ-03.fields.repository',
+    '.content.projects.PRJ-04.fields.repository',
+    '.content.projects.PRJ-05.title',
+    '.content.projects.PRJ-05.fields.technologies',
+    '.content.projects.PRJ-05.fields.repository'
+  ]);
   for (const variant of variants.slice(1)) {
     const localized = new Map(entries(variant));
     assert.deepEqual([...localized.keys()].sort(), [...english.keys()].sort());
@@ -50,8 +82,8 @@ test('Locale datasets cover all keys without accidental English fallback', async
   }
 });
 
-test('The preview serves 49 UTF-8 documents with complete equivalent routes, metadata and links', async () => {
-  assert.equal(localizedPages.length, 16);
+test('The preview serves 46 UTF-8 documents with complete equivalent routes, metadata and links', async () => {
+  assert.equal(localizedPages.length, 15);
   assert.deepEqual(projects.map(({ path }) => path), expectedProjects.map((slug) => 'projects/' + slug + '/'));
   const expected = new Set(['/', ...supportedLocales.flatMap((locale) =>
     localizedPages.map(({ path }) => routeUrl(locale, path)))]);
@@ -86,7 +118,9 @@ test('The preview serves 49 UTF-8 documents with complete equivalent routes, met
     assert.doesNotMatch(html, /\uFFFD|>undefined<|>null</);
     for (const [, link] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
       if (link === '#main') assert.match(html, /id="main"/);
-      else if (link !== 'data:,') {
+      else if (link.startsWith('https://')) {
+        assert.ok(approvedExternalLinks.has(link), 'Only owner-approved external links allowed: ' + link);
+      } else if (link !== 'data:,') {
         assert.ok(expected.has(link) || assetPaths.includes(link), 'Canonical, case-sensitive path: ' + link);
         links.add(link);
       }
@@ -118,6 +152,12 @@ test('The preview serves 49 UTF-8 documents with complete equivalent routes, met
           (locale === language ? ' aria-current="page"' : '')), path);
       }
       assert.ok(html.includes('hreflang="x-default" href="' + routeUrl(defaultLocale, page.path) + '"'), path);
+      const wordmark = html.match(/<a class="site-title"[^>]*>/)?.[0] ?? '';
+      assert.ok(wordmark.includes('href="' + routeUrl(locale, '') + '"'), path + ' wordmark href');
+      assert.ok(wordmark.includes('aria-label="' + escapeHtml(strings['site.homeLink']) + '"'), path + ' wordmark label');
+      const mainNav = html.match(/<ul class="main-nav">[\s\S]+?<\/ul>/)?.[0] ?? '';
+      assert.equal(mainNav.includes('href="' + routeUrl(locale, '') + '"'), false, path + ' no redundant Home nav item');
+      assert.equal([...mainNav.matchAll(/<li>/g)].length, 9, path + ' nine header menu items');
       if (page.id !== 'home') {
         const breadcrumb = html.match(/<nav class="breadcrumb"[^>]*>[\s\S]+?<\/nav>/)?.[0] ?? '';
         assert.ok(breadcrumb.includes('href="' + routeUrl(locale, '') + '"'), path);
@@ -130,10 +170,14 @@ test('The preview serves 49 UTF-8 documents with complete equivalent routes, met
         const navigation = html.match(/<nav class="project-navigation"[^>]*>[\s\S]+?<\/nav>/)?.[0] ?? '';
         const destinations = [...navigation.matchAll(/href="([^"]+)"/g)].map(([, href]) => href);
         assert.deepEqual(destinations, [routeUrl(locale, 'projects/'), ...neighbors.map(({ path }) => routeUrl(locale, path))]);
+        if (page.id === 'PRJ-02') {
+          assert.equal(html.includes('github.com/ibrashov/ai-clip-finder'), false, path + ' private repo link omitted');
+          assert.ok(html.includes(escapeHtml(strings['project.privateStatus'])), path + ' private status rendered');
+        }
       }
       if (page.id === 'home') {
         const template = html.match(/<template data-preview="projects">[\s\S]+?<\/template>/)[0];
-        assert.equal([...template.matchAll(/href="[^"]+\/projects\/[^"]+\//g)].length, 6, path);
+        assert.equal([...template.matchAll(/href="[^"]+\/projects\/[^"]+\//g)].length, 5, path);
         for (const projectPage of projects) assert.ok(template.includes('href="' + routeUrl(locale, projectPage.path) + '"'), path);
         for (const label of ['preview.close', 'motion.pause', 'motion.resume', 'nav.bubbles']) {
           assert.ok(html.includes(escapeHtml(strings[label])), path + ' ' + label);

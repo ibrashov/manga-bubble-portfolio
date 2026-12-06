@@ -1,4 +1,4 @@
-import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { defaultLocale, supportedLocales } from '../src/localization/locales.mjs';
 import { localizedPages, routeUrl } from '../src/navigation/routes.mjs';
 import { renderPage } from '../src/templates/pages.mjs';
@@ -44,6 +44,7 @@ for (const locale of supportedLocales) {
 for (const [locale, { strings, content }] of datasets) {
   validateTranslation(datasets.get(defaultLocale), { strings, content }, locale);
 }
+await rm(output, { recursive: true, force: true });
 for (const [locale, { strings, content }] of datasets) {
   for (const page of localizedPages) {
     await writePage(`${locale}/${page.path}`, renderPage({ locale, page, strings, content }));
