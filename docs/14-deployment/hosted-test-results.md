@@ -1,0 +1,14 @@
+# Hosted Test Results (`https://anuar-portfolio.infinityfreeapp.com/` · `v1.0.2`)
+
+| Check Area | Outcome | Observed Measurements & Evidence |
+| --- | --- | --- |
+| **HT-01 HTTP -> HTTPS & SSL** | PASS | `http://anuar-portfolio.infinityfreeapp.com/` -> `https://anuar-portfolio.infinityfreeapp.com/en/` (`200 OK`, 0 cert/mixed-content errors) |
+| **HT-02 Asset Status & MIME** | PASS | `4/4` `?v=1.0.2` CSS (`text/css`), `5/5` `?v=1.0.2` `.mjs` (`text/javascript`), `0` failed requests |
+| **HT-03 Console Errors (`v1.0.2` final reload)** | PASS | `0` console errors across clean `?v=1.0.2` desktop/mobile reload verification. *(Earlier stress click mid-ViewTransition logged transient `AbortError: Transition was skipped` on rapid locale switch)* |
+| **HT-04 EN, RU, KK Home & Switching** | PASS | `8` bubbles per locale with Cyrillic & Kazakh glyphs; dropdown switches `/projects/` and `PRJ-01` across `/en/`, `/ru/`, `/kk/` cleanly |
+| **HT-05 All 9 Sections & 5 Projects** | PASS | All `9` sections and all `5` project pages returned `200 OK`, `h1Count === 1`; 4 public GitHub repos + LinkedIn verified; `PRJ-02` displays private notice with 0 external repo links |
+| **HT-06 Desktop Physics (`1440×900`)** | PASS | Untouched `Projects` moved `2.977px` / `700ms` (`5.55px` / `1400ms`); `Profile` drag displaced `Projects` (`x: 835 -> 1003`) with inertia & anchor return; circular expansion, direct switch, `(8, 95)` outside dismissal & wordmark return (`2.681px` / `700ms`) |
+| **HT-07 Mobile & Tablet Spatial Physics** | PASS | Verified `390×844` (central `Profile` at `x:121, y:333`, zero grid, `375.2px` content width = `0` overflow, `0.99px` float / `700ms`, drag & anchor return, circular Profile & Projects switch, outside-tap dismiss, scroll), plus `375×812` (`0.555px`), `844×390` (`0.859px`), `768×1024` (`0.671px`) |
+| **HT-08 Step 14C Internal Animations** | PASS | Chapter badges & brush underlines verified; `/en/projects/ai-video-production-pipeline/` scroll reveals progressed `0 -> 17 -> 19`; PoC audit bars rendered (`+28.9 -> +4.2`, `8.5 -> 1.1`, `-14.03 LUFS`); clicking stage `03 Model Routing` and `↻ Replay workflow` updated live to `Stage 7/7: Film Output`; Back/Forward returned cleanly to active Home physics |
+| **HT-09 Local Pre-Deployment Checks** | PASS | Local Step 14C build (`57` files / `1,335,526` bytes): `browser-14c-page-motion` (`4/4` Edge & Chrome), `browser-14b-mobile` (`4/4` Edge & Chrome), Chrome `19/19` (with `200%` zoom), Edge combined `38/40` + `2/2` isolated `browser-08d`/`browser-09a` re-run, `0` `axe-core` violations across `48` states |
+| **HT-10 Physical Devices & Reduced Motion Sandbox Note** | LIMITATION | `prefers-reduced-motion: reduce` could not be overridden in live hosted browser sandbox (`page.emulateMedia` unsupported there), though verified locally across Chrome & Edge; physical mobile/tablet & physical `144 Hz` monitor checks remain manual |

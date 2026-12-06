@@ -1,0 +1,37 @@
+Project: Manga Bubble Portfolio
+
+Author: Ibrashov Anuar
+
+Public URL:
+https://anuar-portfolio.infinityfreeapp.com/
+
+English:
+https://anuar-portfolio.infinityfreeapp.com/en/
+
+Russian:
+https://anuar-portfolio.infinityfreeapp.com/ru/
+
+Kazakh:
+https://anuar-portfolio.infinityfreeapp.com/kk/
+
+Source repository:
+https://github.com/ibrashov/manga-bubble-portfolio
+
+Release tag:
+v1.0.2
+
+Final deployed source commit:
+5ad422bfa6023df44a47f68d1e15e9ad55b1c269
+
+Deployment date:
+2026-12-06 15:38 (UTC+5, Kazakhstan local time)
+
+Test credentials:
+Not required.
+
+Access instructions:
+Use a modern browser with JavaScript and cookies enabled.
+
+Known limitations:
+- InfinityFree free hosting applies an automatic JavaScript/cookie browser verification redirect (?i=1) on first visit per browser session; headless non-cookie clients and JavaScript-disabled sessions cannot pass that host check automatically.
+- Automated mobile and high-refresh checks used Chromium touch emulation and synthetic 144 Hz frame cadence; independent manual participant testing (docs/13-release-testing/independent-user-test-template.md) and physical mobile/144 Hz hardware checks remain pending external completion.

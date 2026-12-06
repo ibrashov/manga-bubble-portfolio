@@ -1,0 +1,7 @@
+# Hosting Limitations & Operational Notes
+
+- **InfinityFree first-visit anti-bot gate (`?i=1`):** Free InfinityFree hosting serves an automatic JavaScript/cookie validation redirect on first visit per browser session; raw `curl`/non-cookie HTTP clients and JS-disabled browsers cannot pass that initial host check automatically.
+- **File Manager ZIP archive behavior (`filemanager.ai`):** No in-folder server archive button exists, and sandboxed downloads of raw `.zip` backups were blocked by browser policy; rollback relies on deterministic Git tag `v1.0.0` / `v1.0.1` rebuild reproducibility (`npm.cmd run build`).
+- **Browser/host caching across releases:** Static `.css` and `.mjs` files served from `/htdocs/assets/` may remain cached by returning browsers or host proxies across updates unless cache-busted via query strings (resolved in `v1.0.2` via `?v=1.0.2`).
+- **Emulated vs. physical hardware:** Automated desktop/mobile checks and live interactive verification executed in Chromium sessions (`390×844` touch emulation, `375×812`, `844×390`, `768×1024`, `1440×900`). Physical iOS Safari, physical Android Chrome, physical `144 Hz` displays, and Chromium `prefers-reduced-motion` media override in the sandboxed live verifier remain separate manual observations.
+- **Independent usability testing:** Still pending external participant completion using `docs/13-release-testing/independent-user-test-template.md`.

@@ -1,8 +1,11 @@
 # Manga Bubble Portfolio
 
-An interactive manga-inspired personal portfolio for KBTU Software Engineering TSIS #01, Vibe-Coded Personal Website. Bubble navigation, confirmed personal content of Ibrashov Anuar, and five approved project case studies are available in English, Russian and Kazakh.
+An interactive manga-inspired personal portfolio for KBTU Software Engineering TSIS #01, Vibe-Coded Personal Website. Bubble navigation, confirmed personal content of Ibrashov Anuar, responsive desktop/mobile spatial bubble physics, cinematic manga page transitions, five interactive project workflows, and five approved case studies are available in English, Russian and Kazakh.
 
-Step 11B provides nine internal sections and five owner-approved project pages per language (45 localized HTML pages and one root entry, 46 HTML documents total). The global header removes the redundant Home menu item and keeps the `Manga Bubble Portfolio` wordmark as the localized homepage link.
+- **Public HTTPS deployment (`v1.0.2`):** `https://anuar-portfolio.infinityfreeapp.com/` ([EN](https://anuar-portfolio.infinityfreeapp.com/en/) · [RU](https://anuar-portfolio.infinityfreeapp.com/ru/) · [KK](https://anuar-portfolio.infinityfreeapp.com/kk/))
+- **Step 14D hosted evidence & Step 15 handover:** [Deployment summary](docs/14-deployment/deployment-summary.md) · [Hosted verification](docs/14-deployment/v1.0.2-hosted-verification.md) · [Step 15 handover](docs/15-final-submission/final-release-handover.md)
+
+Release **`v1.0.2`** builds **46 HTML documents and 11 shared assets (57 total files, `1,335,526` bytes)**. The global header omits the redundant Home menu item and keeps the `Manga Bubble Portfolio` wordmark as the localized homepage link.
 
 ## Run the local preview
 
