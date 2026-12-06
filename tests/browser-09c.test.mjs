@@ -1,14 +1,9 @@
 ﻿import assert from 'node:assert/strict';
-import { spawn } from 'node:child_process';
-import { mkdtemp, readFile, writeFile } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { writeFile } from 'node:fs/promises';
 import test, { after } from 'node:test';
 import { setTimeout as wait } from 'node:timers/promises';
-import { exampleProject, pages } from '../src/navigation/routes.mjs';
-
-const base = process.env.TEST_BASE_URL || 'http://127.0.0.1:4216';
-const edge = process.env.EDGE_PATH || 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
+import { pages, projects as projectRoutes } from '../src/navigation/routes.mjs';
+import { browser as launchBrowser, until } from './support/browser.mjs';
 const home = '/en/';
 const projects = '/en/projects/';
 const points = ['about', 'projects', 'skills', 'education', 'achievements', 'activities', 'future', 'contact'];
@@ -20,168 +15,77 @@ after(() => {
   }
 });
 
-async function until(read, match, label) {
-  let value;
-  for (let attempt = 0; attempt < 140; attempt++) {
-    value = await read();
-    if (match(value)) return value;
-    await wait(40);
-  }
-  throw new Error(label + ': ' + JSON.stringify(value));
-}
-
-function connect(url, events = () => {}) {
-  const socket = new WebSocket(url);
-  const pending = new Map();
-  let next = 0;
-  socket.addEventListener('message', ({ data }) => {
-    const message = JSON.parse(data);
-    if (message.method) events(message.method, message.params);
-    const callbacks = pending.get(message.id);
-    if (!callbacks) return;
-    pending.delete(message.id);
-    if (message.error) callbacks.reject(new Error(message.error.message));
-    else callbacks.resolve(message.result);
-  });
-  return new Promise((resolve, reject) => {
-    socket.addEventListener('error', reject, { once: true });
-    socket.addEventListener('open', () => resolve({
-      send(method, params = {}) {
-        return new Promise((resolve, reject) => {
-          const id = ++next;
-          pending.set(id, { resolve, reject });
-          socket.send(JSON.stringify({ id, method, params }));
-        });
-      },
-      close: () => socket.close()
-    }), { once: true });
-  });
-}
-
 // Observe the controller's own callback queue and native lifecycle without waking it.
 function watchLifecycle(frameInterval) {
   const request = window.requestAnimationFrame.bind(window);
   const cancel = window.cancelAnimationFrame.bind(window);
   const pending = new Set();
-  const lifecycle = { shows: [], maxPending: 0 };
-  let lastFrameTime;
-  let simulatedTime = 0;
+  const lifecycle = { shows: [], maxPending: 0, syntheticFrames: 0, lastSyntheticTime: null, lastNativeTime: null };
+  const syntheticQueue = new Map();
+  let syntheticId = -1;
+  let nativeFrame = null;
+  let nextSyntheticTime;
+  let draining = false;
   window.__testLifecycle = lifecycle;
+
+  function deliverSyntheticFrames(nativeTime) {
+    draining = true;
+    // Match the native timeline used by CDP pointer input. A slower compositor can deliver
+    // more than one 144 Hz callback per paint. Avoid replaying gaps from a hidden page.
+    if (nextSyntheticTime === undefined || nativeTime - nextSyntheticTime > 100) {
+      nextSyntheticTime = nativeTime;
+    }
+    while (syntheticQueue.size && nextSyntheticTime <= nativeTime) {
+      const timestamp = nextSyntheticTime;
+      nextSyntheticTime += frameInterval;
+      lifecycle.syntheticFrames++;
+      lifecycle.lastSyntheticTime = timestamp;
+      lifecycle.lastNativeTime = nativeTime;
+      for (const [id, callback] of [...syntheticQueue]) {
+        if (syntheticQueue.delete(id)) callback(timestamp);
+      }
+    }
+    draining = false;
+    nativeFrame = syntheticQueue.size ? request(deliverSyntheticFrames) : null;
+  }
+
   window.requestAnimationFrame = (callback) => {
     if (callback.name !== 'tick') return request(callback);
+    if (frameInterval) {
+      const id = syntheticId--;
+      syntheticQueue.set(id, callback);
+      lifecycle.maxPending = Math.max(lifecycle.maxPending, syntheticQueue.size);
+      if (nativeFrame === null) {
+        nextSyntheticTime = undefined;
+        nativeFrame = request(deliverSyntheticFrames);
+      }
+      return id;
+    }
     const id = request((time) => {
       pending.delete(id);
-      if (frameInterval && time !== lastFrameTime) {
-        lastFrameTime = time;
-        simulatedTime += frameInterval;
-      }
-      callback(frameInterval ? simulatedTime : time);
+      callback(time);
     });
     pending.add(id);
     lifecycle.maxPending = Math.max(lifecycle.maxPending, pending.size);
     return id;
   };
   window.cancelAnimationFrame = (id) => {
+    if (id < 0) {
+      syntheticQueue.delete(id);
+      if (!draining && !syntheticQueue.size && nativeFrame !== null) {
+        cancel(nativeFrame);
+        nativeFrame = null;
+      }
+      return;
+    }
     pending.delete(id);
     cancel(id);
   };
   addEventListener('pageshow', (event) => lifecycle.shows.push(event.persisted));
 }
 
-async function browser(t, frameInterval = 0) {
-  const profile = await mkdtemp(join(tmpdir(), 'manga-09c-edge-'));
-  const process = spawn(edge, [
-    '--headless=new', '--no-first-run', '--no-default-browser-check', '--disable-gpu',
-    '--remote-debugging-port=0', '--user-data-dir=' + profile, 'about:blank'
-  ], { stdio: 'ignore' });
-  let launchError;
-  process.on('error', (error) => { launchError = error; });
-  t.after(() => process.kill());
-
-  const port = await until(async () => {
-    if (launchError) throw launchError;
-    return readFile(join(profile, 'DevToolsActivePort'), 'utf8').catch(() => '');
-  }, Boolean, 'Edge debug port');
-  const endpoint = 'http://127.0.0.1:' + port.split(/\r?\n/)[0];
-  const [version, targets] = await Promise.all(['/json/version', '/json/list'].map(async (route) =>
-    (await fetch(endpoint + route)).json()
-  ));
-  const tab = targets.find((item) => item.type === 'page');
-  const errors = [];
-  const browserSession = await connect(version.webSocketDebuggerUrl);
-  const client = await connect(tab.webSocketDebuggerUrl, (method, params) => {
-    if (method === 'Runtime.exceptionThrown') errors.push(params.exceptionDetails.text);
-    if (method === 'Log.entryAdded' && params.entry.level === 'error') errors.push(params.entry.text);
-    if (method === 'Network.loadingFailed' && !params.canceled) errors.push(params.errorText);
-    if (method === 'Network.responseReceived' && params.response.status >= 400) errors.push(params.response.url);
-  });
-  t.after(() => { client.close(); browserSession.close(); });
-  const { send } = client;
-  for (const domain of ['Page', 'Network', 'Runtime', 'Log']) await send(domain + '.enable');
-  await send('Page.addScriptToEvaluateOnNewDocument', { source: '(' + watchLifecycle + ')(' + frameInterval + ')' });
-  async function evaluate(fn, ...args) {
-    const result = await send('Runtime.evaluate', {
-      expression: '(' + fn + ')(...' + JSON.stringify(args) + ')', returnByValue: true, awaitPromise: true
-    });
-    if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description || result.exceptionDetails.text);
-    return result.result.value;
-  }
-
-  async function ready(path, earlier) {
-    await until(() => evaluate(() => ({
-      path: location.pathname,
-      complete: document.readyState === 'complete',
-      enhanced: typeof window.__bubbleDiagnostics === 'function',
-      time: performance.timeOrigin
-    })), (state) => state?.path === path && state.complete && (path !== home || state.enhanced) &&
-      (earlier === undefined || state.time !== earlier), 'Navigation to ' + path);
-  }
-
-  async function viewport(width, height, touch = false) {
-    await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: touch });
-    await send('Emulation.setTouchEmulationEnabled', { enabled: touch });
-  }
-  await viewport(1440, 900);
-
-  async function center(selector) {
-    return evaluate((selector) => {
-      const element = document.querySelector(selector);
-      const rect = element.getBoundingClientRect();
-      return { x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 };
-    }, selector);
-  }
-  async function mouse(type, point, buttons = 0) {
-    await send('Input.dispatchMouseEvent', {
-      type, ...point, buttons, button: type === 'mouseMoved' ? 'none' : 'left', clickCount: 1
-    });
-  }
-  async function click(selector) {
-    const point = typeof selector === 'string' ? await center(selector) : selector;
-    await mouse('mouseMoved', point);
-    await mouse('mousePressed', point, 1);
-    await mouse('mouseReleased', point);
-  }
-  async function link(path) {
-    const selector = '.wide-navigation a[href="' + path + '"]';
-    await click(selector);
-    await ready(path);
-  }
-  async function navigate(path) {
-    await send('Page.navigate', { url: base + path });
-    await ready(path);
-  }
-  async function history(delta, path) {
-    const result = await send('Page.getNavigationHistory');
-    await send('Page.navigateToHistoryEntry', { entryId: result.entries[result.currentIndex + delta].id });
-    await ready(path);
-  }
-  async function reload() {
-    const earlier = await evaluate(() => performance.timeOrigin);
-    await send('Page.reload');
-    await ready(home, earlier);
-  }
-
-  return { send, browserSession, tab, evaluate, click, mouse, center, ready, viewport, link, navigate, history, reload, errors };
+function browser(t, frameInterval = 0) {
+  return launchBrowser(t, { documentScript: '(' + watchLifecycle + ')(' + frameInterval + ')' });
 }
 
 async function snapshot(page) {
@@ -226,9 +130,12 @@ async function floatingAndDrag(page, report, label, measurement) {
     await wait(16);
   }
   const moved = await page.center('button[data-bubble="about"]');
+  const held = await page.evaluate(() => window.__bubbleDiagnostics().pointerState);
   await page.mouse('mouseReleased', { x: profile.x + 64, y: profile.y + 16 });
   const dragDistance = +Math.hypot(moved.x - profile.x, moved.y - profile.y).toFixed(2);
   report.at(-1).firstDragDisplacement = dragDistance;
+  assert.equal(held.bubbleId, 'about', label);
+  assert.equal(held.dragged, true, label);
   assert.ok(dragDistance > 24, label + ': first drag moved ' + dragDistance + ' px');
   assert.equal(await page.evaluate(() => window.__bubbleDiagnostics().expandedBubble), null, label);
 }
@@ -249,6 +156,12 @@ test('Step 09C: untouched bubbles move with 144 Hz frame intervals', async (t) =
   await page.history(1, projects);
   await page.history(1, home);
   await floatingAndDrag(page, movementReport, '144 Hz Forward', measurement);
+  for (const entry of movementReport.filter(({ label }) => label.startsWith('144 Hz'))) {
+    const { start, end, label } = entry;
+    assert.ok(end.lifecycle.syntheticFrames > start.lifecycle.syntheticFrames, label);
+    assert.ok(end.lifecycle.lastNativeTime - end.lifecycle.lastSyntheticTime < 1000 / 144, label);
+    assert.equal(end.lifecycle.maxPending, 1, label);
+  }
   assert.deepEqual(page.errors, []);
 });
 
@@ -269,8 +182,8 @@ test('Step 09C: real homepage navigation, history, visibility, movement and firs
     await floatingAndDrag(page, report, 'header return ' + (index + 1) + ' from ' + path);
   }
   await page.link(projects);
-  await page.click('main a[href="/en/' + exampleProject.path + '"]');
-  await page.ready(home + exampleProject.path);
+  await page.click('main a[href="/en/' + projectRoutes[0].path + '"]');
+  await page.ready(home + projectRoutes[0].path);
   await page.link(home);
   await floatingAndDrag(page, report, 'return from project detail');
 

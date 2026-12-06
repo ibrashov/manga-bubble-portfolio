@@ -1,4 +1,4 @@
-import { exampleProject, pages } from '../navigation/routes.mjs';
+import { pages, projects } from '../navigation/routes.mjs';
 import { profileEmblem, sectionIcon } from './manga-art.mjs';
 
 const sections = pages.filter(({ id, bubble }) => id === 'about' || bubble);
@@ -16,26 +16,24 @@ export function renderBubbleHub({ content, t, url, escapeHtml }) {
   });
 
   const previews = sections.map(({ id, path, bubbleKey }) => {
-    const projects = id === 'projects';
-    const rows = projects ? Object.entries(content.projects).map(([projectId, title]) => {
-      const label = escapeHtml(title);
-      return projectId === exampleProject.id
-        ? '<a href="' + url(exampleProject.path) + '">' + label + '<span aria-hidden="true">↗</span></a>'
-        : '<span>' + label + '</span>';
+    const isCatalogue = id === 'projects';
+    const rows = isCatalogue ? projects.map(({ id: projectId, path: projectPath }) => {
+      const label = escapeHtml(content.projects[projectId].title);
+      return '<a href="' + url(projectPath) + '">' + label + '<span aria-hidden="true">↗</span></a>';
     }) : content.previews[id].map((label) => '<span>' + escapeHtml(label) + '</span>');
     const privacy = id === 'contact'
       ? '<a class="preview-secondary" href="' + url('privacy/') + '">' + t('nav.privacy') + '</a>'
       : '';
-    const rowList = projects ? 'ol' : 'ul';
+    const rowList = isCatalogue ? 'ol' : 'ul';
 
     return '<template data-preview="' + id + '"><div class="preview-content">'
       + '<h2 id="preview-title" tabindex="-1">' + sectionIcon(id) + sectionLabel(id, bubbleKey) + '</h2>'
       + '<button class="preview-close" type="button" aria-label="' + t('preview.close') + '"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10m0-10L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>'
-      + '<p>' + t(projects ? 'preview.candidates' : 'preview.pending') + '</p>'
-      + '<' + rowList + ' class="preview-rows' + (projects ? ' preview-projects' : '') + '" role="list">'
-      + rows.map((row, index) => '<li>' + (projects ? '<span class="project-index" aria-hidden="true">' + String(index + 1).padStart(2, '0') + '</span>' : '') + row + '</li>').join('\n') + '</' + rowList + '>'
+      + '<p>' + t(isCatalogue ? 'preview.candidates' : 'preview.pending') + '</p>'
+      + '<' + rowList + ' class="preview-rows' + (isCatalogue ? ' preview-projects' : '') + '" role="list">'
+      + rows.map((row, index) => '<li>' + (isCatalogue ? '<span class="project-index" aria-hidden="true">' + String(index + 1).padStart(2, '0') + '</span>' : '') + row + '</li>').join('\n') + '</' + rowList + '>'
       + '<div class="preview-actions"><a class="preview-primary" href="' + url(path) + '">'
-      + t(projects ? 'preview.projects' : 'preview.learn') + ' <span aria-hidden="true">↗</span></a>'
+      + t(isCatalogue ? 'preview.projects' : 'preview.learn') + ' <span aria-hidden="true">↗</span></a>'
       + privacy + '</div></div></template>';
   });
 

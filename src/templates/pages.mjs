@@ -1,5 +1,7 @@
-import { exampleProject, pages, routeUrl } from '../navigation/routes.mjs';
+import { defaultLocale, localeLabels, supportedLocales } from '../localization/locales.mjs';
+import { pages, routeUrl } from '../navigation/routes.mjs';
 import { renderBubbleHub } from './bubble-hub.mjs';
+import { renderInternalPage } from './internal-pages.mjs';
 
 export function escapeHtml(value) {
   return value.replace(/[&<>"']/g, (character) => ({
@@ -7,53 +9,44 @@ export function escapeHtml(value) {
   })[character]);
 }
 
+function renderLanguageSelector(locale, path, t) {
+  const current = localeLabels[locale];
+  const links = supportedLocales.map((language) => {
+    const label = localeLabels[language];
+    return `<li><a href="${routeUrl(language, path)}" lang="${language}" hreflang="${language}"${language === locale ? ' aria-current="page"' : ''}>${label.name}</a></li>`;
+  }).join('');
+  return `<details class="locale-menu" name="masthead">
+    <summary>
+      <span class="visually-hidden">${t('locale.menu')}</span>
+      <span class="locale-code">${current.code}</span>
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </summary>
+    <nav aria-label="${t('locale.menu')}"><ul>${links}</ul></nav>
+  </details>`;
+}
+
 export function renderPage({ locale, page, strings, content }) {
   const t = (key) => {
-    if (!Object.hasOwn(strings, key)) {
+    if (!Object.hasOwn(strings, key) || typeof strings[key] !== 'string' || !strings[key].trim()) {
       throw new Error(`Missing ${locale} translation: ${key}`);
     }
     return escapeHtml(strings[key]);
   };
   const url = (path) => routeUrl(locale, path);
-  const title = page.id === exampleProject.id
-    ? escapeHtml(content.projects[page.id])
-    : t(`nav.${page.id}`);
+  const isHome = page.id === 'home';
+  const project = content.projects[page.id];
+  const title = isHome ? t('site.title') : project ? escapeHtml(project.title) : t(`nav.${page.id}`);
+  const description = isHome ? t('home.description') : escapeHtml(project?.overview ?? content.sections[page.id].intro);
   const navLinks = pages.map(({ id, path, bubbleKey }) =>
     `<li><a href="${url(path)}"${id === page.id ? ' aria-current="page"' : ''}>${t(bubbleKey ?? `nav.${id}`)}</a></li>`
   ).join('\n            ');
   const navigation = `<nav aria-label="${t('nav.main')}"><ul class="main-nav">${navLinks}</ul></nav>`;
-
-  function pendingFields(fields) {
-    return `<dl class="fields">
-        ${fields.map(({ label, id }) => `<div${id ? ` data-content-id="${id}"` : ''}>
-          <dt>${escapeHtml(label)}</dt><dd>${t('content.pending')}</dd>
-        </div>`).join('\n        ')}
-      </dl>`;
-  }
-
-  function pageBody() {
-    switch (page.id) {
-      case 'home':
-        return renderBubbleHub({ content, t, url, escapeHtml });
-      case 'projects':
-        return `<ul class="project-list">
-        ${Object.entries(content.projects).map(([id, name]) => `<li>
-          <h2>${escapeHtml(name)}</h2>
-          <p>${t('project.draft')}</p>
-          ${id === exampleProject.id ? `<a href="${url(exampleProject.path)}">${t('project.open')}</a>` : ''}
-        </li>`).join('\n        ')}
-      </ul>`;
-      case exampleProject.id:
-        return `<p>${t('project.draft')}</p>
-      <p><a href="${url('projects/')}">${t('project.back')}</a></p>
-      ${pendingFields(content.projectFields.map((label) => ({ label })))}`;
-      case 'privacy':
-        return content.privacy.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('\n      ');
-      default:
-        return `${pendingFields(content.sections[page.id])}
-      ${page.id === 'contact' ? `<p><a href="${url('privacy/')}">${t('nav.privacy')}</a></p>` : ''}`;
-    }
-  }
+  const alternateLinks = [...supportedLocales, 'x-default'].map((language) =>
+    `<link rel="alternate" hreflang="${language}" href="${routeUrl(language === 'x-default' ? defaultLocale : language, page.path)}">`
+  ).join('\n    ');
+  const pageBody = isHome
+    ? `<h1 class="visually-hidden">${title}</h1>` + renderBubbleHub({ content, t, url, escapeHtml })
+    : renderInternalPage({ page, project, title, description, content, t, url, escapeHtml });
 
   return `<!doctype html>
 <html lang="${locale}">
@@ -61,12 +54,14 @@ export function renderPage({ locale, page, strings, content }) {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>${title} | ${t('site.title')}</title>
+    <meta name="description" content="${description}">
+    <title>${isHome ? title : `${title} | ${t('site.title')}`}</title>
+    ${alternateLinks}
     <link rel="stylesheet" href="/assets/site.css">
-    ${page.id === 'home' ? '<link rel="stylesheet" href="/assets/bubble-preview.css">\n    <link rel="stylesheet" href="/assets/bubble-motion.css">\n    <script type="module" src="/assets/bubble-preview.mjs"></script>' : ''}
+    ${isHome ? '<link rel="stylesheet" href="/assets/bubble-preview.css">\n    <link rel="stylesheet" href="/assets/bubble-motion.css">\n    <script type="module" src="/assets/bubble-preview.mjs"></script>' : '<link rel="stylesheet" href="/assets/internal-pages.css">'}
     <link rel="icon" href="data:,">
   </head>
-  <body class="${page.id === 'home' ? 'home-page' : 'inner-page'}">
+  <body class="${isHome ? 'home-page' : 'inner-page'}">
     <a class="skip-link" href="#main">${t('nav.skip')}</a>
     <header class="site-header">
       <div class="container">
@@ -80,10 +75,8 @@ export function renderPage({ locale, page, strings, content }) {
         </a>
         <div class="wide-navigation">${navigation}</div>
         <div class="header-tools">
-          <span class="locale-badge" title="${t('locale.pending')}">
-            <span class="visually-hidden">${t('locale.current')}</span><span aria-hidden="true">${locale.toUpperCase()}</span>
-          </span>
-          <details class="section-menu">
+          ${renderLanguageSelector(locale, page.path, t)}
+          <details class="section-menu" name="masthead">
             <summary>
               <span>${t('nav.menu')}</span>
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -93,9 +86,8 @@ export function renderPage({ locale, page, strings, content }) {
         </div>
       </div>
     </header>
-     <main class="${page.id === 'home' ? 'manga-scene' : 'container'}" id="main" tabindex="-1">
-       <h1${page.id === 'home' ? ' class="visually-hidden"' : ''}>${page.id === 'home' ? t('site.title') : title}</h1>
-      ${pageBody()}
+    <main class="${isHome ? 'manga-scene' : 'container editorial-page'}" id="main" tabindex="-1">
+      ${pageBody}
     </main>
     <footer class="site-footer">
       <div class="container">

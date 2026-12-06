@@ -1,48 +1,342 @@
 {
   "sections": {
-    "about": [
-      { "label": "Public name and introduction", "id": "CNT-01" },
-      { "label": "Biography", "id": "CNT-02" },
-      { "label": "Profile photograph or illustration", "id": "CNT-03" }
-    ],
-    "skills": [{ "label": "Technical skills", "id": "CNT-08" }],
-    "education": [
-      { "label": "KBTU education", "id": "CNT-04" },
-      { "label": "University major", "id": "CNT-05" },
-      { "label": "Previous high school", "id": "CNT-06" },
-      { "label": "Coursework and learning portfolio", "id": "CNT-07" }
-    ],
-    "achievements": [{ "label": "Selected achievements", "id": "CNT-10" }],
-    "activities": [
-      { "label": "Hobbies", "id": "CNT-11" },
-      { "label": "Extracurricular activities", "id": "CNT-12" }
-    ],
-    "future": [
-      { "label": "Study plans", "id": "CNT-13" },
-      { "label": "Career plans", "id": "CNT-14" }
-    ],
-    "contact": [{ "label": "Professional links", "id": "CNT-15" }]
+    "about": {
+      "intro": "This student portfolio brings together projects, education and technical interests. The personal profile is awaiting confirmation.",
+      "heading": "Personal profile",
+      "fields": {
+        "CNT-01": {
+          "label": "Public name",
+          "value": null
+        },
+        "CNT-02": {
+          "label": "Introduction",
+          "value": null
+        },
+        "academic": {
+          "label": "Academic background",
+          "value": null
+        },
+        "interests": {
+          "label": "Technical interests",
+          "value": null
+        },
+        "development": {
+          "label": "Current learning focus",
+          "value": null
+        }
+      }
+    },
+    "projects": {
+      "intro": "Explore six candidate projects. Their working titles and topics are available, with case-study details awaiting confirmation."
+    },
+    "skills": {
+      "intro": "Technical skills will appear here once the owner confirms which ones to share.",
+      "heading": "Technical skills",
+      "fields": {
+        "CNT-08": {
+          "label": "Programming languages",
+          "value": null
+        },
+        "web": {
+          "label": "Web development",
+          "value": null
+        },
+        "engineering": {
+          "label": "Software engineering",
+          "value": null
+        },
+        "ai": {
+          "label": "AI and machine learning",
+          "value": null
+        },
+        "databases": {
+          "label": "Databases",
+          "value": null
+        },
+        "tools": {
+          "label": "Development tools",
+          "value": null
+        }
+      }
+    },
+    "education": {
+      "intro": "University, academic program, previous high school and coursework are awaiting confirmation for publication.",
+      "heading": "Academic background",
+      "fields": {
+        "CNT-04": {
+          "label": "University",
+          "value": null
+        },
+        "CNT-05": {
+          "label": "Major or academic program",
+          "value": null
+        },
+        "CNT-06": {
+          "label": "Previous high school",
+          "value": null
+        },
+        "CNT-07": {
+          "label": "Completed coursework",
+          "value": null
+        },
+        "interests": {
+          "label": "Learning interests",
+          "value": null
+        }
+      }
+    },
+    "achievements": {
+      "intro": "The owner is reviewing which achievements to share here.",
+      "heading": "Achievements by area",
+      "fields": {
+        "CNT-10": {
+          "label": "Academic achievements",
+          "value": null
+        },
+        "technical": {
+          "label": "Technical achievements",
+          "value": null
+        },
+        "competitions": {
+          "label": "Competitions",
+          "value": null
+        },
+        "certificates": {
+          "label": "Certifications",
+          "value": null
+        },
+        "other": {
+          "label": "Other accomplishments",
+          "value": null
+        }
+      }
+    },
+    "activities": {
+      "intro": "This section will bring together hobbies, interests and activities outside class once the owner confirms them.",
+      "heading": "Interests outside class",
+      "fields": {
+        "CNT-11": {
+          "label": "Hobbies",
+          "value": null
+        },
+        "interests": {
+          "label": "Personal interests",
+          "value": null
+        },
+        "CNT-12": {
+          "label": "Extracurricular activities",
+          "value": null
+        }
+      }
+    },
+    "future": {
+      "intro": "The owner is confirming which learning goals and future plans to share.",
+      "heading": "Goals and directions",
+      "fields": {
+        "CNT-13": {
+          "label": "Academic goals",
+          "value": null
+        },
+        "CNT-14": {
+          "label": "Professional development",
+          "value": null
+        },
+        "learning": {
+          "label": "Technical learning goals",
+          "value": null
+        },
+        "projects": {
+          "label": "Future project directions",
+          "value": null
+        }
+      }
+    },
+    "contact": {
+      "intro": "Public contact details and professional links are awaiting approval.",
+      "heading": "Professional contact",
+      "fields": {
+        "CNT-15": {
+          "label": "Public contact methods",
+          "value": null
+        }
+      }
+    },
+    "privacy": {
+      "intro": "How this student portfolio handles information and browser preferences.",
+      "heading": "Information on this site",
+      "fields": {
+        "displayed": {
+          "label": "Portfolio content",
+          "value": "The site displays portfolio sections and project working titles. Personal details and contact information are shown only after the owner approves them for publication."
+        },
+        "collection": {
+          "label": "Visitor information",
+          "value": "The portfolio has no accounts, forms, analytics or third-party scripts. Its pages make no requests to external services. A hosting provider may log requests. Its practices will be reviewed before public deployment."
+        },
+        "storage": {
+          "label": "Cookies and preferences",
+          "value": "The site sets no cookies and does not use local storage. When you pause or resume the bubbles, session storage remembers that choice in the current tab. The page URL determines the language."
+        },
+        "links": {
+          "label": "External links and privacy questions",
+          "value": "This preview contains no links to external websites. The Contact page shows whether a public contact method is available."
+        }
+      }
+    }
   },
   "previews": {
-    "about": ["Introduction", "About Me", "Personal background"],
-    "skills": ["Programming", "Machine learning", "Development tools"],
-    "education": ["University and major", "Previous high school", "Coursework"],
-    "achievements": ["Academic achievements", "Other achievements"],
-    "activities": ["Hobbies", "Interests", "Extracurricular activities"],
-    "future": ["Learning goals", "Career goals"],
-    "contact": ["Professional links"]
+    "about": [
+      "Introduction",
+      "Personal profile",
+      "Academic background"
+    ],
+    "skills": [
+      "Programming",
+      "Machine learning",
+      "Development tools"
+    ],
+    "education": [
+      "University and major",
+      "Previous high school",
+      "Coursework"
+    ],
+    "achievements": [
+      "Academic achievements",
+      "Other achievements"
+    ],
+    "activities": [
+      "Hobbies",
+      "Interests",
+      "Extracurricular activities"
+    ],
+    "future": [
+      "Learning goals",
+      "Career goals"
+    ],
+    "contact": [
+      "Professional links"
+    ]
   },
   "projects": {
-    "PRJ-01": "AI Clip Finder",
-    "PRJ-02": "Study Materials Exchange",
-    "PRJ-03": "Smart Campus Booking System",
-    "PRJ-04": "OCR Project",
-    "PRJ-05": "CNN vs MLP classification experiment",
-    "PRJ-06": "RNN and LSTM learning project"
-  },
-  "projectFields": ["Problem", "Proposed description", "Personal contribution", "Technologies", "Results", "Supporting media", "Repository link"],
-  "privacy": [
-    "This draft describes the intended portfolio. The local prototype has no accounts or contact form. Professional contact options are pending owner approval.",
-    "Hosting providers and linked services may process technical or contact information. Hosting practices and external services will be reviewed before the final privacy statement is approved."
-  ]
+    "PRJ-01": {
+      "title": "AI Clip Finder",
+      "category": "Artificial intelligence",
+      "overview": "Finding video clips with AI is the topic suggested by this working title.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-02": {
+      "title": "Study Materials Exchange",
+      "category": "Education",
+      "overview": "This candidate focuses on the exchange of study materials.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-03": {
+      "title": "Smart Campus Booking System",
+      "category": "Campus systems",
+      "overview": "This candidate explores booking in a campus setting.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-04": {
+      "title": "OCR Project",
+      "category": "Optical character recognition",
+      "overview": "This candidate focuses on optical character recognition (OCR).",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-05": {
+      "title": "CNN vs MLP",
+      "category": "Model comparison",
+      "overview": "A candidate experiment comparing convolutional networks and multilayer perceptrons for classification.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-06": {
+      "title": "RNN and LSTM",
+      "category": "Sequence models",
+      "overview": "A candidate learning project on recurrent neural networks and long short-term memory.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    }
+  }
 }

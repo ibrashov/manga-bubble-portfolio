@@ -1,0 +1,342 @@
+{
+  "sections": {
+    "about": {
+      "intro": "Это студенческое портфолио объединяет разделы о проектах, образовании и технических интересах. Сведения для личного профиля ещё уточняются.",
+      "heading": "Личный профиль",
+      "fields": {
+        "CNT-01": {
+          "label": "Имя для публикации",
+          "value": null
+        },
+        "CNT-02": {
+          "label": "Кратко о себе",
+          "value": null
+        },
+        "academic": {
+          "label": "Образование",
+          "value": null
+        },
+        "interests": {
+          "label": "Технические интересы",
+          "value": null
+        },
+        "development": {
+          "label": "Текущие направления обучения",
+          "value": null
+        }
+      }
+    },
+    "projects": {
+      "intro": "В каталоге шесть проектов. Доступны их рабочие названия и тематика. Подробности ещё уточняются."
+    },
+    "skills": {
+      "intro": "Здесь появятся технические навыки, которые владелец портфолио подтвердит для публикации.",
+      "heading": "Технические навыки",
+      "fields": {
+        "CNT-08": {
+          "label": "Языки программирования",
+          "value": null
+        },
+        "web": {
+          "label": "Веб-разработка",
+          "value": null
+        },
+        "engineering": {
+          "label": "Программная инженерия",
+          "value": null
+        },
+        "ai": {
+          "label": "ИИ и машинное обучение",
+          "value": null
+        },
+        "databases": {
+          "label": "Базы данных",
+          "value": null
+        },
+        "tools": {
+          "label": "Инструменты разработки",
+          "value": null
+        }
+      }
+    },
+    "education": {
+      "intro": "Сведения об университете, образовательной программе, школе и пройденных дисциплинах ещё уточняются.",
+      "heading": "Образовательный путь",
+      "fields": {
+        "CNT-04": {
+          "label": "Университет",
+          "value": null
+        },
+        "CNT-05": {
+          "label": "Специальность или образовательная программа",
+          "value": null
+        },
+        "CNT-06": {
+          "label": "Школа, в которой проходило обучение",
+          "value": null
+        },
+        "CNT-07": {
+          "label": "Пройденные дисциплины",
+          "value": null
+        },
+        "interests": {
+          "label": "Учебные интересы",
+          "value": null
+        }
+      }
+    },
+    "achievements": {
+      "intro": "Владелец портфолио уточняет, какие достижения можно опубликовать.",
+      "heading": "Виды достижений",
+      "fields": {
+        "CNT-10": {
+          "label": "Учебные достижения",
+          "value": null
+        },
+        "technical": {
+          "label": "Технические достижения",
+          "value": null
+        },
+        "competitions": {
+          "label": "Конкурсы и соревнования",
+          "value": null
+        },
+        "certificates": {
+          "label": "Сертификаты",
+          "value": null
+        },
+        "other": {
+          "label": "Другие достижения",
+          "value": null
+        }
+      }
+    },
+    "activities": {
+      "intro": "В этом разделе появятся увлечения, интересы и занятия вне учёбы после подтверждения владельцем портфолио.",
+      "heading": "Интересы вне учёбы",
+      "fields": {
+        "CNT-11": {
+          "label": "Увлечения",
+          "value": null
+        },
+        "interests": {
+          "label": "Личные интересы",
+          "value": null
+        },
+        "CNT-12": {
+          "label": "Внеучебные занятия",
+          "value": null
+        }
+      }
+    },
+    "future": {
+      "intro": "Владелец портфолио уточняет, какие учебные цели и планы на будущее можно опубликовать.",
+      "heading": "Цели и направления",
+      "fields": {
+        "CNT-13": {
+          "label": "Учебные цели",
+          "value": null
+        },
+        "CNT-14": {
+          "label": "Профессиональное развитие",
+          "value": null
+        },
+        "learning": {
+          "label": "Освоение технологий",
+          "value": null
+        },
+        "projects": {
+          "label": "Направления будущих проектов",
+          "value": null
+        }
+      }
+    },
+    "contact": {
+      "intro": "Публичные контакты и профессиональные ссылки ожидают одобрения.",
+      "heading": "Профессиональные контакты",
+      "fields": {
+        "CNT-15": {
+          "label": "Способы связи",
+          "value": null
+        }
+      }
+    },
+    "privacy": {
+      "intro": "Как студенческое портфолио обращается с данными и настройками браузера.",
+      "heading": "Данные на сайте",
+      "fields": {
+        "displayed": {
+          "label": "Материалы портфолио",
+          "value": "На сайте представлены разделы портфолио и рабочие названия проектов. Личные данные и контакты публикуются только с согласия владельца."
+        },
+        "collection": {
+          "label": "Данные посетителей",
+          "value": "В портфолио нет учётных записей, форм, аналитики и сторонних скриптов. Страницы не отправляют запросы внешним сервисам. Хостинг-провайдер может вести журнал запросов. Его правила будут проверены перед публикацией."
+        },
+        "storage": {
+          "label": "Файлы cookie и настройки",
+          "value": "Сайт не устанавливает файлы cookie и не использует локальное хранилище. Выбор паузы или возобновления движения сохраняется в хранилище сеанса текущей вкладки. Язык определяется адресом страницы."
+        },
+        "links": {
+          "label": "Внешние ссылки и вопросы о данных",
+          "value": "В этой версии нет ссылок на внешние сайты. В разделе «Контакты» указано, доступен ли публичный способ связи."
+        }
+      }
+    }
+  },
+  "previews": {
+    "about": [
+      "Кратко о себе",
+      "Личный профиль",
+      "Образование"
+    ],
+    "skills": [
+      "Программирование",
+      "Машинное обучение",
+      "Инструменты разработки"
+    ],
+    "education": [
+      "Университет и специальность",
+      "Школа",
+      "Учебные дисциплины"
+    ],
+    "achievements": [
+      "Учебные достижения",
+      "Другие достижения"
+    ],
+    "activities": [
+      "Увлечения",
+      "Интересы",
+      "Внеучебные занятия"
+    ],
+    "future": [
+      "Учебные цели",
+      "Карьерные цели"
+    ],
+    "contact": [
+      "Профессиональные ссылки"
+    ]
+  },
+  "projects": {
+    "PRJ-01": {
+      "title": "AI Clip Finder",
+      "category": "Искусственный интеллект",
+      "overview": "Рабочее название указывает на поиск видеофрагментов с помощью ИИ.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-02": {
+      "title": "Обмен учебными материалами",
+      "category": "Образование",
+      "overview": "Тема проекта — обмен учебными материалами.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-03": {
+      "title": "Система бронирования для кампуса",
+      "category": "Кампусные системы",
+      "overview": "Проект посвящён бронированию на территории кампуса.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-04": {
+      "title": "Проект по OCR",
+      "category": "Оптическое распознавание текста",
+      "overview": "Тема проекта — оптическое распознавание текста (OCR).",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-05": {
+      "title": "CNN и MLP",
+      "category": "Сравнение моделей",
+      "overview": "Тема эксперимента — сравнение свёрточных сетей и многослойных перцептронов в задаче классификации.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-06": {
+      "title": "RNN и LSTM",
+      "category": "Модели последовательностей",
+      "overview": "Учебный проект о рекуррентных нейронных сетях и моделях с долгой краткосрочной памятью.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    }
+  }
+}

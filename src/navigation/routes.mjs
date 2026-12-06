@@ -11,7 +11,16 @@ export const pages = [
   { id: 'privacy', path: 'privacy/' }
 ];
 
-export const exampleProject = { id: 'PRJ-01', path: 'projects/ai-clip-finder/' };
+export const projects = [
+  { id: 'PRJ-01', path: 'projects/ai-clip-finder/' },
+  { id: 'PRJ-02', path: 'projects/study-materials-exchange/' },
+  { id: 'PRJ-03', path: 'projects/smart-campus-booking-system/' },
+  { id: 'PRJ-04', path: 'projects/ocr-project/' },
+  { id: 'PRJ-05', path: 'projects/cnn-vs-mlp/' },
+  { id: 'PRJ-06', path: 'projects/rnn-and-lstm/' }
+];
+
+export const localizedPages = [...pages, ...projects];
 
 export function routeUrl(locale, path) {
   return `/${locale}/${path}`;

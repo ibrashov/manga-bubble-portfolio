@@ -1,0 +1,342 @@
+{
+  "sections": {
+    "about": {
+      "intro": "Бұл студенттік портфолиода жобалар, білім және техникалық қызығушылықтар туралы бөлімдер жинақталған. Жеке профиль мәліметтері әлі нақтылануда.",
+      "heading": "Жеке профиль",
+      "fields": {
+        "CNT-01": {
+          "label": "Жариялауға арналған есім",
+          "value": null
+        },
+        "CNT-02": {
+          "label": "Өзі туралы қысқаша",
+          "value": null
+        },
+        "academic": {
+          "label": "Білім жолы",
+          "value": null
+        },
+        "interests": {
+          "label": "Техникалық қызығушылықтар",
+          "value": null
+        },
+        "development": {
+          "label": "Қазіргі оқу бағыттары",
+          "value": null
+        }
+      }
+    },
+    "projects": {
+      "intro": "Каталогта алты жоба бар. Олардың жұмыс атаулары мен тақырыптары берілген. Егжей-тегжейі әлі нақтылануда."
+    },
+    "skills": {
+      "intro": "Портфолио иесі жариялауға растаған техникалық дағдылар осы жерде көрсетіледі.",
+      "heading": "Техникалық дағдылар",
+      "fields": {
+        "CNT-08": {
+          "label": "Бағдарламалау тілдері",
+          "value": null
+        },
+        "web": {
+          "label": "Веб-әзірлеу",
+          "value": null
+        },
+        "engineering": {
+          "label": "Бағдарламалық инженерия",
+          "value": null
+        },
+        "ai": {
+          "label": "ЖИ және машиналық оқыту",
+          "value": null
+        },
+        "databases": {
+          "label": "Дерекқорлар",
+          "value": null
+        },
+        "tools": {
+          "label": "Әзірлеу құралдары",
+          "value": null
+        }
+      }
+    },
+    "education": {
+      "intro": "Университет, білім беру бағдарламасы, бұрынғы мектеп және оқылған пәндер туралы мәліметтер әлі нақтылануда.",
+      "heading": "Білім жолы",
+      "fields": {
+        "CNT-04": {
+          "label": "Университет",
+          "value": null
+        },
+        "CNT-05": {
+          "label": "Мамандық немесе білім беру бағдарламасы",
+          "value": null
+        },
+        "CNT-06": {
+          "label": "Бұрын оқыған орта мектеп",
+          "value": null
+        },
+        "CNT-07": {
+          "label": "Оқылған пәндер",
+          "value": null
+        },
+        "interests": {
+          "label": "Оқу қызығушылықтары",
+          "value": null
+        }
+      }
+    },
+    "achievements": {
+      "intro": "Портфолио иесі қай жетістіктерін жариялайтынын нақтылап жатыр.",
+      "heading": "Жетістік түрлері",
+      "fields": {
+        "CNT-10": {
+          "label": "Оқу жетістіктері",
+          "value": null
+        },
+        "technical": {
+          "label": "Техникалық жетістіктер",
+          "value": null
+        },
+        "competitions": {
+          "label": "Байқаулар мен жарыстар",
+          "value": null
+        },
+        "certificates": {
+          "label": "Сертификаттар",
+          "value": null
+        },
+        "other": {
+          "label": "Басқа жетістіктер",
+          "value": null
+        }
+      }
+    },
+    "activities": {
+      "intro": "Иесі растағаннан кейін, бұл бөлімде хобби, қызығушылықтар және сабақтан тыс істер көрсетіледі.",
+      "heading": "Оқудан тыс қызығушылықтар",
+      "fields": {
+        "CNT-11": {
+          "label": "Хобби",
+          "value": null
+        },
+        "interests": {
+          "label": "Жеке қызығушылықтар",
+          "value": null
+        },
+        "CNT-12": {
+          "label": "Сабақтан тыс істер",
+          "value": null
+        }
+      }
+    },
+    "future": {
+      "intro": "Портфолио иесі оқу мақсаттары мен алдағы жоспарларының қайсысын жариялайтынын нақтылап жатыр.",
+      "heading": "Мақсаттар мен бағыттар",
+      "fields": {
+        "CNT-13": {
+          "label": "Оқу мақсаттары",
+          "value": null
+        },
+        "CNT-14": {
+          "label": "Кәсіби даму",
+          "value": null
+        },
+        "learning": {
+          "label": "Технологияларды меңгеру",
+          "value": null
+        },
+        "projects": {
+          "label": "Болашақ жобалардың бағыттары",
+          "value": null
+        }
+      }
+    },
+    "contact": {
+      "intro": "Ашық байланыс деректері мен кәсіби сілтемелер мақұлдауды күтуде.",
+      "heading": "Кәсіби байланыс",
+      "fields": {
+        "CNT-15": {
+          "label": "Байланыс жолдары",
+          "value": null
+        }
+      }
+    },
+    "privacy": {
+      "intro": "Студенттік портфолио деректер мен браузер баптауларын қалай қолданады.",
+      "heading": "Сайттағы деректер",
+      "fields": {
+        "displayed": {
+          "label": "Портфолио материалдары",
+          "value": "Сайтта портфолио бөлімдері мен жобалардың жұмыс атаулары берілген. Жеке деректер мен байланыс мәліметтері иесі мақұлдағаннан кейін ғана жарияланады."
+        },
+        "collection": {
+          "label": "Келуші деректері",
+          "value": "Портфолиода тіркелгі, пішін, аналитика немесе үшінші тарап скрипттері жоқ. Беттер сыртқы қызметтерге сұрау жібермейді. Хостинг провайдері сұрауларды тіркеуі мүмкін. Оның деректерді өңдеу тәртібі сайт жарияланғанға дейін тексеріледі."
+        },
+        "storage": {
+          "label": "Cookie файлдары мен баптаулар",
+          "value": "Сайт cookie файлдарын орнатпайды және жергілікті жадты қолданбайды. Көпіршіктерді кідірту немесе қайта қозғалту таңдауы сол қойындының сеанс жадында сақталады. Тіл бет мекенжайымен анықталады."
+        },
+        "links": {
+          "label": "Сыртқы сілтемелер және деректерге қатысты сұрақтар",
+          "value": "Бұл нұсқада сыртқы сайттарға сілтеме жоқ. Ашық байланыс жолының бар-жоғы «Байланыс» бөлімінде көрсетіледі."
+        }
+      }
+    }
+  },
+  "previews": {
+    "about": [
+      "Өзі туралы",
+      "Жеке профиль",
+      "Білім жолы"
+    ],
+    "skills": [
+      "Бағдарламалау",
+      "Машиналық оқыту",
+      "Әзірлеу құралдары"
+    ],
+    "education": [
+      "Университет пен мамандық",
+      "Орта мектеп",
+      "Оқу пәндері"
+    ],
+    "achievements": [
+      "Оқу жетістіктері",
+      "Басқа жетістіктер"
+    ],
+    "activities": [
+      "Хобби",
+      "Қызығушылықтар",
+      "Сабақтан тыс істер"
+    ],
+    "future": [
+      "Оқу мақсаттары",
+      "Мансап мақсаттары"
+    ],
+    "contact": [
+      "Кәсіби сілтемелер"
+    ]
+  },
+  "projects": {
+    "PRJ-01": {
+      "title": "AI Clip Finder",
+      "category": "Жасанды интеллект",
+      "overview": "Жұмыс атауына сай, жоба тақырыбы — ЖИ көмегімен бейне үзінділерін іздеу.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-02": {
+      "title": "Оқу материалдарымен алмасу",
+      "category": "Білім",
+      "overview": "Жобаның тақырыбы — оқу материалдарымен алмасу.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-03": {
+      "title": "Кампусқа арналған брондау жүйесі",
+      "category": "Кампус жүйелері",
+      "overview": "Жоба кампуста орын брондау тақырыбына арналған.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-04": {
+      "title": "OCR жобасы",
+      "category": "Мәтінді оптикалық тану",
+      "overview": "Жобаның тақырыбы — мәтінді оптикалық тану (OCR).",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-05": {
+      "title": "CNN мен MLP",
+      "category": "Модельдерді салыстыру",
+      "overview": "Эксперимент тақырыбы — жіктеу тапсырмасында орамдық желілер мен көпқабатты перцептрондарды салыстыру.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    },
+    "PRJ-06": {
+      "title": "RNN және LSTM",
+      "category": "Тізбектер модельдері",
+      "overview": "Оқу жобасының тақырыбы — рекуррентті нейрондық желілер және ұзақ қысқа мерзімді жад модельдері.",
+      "fields": {
+        "status": null,
+        "technologies": null,
+        "problem": null,
+        "objective": null,
+        "solution": null,
+        "workflow": null,
+        "implementation": null,
+        "contribution": null,
+        "results": null,
+        "lessons": null,
+        "media": null,
+        "repository": null,
+        "demo": null
+      }
+    }
+  }
+}

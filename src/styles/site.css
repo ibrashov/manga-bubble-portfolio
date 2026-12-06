@@ -9,6 +9,10 @@
   --display: Georgia, "Times New Roman", serif;
 }
 
+:root:lang(kk) {
+  --display: "Times New Roman", "Noto Serif", Georgia, serif;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -87,17 +91,16 @@ a {
 .header-tools { display: flex; align-items: center; gap: .65rem; }
 .wide-navigation { display: none; }
 
-.locale-badge {
-  padding: .2rem .48rem;
+.locale-code {
+  padding: .18rem .4rem;
   border: 1px solid #a985c5;
   border-radius: .25rem;
-  color: var(--chrome-ink);
   font-size: .75rem;
   font-weight: 700;
   letter-spacing: .08em;
 }
 
-.section-menu > summary {
+:is(.section-menu, .locale-menu) > summary {
   display: flex;
   align-items: center;
   gap: .2rem;
@@ -110,14 +113,14 @@ a {
   white-space: nowrap;
 }
 
-.section-menu > summary::-webkit-details-marker { display: none; }
-.section-menu > summary svg { width: 1em; height: 1em; }
-.section-menu[open] > summary svg { transform: rotate(180deg); }
-.section-menu > summary:hover { color: var(--chrome-accent); }
+:is(.section-menu, .locale-menu) > summary::-webkit-details-marker { display: none; }
+:is(.section-menu, .locale-menu) > summary svg { width: 1em; height: 1em; }
+:is(.section-menu, .locale-menu)[open] > summary svg { transform: rotate(180deg); }
+:is(.section-menu, .locale-menu) > summary:hover { color: var(--chrome-accent); }
 
-.section-menu:not([open]) > nav { display: none; }
+:is(.section-menu, .locale-menu):not([open]) > nav { display: none; }
 
-.section-menu nav {
+:is(.section-menu, .locale-menu) > nav {
   position: absolute;
   inset: 100% max(.65rem, calc((100% - 88rem) / 2)) auto auto;
   width: min(calc(100% - 1.3rem), 21rem);
@@ -129,6 +132,16 @@ a {
   border: 1px solid #815fa0;
   box-shadow: 0 12px 28px #23103155;
 }
+
+.locale-menu > nav { width: min(calc(100% - 1.3rem), 11rem); }
+.locale-menu ul { margin: 0; padding: 0; list-style: none; }
+.locale-menu nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: .65rem;
+}
+.locale-menu nav [aria-current="page"] { background: #edddfa; font-weight: 750; }
 
 .main-nav, .bubble-hub {
   list-style: none;
@@ -164,7 +177,7 @@ a {
 }
 
 .site-header :focus-visible, .site-footer :focus-visible { outline-color: var(--chrome-accent); }
-.section-menu nav :focus-visible { outline-color: #66319a; outline-offset: -3px; }
+:is(.section-menu, .locale-menu) nav :focus-visible { outline-color: #66319a; outline-offset: -3px; }
 
 .site-footer { border-top: 2px solid #d6b0f3; }
 .site-footer .container { min-height: 3rem; font-size: .85rem; }
@@ -182,6 +195,38 @@ a {
     text-decoration-thickness: .13em;
     text-underline-offset: .4em;
   }
+}
+
+@media (74rem <= width < 83rem) {
+  html:not(:lang(en)) .section-menu { display: block; }
+  html:not(:lang(en)) .wide-navigation { display: none; }
+  html:not(:lang(en)) .main-nav { display: grid; }
+  html:not(:lang(en)) .main-nav a { white-space: normal; }
+  html:not(:lang(en)) .main-nav [aria-current="page"] {
+    color: var(--deep-ink);
+    background: #edddfa;
+  }
+}
+
+@media (min-width: 83rem) {
+  html:not(:lang(en)) .site-title { flex: none; font-size: 1.3rem; }
+  html:not(:lang(en)) .wide-navigation a { padding-inline: .38rem; }
+}
+
+.home-page:where(:lang(ru), :lang(kk)) .bubble {
+  container-type: inline-size;
+}
+
+.home-page:where(:lang(ru), :lang(kk)) .bubble-label {
+  font-size: clamp(.82rem, 13cqi, 1em);
+}
+
+.home-page:where(:lang(ru), :lang(kk)) .bubble-projects .bubble-label {
+  font-size: clamp(1.1rem, 17cqi, 1em);
+}
+
+.home-page:where(:lang(ru), :lang(kk)) .profile .bubble-label {
+  font-size: clamp(1.65rem, 22cqi, 1em);
 }
 
 ::selection { background: #dab8f2; color: var(--ink); }
@@ -387,42 +432,6 @@ h1, h2 {
 @media (min-width: 46rem) and (max-width: 62rem) {
   .bubble-projects .bubble { font-size: 1.35rem; }
   .bubble-achievements .bubble { font-size: 0.92rem; }
-}
-
-.project-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: 0.75rem;
-  list-style: none;
-  padding: 0;
-}
-
-.project-list li,
-.fields > div {
-  border: 1px solid #ddd;
-  padding: 0.875rem;
-}
-
-.project-list h2 {
-  font-size: 1.125rem;
-}
-
-.project-list p {
-  margin: 0;
-}
-
-.fields {
-  display: grid;
-  gap: 0.5rem;
-  max-width: 42rem;
-}
-
-dt {
-  font-weight: 700;
-}
-
-dd {
-  margin: 0;
 }
 
 @media (min-width: 46rem) {

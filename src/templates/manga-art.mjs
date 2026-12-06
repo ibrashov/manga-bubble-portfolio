@@ -1,4 +1,5 @@
 const iconPaths = {
+  privacy: '<path d="M12 3 20 6v5c0 5-3.4 8.1-8 10-4.6-1.9-8-5-8-10V6l8-3Z" fill="var(--icon-wash)"/><path d="m8.5 12 2.1 2.1 4.9-5"/>',
   about: '<circle cx="12" cy="8" r="4" fill="var(--icon-wash)"/><path d="M4 21v-1a8 8 0 0 1 16 0v1Z"/>',
   projects: '<path d="M3 19V6l7-2 3 3 8-1v13l-18 2Z" fill="var(--icon-wash)"/><path d="m3 11 18-2M7 15l5-.55"/>',
   skills: '<path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-13-4 16"/><path d="M4 4h2M18 20h2"/>',
