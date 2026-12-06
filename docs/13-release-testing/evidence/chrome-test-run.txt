@@ -1,0 +1,19 @@
+✔ All localized pages reflow and all localized homepages fit their bubble labels (18105.3707ms)
+✔ The six localized preview links and Close remain reachable on short and narrow screens (12519.3584ms)
+✔ Localized physics and navigation in en (10101.2244ms)
+✔ Localized physics and navigation in ru (9972.7169ms)
+✔ Localized physics and navigation in kk (10349.1808ms)
+✔ Keyboard and script-free navigation work in the compact header (1825.056ms)
+✔ Chrome native 200% zoom keeps the selected localized pages readable (2185.6668ms)
+✔ Accessibility tree, keyboard focus restoration and scaled reflow in each locale (2988.8954ms)
+✔ Motion preference is same-tab and touch emulation scrolls the native document (2892.8107ms)
+✔ Capture cold local page metrics and native preview-frame timings (10262.288ms)
+✔ Run axe-core on representative localized routes and the open Projects preview (6924.3697ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 88213.727

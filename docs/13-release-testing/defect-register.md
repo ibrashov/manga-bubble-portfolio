@@ -1,0 +1,17 @@
+# Defect register
+
+| ID | Scope | Reproduction and cause | Correction and retest | Status |
+| --- | --- | --- | --- | --- |
+| D-12-01 | Synthetic 144 Hz Forward drag | The previous Step 09C and Steps 10–11 test replaced each genuine compositor callback with a single synthetic 6.94 ms callback while its mouse steps and CDP transport followed wall time. The physics simulation advances in 1/120 s units. This compressed elapsed solver time during a spring-driven drag. | Queue synthetic 144 Hz callbacks up to each real frame timestamp and keep pointer input on the same timeline. Assert the same drag displacement greater than 24 px, actual held Profile state, one pending frame and clock lag within a 144 Hz interval. Preserve native history and the other gesture checks. | Corrected test fixture. Physical 144 Hz hardware NOT RUN |
+| D-12-02 | Audit touch gesture | Chromium's synthetic scroll helper did not change scroll offset for the initial Edge audit call | Dispatch a real touch start, series of touch moves and touch end through CDP and verify native document offset. This isolates the gesture driver from site styling | Corrected test fixture. Physical touch NOT RUN |
+| D-12-03 | Static artifact boundaries | The incremental builder writes output without removing stale entries. A broad extension filter could omit outliers from checks | Check exact file inventory, case, symlinks, relative dependencies and declared MIME. Record SHA-256 on a clean disposable build | Corrected release verification |
+| D-12-04 | Public-release content | The mandatory project/education/owner fields and public contact remain pending | Review [owner checklist](../10-internal-pages/owner-content-checklist.md) and approve the final set | Open release blocker |
+| D-12-05 | Checkpoint provenance | The documented expected historical tag cannot be resolved. The latest acceptance has no exact commit ID | Preserve the known Step 09 commit and avoid assigning a guessed tag. See [Git investigation](../12-final-audit/maintainability-review.md#git-checkpoint-investigation) | Open evidence gap |
+
+## Forward-navigation diagnosis
+
+The untouched pre-change build at `8254342` measured 12.67 px after synthetic Forward in Steps 10–11. The previous final local run measured 7.20 px. The new diagnostic trace observed an active Profile gesture, pointer capture gained and lost while the pointer remained held, and continued document pointer events. On the rewound timestamp probe the solver advanced 131.94 ms over 449.90 ms of native frame time and rendered 16.71 px of travel. A native-clock control moved 53.01 px over 583.40 ms. A synthetic input wait alone still compressed the timeline in this environment and moved 18.64 px. This localized the observed failure to the fixture clock rather than a missing pointer start or Forward visibility lock in the measured run.
+
+The corrected Edge probe produced 44.81 px after the same eight-step drag and threshold, with a cached Forward return and 2.88 ms lag at the last sampled real frame. The runtime interaction modules are byte-identical to the starting commit. [Diagnostic trace](evidence/forward-clock-diagnosis.json) · [Corrected probe](evidence/high-refresh.json)
+
+Reproduce the corrected case using `node --test --test-isolation=none --test-name-pattern '144 Hz' tests/browser-09c.test.mjs` with the no-cache preview running. Set `TEST_MOVEMENT_REPORT` to a JSON output path to retain the samples.

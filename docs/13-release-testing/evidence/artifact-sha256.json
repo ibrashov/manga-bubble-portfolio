@@ -1,0 +1,297 @@
+[
+  {
+    "path": "assets/bubble-drag.mjs",
+    "bytes": 5443,
+    "sha256": "e1c189a8ea99667af4d7635fdeed958f902833206bfcdb77bdf0d267a17c1c63"
+  },
+  {
+    "path": "assets/bubble-motion.css",
+    "bytes": 870,
+    "sha256": "e827e9db3a7b45f6fcf282a977764739bb5c2e8356eda3f7b1d8629c6bb674d9"
+  },
+  {
+    "path": "assets/bubble-physics.mjs",
+    "bytes": 23845,
+    "sha256": "afab3eee668ad6686c26aeaed1579c9199a375e969d058389696f1f0c004d43b"
+  },
+  {
+    "path": "assets/bubble-preview.css",
+    "bytes": 7076,
+    "sha256": "286c7efc90833a4d81ae7820b6d50779c60da66a9a7b640e7dade81956a32e27"
+  },
+  {
+    "path": "assets/bubble-preview.mjs",
+    "bytes": 8092,
+    "sha256": "7955d70026de097391f31f6f234f3a37a7fd9f3b5902667c63e5da6fb0f33a13"
+  },
+  {
+    "path": "assets/bubble-simulation.mjs",
+    "bytes": 8487,
+    "sha256": "967c57526c9898c61ae8a4dc103e84845ce63b181024e759b8c8e80c2f20eaa2"
+  },
+  {
+    "path": "assets/images/manga-campus-desktop.webp",
+    "bytes": 489940,
+    "sha256": "2232066b408bda7091103a89ea7844016fe7cb24546eb4ce624555f0d76137c2"
+  },
+  {
+    "path": "assets/images/manga-campus-mobile.webp",
+    "bytes": 211862,
+    "sha256": "0b3f15e12922dff04bb00ad7bb105af696d2f9a3444e9e77bd1959aec46e486b"
+  },
+  {
+    "path": "assets/internal-pages.css",
+    "bytes": 6663,
+    "sha256": "d06362a832aba16a38fa7e937aa48180e2dc9a68fc8870b23cdac22e1af6f807"
+  },
+  {
+    "path": "assets/site.css",
+    "bytes": 14211,
+    "sha256": "a2c109cbf8302a88e32ecf1a5302d9613fa59e70e0081bff969405c711782007"
+  },
+  {
+    "path": "en/about/index.html",
+    "bytes": 7268,
+    "sha256": "5591fc9d4439289e9d62945f5419da7e49030dfb978affcb78b21b86b85db42a"
+  },
+  {
+    "path": "en/achievements/index.html",
+    "bytes": 5933,
+    "sha256": "e9f04dd3d18accfff09bd7dd5b875032d34155e6665538cff31d1d43353ff1c3"
+  },
+  {
+    "path": "en/activities/index.html",
+    "bytes": 5805,
+    "sha256": "ed9ce4abe165290d065e6845117f15682873b1944ec81e51f81e3191a6ce7e16"
+  },
+  {
+    "path": "en/contact/index.html",
+    "bytes": 5499,
+    "sha256": "d26c0ae83f5f3d62691148221be0250ae50004805c9343fda493c3bf622d66bd"
+  },
+  {
+    "path": "en/education/index.html",
+    "bytes": 6236,
+    "sha256": "528f66e93ce9c4006d1ebe7fe1862452c8c87cfa708989327fa58f1de9dec6a6"
+  },
+  {
+    "path": "en/future/index.html",
+    "bytes": 5774,
+    "sha256": "eb79f31e4647510d2afcd7ee6b297c24ee0979fc85bd1722fa86be3d5ea8a15c"
+  },
+  {
+    "path": "en/index.html",
+    "bytes": 18626,
+    "sha256": "06a74306a07d939b3ee5ca2acdaf89171fc546ccf1d164e69e240fb6ef301172"
+  },
+  {
+    "path": "en/privacy/index.html",
+    "bytes": 6409,
+    "sha256": "154580a9f5055e3688586a5aa3ac8afb2fc0c7f41144831edd809bd39b0971ae"
+  },
+  {
+    "path": "en/projects/ai-clip-finder/index.html",
+    "bytes": 7466,
+    "sha256": "b256225c5f1bcab2b54995383db51f3fb8079e70a4bdca3274994923c40da278"
+  },
+  {
+    "path": "en/projects/cnn-vs-mlp/index.html",
+    "bytes": 7556,
+    "sha256": "ce0cdec5e762b3b2f55392d8303d5283d24d05391829368b756aae087189e8a4"
+  },
+  {
+    "path": "en/projects/index.html",
+    "bytes": 8164,
+    "sha256": "75043b9a59f607171eeb054ac2108ee97ee078abbef706784c5a54889d5b79f7"
+  },
+  {
+    "path": "en/projects/ocr-project/index.html",
+    "bytes": 7527,
+    "sha256": "bae6808199eee609182cc07fd2435517760918e6e1e74a07f93562734f17ce1f"
+  },
+  {
+    "path": "en/projects/rnn-and-lstm/index.html",
+    "bytes": 7438,
+    "sha256": "5f6561fe96b2d2df4200efb8343ed2f3998f4a296a57485d0af0671748052adf"
+  },
+  {
+    "path": "en/projects/smart-campus-booking-system/index.html",
+    "bytes": 7648,
+    "sha256": "7000f908da20409692175936fdf7e302b75ec7e5adeea2d89e99db45fb8f4a6f"
+  },
+  {
+    "path": "en/projects/study-materials-exchange/index.html",
+    "bytes": 7637,
+    "sha256": "854e5da85e89dc310b16e2b756703530cb79c0945ec58f61490fea42ec5e9c0b"
+  },
+  {
+    "path": "en/skills/index.html",
+    "bytes": 6066,
+    "sha256": "28ecfffb4a7a5926e55865a5c5a7f4d2f9f21e00687300df4d7a6739a9a01cc3"
+  },
+  {
+    "path": "index.html",
+    "bytes": 408,
+    "sha256": "60bede826f28bfa8422f74332fc71d5bd3da0ed213397fe975f08ca873eaa6ac"
+  },
+  {
+    "path": "kk/about/index.html",
+    "bytes": 8121,
+    "sha256": "f7a945fd5830b6b870fb5c4f23cbfb65be1963df8dae9e6091b5ff7ae0f3cfac"
+  },
+  {
+    "path": "kk/achievements/index.html",
+    "bytes": 6541,
+    "sha256": "29b8a2cd7b64691d9d6774f4dfb0a993de6a8e0738dec9f5562942a13361c14b"
+  },
+  {
+    "path": "kk/activities/index.html",
+    "bytes": 6476,
+    "sha256": "04afff4d48587a6e2fae36c4baa33ca3f186d53600ef3e0b2725e522a25f4ab1"
+  },
+  {
+    "path": "kk/contact/index.html",
+    "bytes": 6018,
+    "sha256": "240cc42d800fc98e2ad981ffa2a8d888ce739261790fd90c0f9bd90a8cb9c206"
+  },
+  {
+    "path": "kk/education/index.html",
+    "bytes": 6984,
+    "sha256": "1df0b1a2186086c0c11828f66d745b17095709e401919b6879aae2758af1e1b3"
+  },
+  {
+    "path": "kk/future/index.html",
+    "bytes": 6473,
+    "sha256": "c8fb211c55205f6bf72ab8e745e22d6b81b1cd10d12cf3eae570460d08d18b5c"
+  },
+  {
+    "path": "kk/index.html",
+    "bytes": 19773,
+    "sha256": "09d1f4141333a2b8d660ae1d871912477a552e7c775129cb0e58b262f6148db8"
+  },
+  {
+    "path": "kk/privacy/index.html",
+    "bytes": 7619,
+    "sha256": "411ef8e8f237c0a408bdabb9377a911bbad3e8822e88144d0142b4ffa595f649"
+  },
+  {
+    "path": "kk/projects/ai-clip-finder/index.html",
+    "bytes": 8322,
+    "sha256": "81edf6932a70b47b1f2f77724f1b79353257c85e438905491b69d643accd795f"
+  },
+  {
+    "path": "kk/projects/cnn-vs-mlp/index.html",
+    "bytes": 8490,
+    "sha256": "42bee3bf8d4a1d852374761276a1682c69cb97d73d94ccd4d47cfc693d22101a"
+  },
+  {
+    "path": "kk/projects/index.html",
+    "bytes": 9261,
+    "sha256": "973d3209af5c34f3e20497b579152324280992bcffb4d1925e1bf6e9b9056a08"
+  },
+  {
+    "path": "kk/projects/ocr-project/index.html",
+    "bytes": 8346,
+    "sha256": "ff1e1745b732f73f080cf6dbe98036a16a4c874f5f53e42cd07619d6c205f76b"
+  },
+  {
+    "path": "kk/projects/rnn-and-lstm/index.html",
+    "bytes": 8365,
+    "sha256": "75466449aa2addec2e931d730a51b502275cecf25373a4b9caa13294febabe35"
+  },
+  {
+    "path": "kk/projects/smart-campus-booking-system/index.html",
+    "bytes": 8575,
+    "sha256": "8bc892bbf5f594919ca1b93f0a6ca6c009f706f2bebe4f18d9a6f183f556a8ab"
+  },
+  {
+    "path": "kk/projects/study-materials-exchange/index.html",
+    "bytes": 8515,
+    "sha256": "45abfcfa2b81c88ce4bdad33c91115f0494063c5d3fabf4f21d1d147a1ca8191"
+  },
+  {
+    "path": "kk/skills/index.html",
+    "bytes": 6758,
+    "sha256": "5a32b2aee76cb8d6ebdc3037d59d4a106408f6a809ba7614b722e3e8ff574757"
+  },
+  {
+    "path": "ru/about/index.html",
+    "bytes": 8168,
+    "sha256": "bbe601525afdab28565bb32495d673201f2c9ceff5fa44bd0f5b6fdaf9185239"
+  },
+  {
+    "path": "ru/achievements/index.html",
+    "bytes": 6637,
+    "sha256": "3962f3ca5f90ef4bd2ff6f1b7ad2ec61ad87310953144f86a046aa63ce917ce0"
+  },
+  {
+    "path": "ru/activities/index.html",
+    "bytes": 6534,
+    "sha256": "ff7b9fdf6f085d8ae5796aba843a77f16762fc9079ddb67c7d67dfac2db8c02a"
+  },
+  {
+    "path": "ru/contact/index.html",
+    "bytes": 6086,
+    "sha256": "4146d6c4a2181dfe71f7e245edbd912e6ea6a8b6fc1db08660313a15e897ad3e"
+  },
+  {
+    "path": "ru/education/index.html",
+    "bytes": 7153,
+    "sha256": "ef8faf02dff0ac8fc2b3e4fe64206de1e074fa54cfb54372c5f127dbb43cece3"
+  },
+  {
+    "path": "ru/future/index.html",
+    "bytes": 6526,
+    "sha256": "80a777cdefc21516f75e87890ab0f3a8db5fc8044ca3d6ca63756bc179220f31"
+  },
+  {
+    "path": "ru/index.html",
+    "bytes": 20005,
+    "sha256": "0a2cda2fad23608d99e17a21444197b7b03f48425de1a9dcedb4f792b24b143d"
+  },
+  {
+    "path": "ru/privacy/index.html",
+    "bytes": 7589,
+    "sha256": "9e0b67ac1e9b7c881d1b200119f10accee1d67c71fe3ddf8587a6a751ce7ac7f"
+  },
+  {
+    "path": "ru/projects/ai-clip-finder/index.html",
+    "bytes": 8503,
+    "sha256": "4901261d5078abdc528c16d1d82c1fbebf41a51f7f51fc7b9b8651b44631be02"
+  },
+  {
+    "path": "ru/projects/cnn-vs-mlp/index.html",
+    "bytes": 8658,
+    "sha256": "fb534bd9d6eefe92555b35080901237963e08a3c898895fb29318014484fb464"
+  },
+  {
+    "path": "ru/projects/index.html",
+    "bytes": 9285,
+    "sha256": "9483664239a14ef04c863a9067527ba77497fc333caedf4fc8ee57a3ee53bb4f"
+  },
+  {
+    "path": "ru/projects/ocr-project/index.html",
+    "bytes": 8598,
+    "sha256": "dfb8f6aaf8e0e6e1c23f947a46b77fb8135c1834db11bea798b46a46a82623bf"
+  },
+  {
+    "path": "ru/projects/rnn-and-lstm/index.html",
+    "bytes": 8516,
+    "sha256": "73d79a7924c1614f414667e09c493b36b6201f5565ff60afdd4c958ec210d460"
+  },
+  {
+    "path": "ru/projects/smart-campus-booking-system/index.html",
+    "bytes": 8803,
+    "sha256": "935fa38808050f625927bdb722614e31f2d5533c6ea70060d5250865c9f940dd"
+  },
+  {
+    "path": "ru/projects/study-materials-exchange/index.html",
+    "bytes": 8714,
+    "sha256": "16a945c6542f369d8561441f281c65971e7c6ef9bca802fa913dc31989474029"
+  },
+  {
+    "path": "ru/skills/index.html",
+    "bytes": 6891,
+    "sha256": "dbdbb540692818a6b83e0dc74643eb43eaf8c2db7cde14a911bcbbb80511449c"
+  }
+]

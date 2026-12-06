@@ -1,0 +1,42 @@
+✔ Step 07 & Step 08B full browser regression and in-place expansion verification (50998.3192ms)
+✔ Step 08C: all 8 bubbles drag reliably, and collapse never produces a ghost bubble (43037.7033ms)
+✔ Step 08D: live floating, separated drag eligibility, outside-click dismissal, direct switch, realistic viewports & 60-cycle stress (52290.1124ms)
+✔ Step 09A: immediate first-load floating & dragging across narrow/wide desktop viewports and touchpad patterns (43941.5057ms)
+✔ Step 09C: untouched bubbles move with 144 Hz frame intervals (7949.5652ms)
+✔ Step 09C: real homepage navigation, history, visibility, movement and first drag (38522.6428ms)
+ℹ Native pageshow records on history entries: [["browser Back to Home",[false,true]],["browser Forward to Home",[false,true]],["browser Back from preview detail link",[false,true,true]]]
+✔ Step 09C: one physics frame queue and continuous spatial expansion, collapse and switching (6184.2782ms)
+✔ Step 09C: history return clears a temporary keyboard focus lock (2854.2792ms)
+ℹ pageshow.persisted in keyboard history scenario: [false,true]
+✔ All localized pages reflow and all localized homepages fit their bubble labels (18692.3335ms)
+✔ The six localized preview links and Close remain reachable on short and narrow screens (11527.176ms)
+✔ Localized physics and navigation in en (11166.5517ms)
+✔ Localized physics and navigation in ru (11108.593ms)
+✔ Localized physics and navigation in kk (11466.2392ms)
+✔ Keyboard and script-free navigation work in the compact header (1976.2932ms)
+✔ Accessibility tree, keyboard focus restoration and scaled reflow in each locale (3301.6629ms)
+✔ Motion preference is same-tab and touch emulation scrolls the native document (3803.208ms)
+✔ Capture cold local page metrics and native preview-frame timings (12357.2565ms)
+✔ Run axe-core on representative localized routes and the open Projects preview (6684.2877ms)
+✔ eight movable bodies start at valid measured centers with positive radii and masses (12.4761ms)
+✔ category-to-category collision reflects approach and corrects penetration (0.583ms)
+✔ category and Profile exchange momentum in both directions, with a 3:1 correction ratio (0.3974ms)
+✔ coincident centers resolve to finite separated positions (0.333ms)
+✔ dragging the Profile displaces a neighboring category, while dragging a category can displace the Profile (20.2839ms)
+✔ release inertia continues briefly, damping and the anchors restore both masses (39.7325ms)
+✔ speed caps and walls hold during a full-scene drag (30.6303ms)
+✔ large deltas are capped and long-running idle motion stays finite and separated (68.2487ms)
+✔ resizing adopts new anchors and radii, including the mobile-to-desktop rebuild (4.4664ms)
+✔ suspension preserves positions, and resuming discards stale frame time (5.3017ms)
+✔ desktop resizing preserves a held displacement and velocity when space allows (3.3968ms)
+✔ in-place expansion grows pinned body radius, pushes neighboring bubbles without overlap, and holds steady (23.1411ms)
+✔ Locale datasets cover all keys without accidental English fallback (6.6084ms)
+✔ The preview serves 49 UTF-8 documents with complete equivalent routes, metadata and links (273.8006ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 338412.2368
