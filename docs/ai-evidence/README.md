@@ -20,6 +20,7 @@
 - [Step 09C exact lifecycle prompt](09c-lifecycle-fix-prompt.md), [Codex response](09c-lifecycle-fix-response.md), [lifecycle diagnosis](../09-premium-design/09c-lifecycle-fix.md), [animation measurements](../09-premium-design/09c-animation-analysis.md), [verification](../09-premium-design/09c-verification.md) and [browser recording](../09-premium-design/09c-browser-demonstration.mp4)
 - [Steps 10–11 exact prompt](10-11-internal-pages-localization-prompt.md), [Codex response](10-11-internal-pages-localization-response.md), [internal-page verification](../10-internal-pages/verification.md), [localization verification](../11-localization/verification.md) and [browser demonstration](../11-localization/localized-portfolio-demo.mp4)
 - [Steps 12–13 exact prompt](12-13-final-audit-prompt.md), [Codex response](12-13-final-audit-response.md), [agentic review](../12-final-audit/agentic-review.md) and [release tests](../13-release-testing/test-results.md)
+- [Step 11B owner-content prompt](11b-owner-content-prompt.md), [Antigravity response](11b-owner-content-response.md), [approved owner info](../11-owner-content/approved-owner-information.md), [source verification](../11-owner-content/source-verification.md), and [Step 11B verification](../11-owner-content/verification.md)
 
 ## December 6, 2026 evidence audit
 
@@ -30,6 +31,7 @@
 | Steps 07–09C, implementation and debugging | Prompt/report pairs, tool handoff notes, test traces, before/after captures, real failure and rollback records | Check each proposed exchange against its source transcript. Exact tool-model versions are not known for every historical run |
 | Steps 10–11, content structures and localization | SHA-matched exact prompt, final Codex response, responsive and route evidence, browser walkthrough | Student reviews the output and records specific acceptance decisions |
 | Steps 12–13, audit and release verification | SHA-matched exact prompt, full Codex response, Chrome/Edge audit artifacts, timing diagnosis and structured agentic recommendations | Student records reasons and evidence for the graded accepted, corrected and rejected decisions |
+| Step 11B, final personal content & navigation | Exact owner prompt, Antigravity implementation response, repository visibility & source verification, trilingual updates, Edge/Chrome tests and screenshots | Owner acceptance of Step 11B content/navigation, independent user test, and hosted InfinityFree deployment |
 
 The repository distinguishes recorded exchanges, reports, first usable source and prompt summaries. Select at least six complete authentic exchanges for `03_AI_Evidence.pdf`. Where an exact reply is unavailable, obtain the original or choose another recorded exchange. Preserve unsuccessful attempts and clearly label any gaps. The development log supplies dates and tools where recorded. [Owner review form](../12-final-audit/owner-review-decisions.md)
 
