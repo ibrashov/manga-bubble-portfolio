@@ -171,13 +171,25 @@ function open(button) {
   heading.focus({ preventScroll: true });
   if (!result.spatial) {
     heading.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  } else {
+    requestAnimationFrame(() => {
+      const r = panel.getBoundingClientRect();
+      if (r.width && (r.top < 56 || r.bottom > window.innerHeight)) {
+        panel.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      }
+    });
   }
 }
 
 let outsidePress = null;
 
 document.addEventListener('pointerdown', (event) => {
-  if (!active || !event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) {
+  if (!event.isPrimary) {
+    // Multi-touch / pinch gesture must never dismiss an expanded bubble.
+    outsidePress = null;
+    return;
+  }
+  if (!active || (event.pointerType === 'mouse' && event.button !== 0)) {
     outsidePress = null;
     return;
   }
@@ -187,6 +199,8 @@ document.addEventListener('pointerdown', (event) => {
   outsidePress = {
     x: event.clientX,
     y: event.clientY,
+    scrollX: window.scrollX,
+    scrollY: window.scrollY,
     startedOutside: !insideInteractive
   };
 }, true);
@@ -207,6 +221,7 @@ document.addEventListener('click', (event) => {
   }
   const movedTooFar = outsidePress
     ? Math.hypot(event.clientX - outsidePress.x, event.clientY - outsidePress.y) >= 7
+      || Math.hypot(window.scrollX - outsidePress.scrollX, window.scrollY - outsidePress.scrollY) >= 4
     : false;
   const validOutside = !outsidePress || (outsidePress.startedOutside && !movedTooFar);
   outsidePress = null;

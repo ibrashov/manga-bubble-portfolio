@@ -481,7 +481,7 @@ test('Step 07 & Step 08B full browser regression and in-place expansion verifica
 
       for (const id of ['about', 'projects', 'skills', 'education', 'achievements', 'activities', 'future', 'contact']) {
         await browser.evaluate(`document.querySelector('button[data-bubble="${id}"]').click()`);
-        await delay(vw >= 736 ? 560 : 440);
+        await delay(600);
         const vpCheck = await browser.evaluate(`(() => {
           const panel = document.querySelector('.bubble-preview');
           const pr = panel.getBoundingClientRect();

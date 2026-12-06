@@ -14,12 +14,20 @@
 }
 .motion-control:hover { background: #54316d; }
 [data-motion="running"] .bubble,
-[data-draggable="true"] .bubble { cursor: grab; user-select: none; touch-action: none; }
+[data-draggable="true"] .bubble { cursor: grab; user-select: none; -webkit-user-select: none; touch-action: none; }
 [data-motion="running"] .bubble:active,
 [data-draggable="true"] .bubble:active,
 .bubble[data-dragging] { cursor: grabbing; }
 .bubble[data-dragging] {
   box-shadow: inset 0 0 0 3px #fff, inset 0 -7px 14px #f5e5ff9e, 0 14px 22px #2b124c63;
+}
+
+@media (max-width: 45.99rem) {
+  .motion-control {
+    inset: .4rem .5rem auto auto;
+    padding: .35rem .6rem;
+    font-size: .74rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

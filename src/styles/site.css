@@ -225,6 +225,24 @@ a {
   font-size: clamp(1.1rem, 17cqi, 1em);
 }
 
+@media (max-width: 62rem), (max-height: 32rem) {
+  .home-page .bubble:not(.profile .bubble) {
+    container-type: inline-size;
+  }
+
+  .home-page .bubble:not(.profile .bubble) .bubble-label {
+    font-size: clamp(.66rem, 13.5cqi, 1.35rem);
+  }
+
+  .home-page .bubble-projects .bubble-label {
+    font-size: clamp(.92rem, 17.5cqi, 1.75rem);
+  }
+
+  .home-page .bubble-achievements .bubble-label {
+    font-size: clamp(.64rem, 11.6cqi, 1.15rem);
+  }
+}
+
 ::selection { background: #dab8f2; color: var(--ink); }
 
 main {
@@ -285,21 +303,35 @@ h1, h2 {
 }
 
 .bubble-hub {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .8rem;
-  max-width: 24rem;
+  display: block;
+  position: relative;
+  width: min(100%, 30rem);
   margin-inline: auto;
-  justify-items: center;
-  align-items: center;
+  aspect-ratio: 10 / 18.2;
 }
 
-.bubble-hub li { width: min(100%, 8.3rem); }
+.bubble-hub li,
 .bubble-hub .profile {
-  grid-column: 1 / -1;
-  width: min(80%, 16rem);
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--size);
+  transform: translate(-50%, -50%);
 }
-.bubble-contact { grid-column: 1 / -1; }
+
+:is([data-motion="running"], [data-draggable="true"]) .bubble-hub > li,
+.bubble-hub:has(> li[data-bubble-state="expanding"]) > li {
+  will-change: translate;
+}
+
+.bubble-hub .profile { --x: 52%; --y: 47%; --size: 42%; }
+.bubble-skills { --x: 22%; --y: 16%; --size: 27%; }
+.bubble-projects { --x: 77%; --y: 25%; --size: 31%; }
+.bubble-achievements { --x: 17%; --y: 35%; --size: 27%; }
+.bubble-activities { --x: 18%; --y: 66%; --size: 27%; }
+.bubble-future { --x: 83%; --y: 64%; --size: 28%; }
+.bubble-contact { --x: 40%; --y: 86%; --size: 26%; }
+.bubble-education { --x: 72%; --y: 85%; --size: 28%; }
 
 .bubble-hub > li {
   --soap: #e1d1ff;
@@ -433,13 +465,27 @@ h1, h2 {
 .bubble-activities .bubble::after { transform: rotate(-25deg); }
 
 @media (max-width: 45.99rem) {
-  .manga-scene { background-image: url("images/manga-campus-mobile.webp"); background-position: 37% center; }
+  .manga-scene {
+    min-height: calc(100svh - 106px);
+    padding: 12px 10px;
+    background-image: url("images/manga-campus-mobile.webp");
+    background-position: 37% center;
+  }
 }
 
-@media (max-width: 45.99rem) {
-  .bubble-hub .bubble-projects { width: min(100%, 8.8rem); }
-  .bubble-projects .bubble { font-size: 1.25rem; }
-  .bubble-achievements .bubble { font-size: 0.95rem; }
+@media (min-width: 36rem) and (max-width: 45.99rem) {
+  .bubble-hub {
+    width: min(100%, 40rem);
+    aspect-ratio: 4 / 4.4;
+  }
+  .bubble-hub .profile { --x: 50%; --y: 44%; --size: 36%; }
+  .bubble-skills { --x: 23%; --y: 15%; --size: 18%; }
+  .bubble-projects { --x: 78%; --y: 26%; --size: 22%; }
+  .bubble-achievements { --x: 20%; --y: 44%; --size: 19%; }
+  .bubble-activities { --x: 22%; --y: 77%; --size: 18%; }
+  .bubble-future { --x: 82%; --y: 57%; --size: 19%; }
+  .bubble-contact { --x: 45%; --y: 86%; --size: 17%; }
+  .bubble-education { --x: 73%; --y: 82%; --size: 19%; }
 }
 
 @media (min-width: 46rem) and (max-width: 62rem) {
@@ -450,23 +496,9 @@ h1, h2 {
 @media (min-width: 46rem) {
   .manga-scene { min-height: calc(100svh - 110px); }
   .bubble-hub {
-    display: block;
-    position: relative;
     width: min(100%, 76rem);
     max-width: none;
     aspect-ratio: 4 / 4.2;
-  }
-  .bubble-hub li,
-  .bubble-hub .profile {
-    position: absolute;
-    left: var(--x);
-    top: var(--y);
-    width: var(--size);
-    transform: translate(-50%, -50%);
-  }
-  :is([data-motion="running"], [data-draggable="true"]) .bubble-hub > li,
-  .bubble-hub:has(> li[data-bubble-state="expanding"]) > li {
-    will-change: translate;
   }
   .bubble-hub .profile { --x: 50%; --y: 44%; --size: 36%; }
   .bubble-projects { --x: 78%; --y: 26%; --size: 20%; }
@@ -495,6 +527,15 @@ h1, h2 {
   .bubble-activities { --x: 24%; --y: 74%; --size: 12%; }
   .bubble-future { --x: 83%; --y: 69%; --size: 13%; }
   .bubble-contact { --x: 42%; --y: 90%; --size: 10%; }
+}
+
+@media (max-height: 30rem) and (min-width: 46rem) {
+  .home-page .bubble:not(.profile .bubble) .bubble-label {
+    font-size: clamp(.58rem, 11.4cqi, 1.15rem);
+  }
+  .bubble-skills { --size: 13.5%; }
+  .bubble-activities { --size: 14.5%; }
+  .bubble-contact { --size: 12%; }
 }
 
 

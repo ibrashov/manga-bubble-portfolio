@@ -12,13 +12,14 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   const hub = layout.querySelector('.bubble-hub');
   const control = layout.querySelector('[data-motion-control]');
   const finePointer = matchMedia('(any-pointer: fine)');
-  const spatialScene = matchMedia('(min-width: 46rem)');
+  const coarsePointer = matchMedia('(any-pointer: coarse)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const layers = triggers.map((button) => button.parentElement);
   const indexById = new Map(triggers.map((button, i) => [button.dataset.bubble, i]));
 
   let simulation;
   let bounds;
+  let spatialLayout = false;
   let sceneCapacityOk = false;
   let frame = null;
   let frameCount = 0;
@@ -42,14 +43,14 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   let settleRemaining = 0;
 
   function isMotionSupported() {
-    return Boolean(sceneCapacityOk && finePointer.matches && !reduced.matches);
+    return Boolean(spatialLayout && sceneCapacityOk && !reduced.matches);
   }
 
   function canDrag() {
     return Boolean(
       simulation
+      && spatialLayout
       && sceneCapacityOk
-      && finePointer.matches
       && !reduced.matches
       && !activeState
       && !document.hidden
@@ -73,6 +74,14 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   );
 
   function computeBounds(sceneBounds) {
+    if (sceneBounds.width < 680) {
+      return {
+        left: 6,
+        top: 10,
+        right: Math.max(80, sceneBounds.width - 6),
+        bottom: Math.max(120, sceneBounds.height - 10)
+      };
+    }
     const topMargin = !control.hidden ? 58 : 14;
     return {
       left: 12,
@@ -85,10 +94,16 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   function computeExpandedRadius(sectionId, baseRadius, currentBounds) {
     const availW = currentBounds.right - currentBounds.left;
     const availH = currentBounds.bottom - currentBounds.top;
-    const maxSceneDiameter = Math.min(availW - 8, availH - 8);
     const isProjects = sectionId === 'projects';
     const isAbout = sectionId === 'about';
     const isContact = sectionId === 'contact';
+    if (availW < 450) {
+      const maxSceneDiameter = Math.min(availW - 4, availH - 8);
+      const desired = isProjects ? 375 : isAbout ? 368 : isContact ? 315 : 340;
+      const diameter = Math.max(240, Math.min(desired, maxSceneDiameter));
+      return diameter / 2;
+    }
+    const maxSceneDiameter = Math.min(availW - 8, availH - 8);
     const minDiameter = isProjects ? 445 : isContact ? 355 : 385;
     const maxDiameter = isAbout ? 540 : isProjects ? 530 : 480;
     const desired = Math.max(minDiameter, Math.min(baseRadius * 4, maxDiameter));
@@ -323,7 +338,11 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   }
 
   function refresh() {
-    if (!spatialScene.matches) {
+    const sceneBounds = scene.getBoundingClientRect();
+    const anchors = measureBaseAnchors(sceneBounds);
+    const cssReady = anchors.every((a) => a.radius >= 24 && a.radius < sceneBounds.width * 0.48);
+    spatialLayout = Boolean(cssReady && sceneBounds.width >= 260 && sceneBounds.height >= 260);
+    if (!spatialLayout) {
       sceneCapacityOk = false;
       control.hidden = true;
       stop();
@@ -338,16 +357,9 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
     }
 
     layout.dataset.sceneMode = 'spatial';
-    const sceneBounds = scene.getBoundingClientRect();
-    sceneCapacityOk = sceneBounds.width >= 680 && sceneBounds.height >= 350;
+    sceneCapacityOk = sceneBounds.width >= 280 && sceneBounds.height >= 300;
     control.hidden = !isMotionSupported();
     bounds = computeBounds(sceneBounds);
-    const anchors = measureBaseAnchors(sceneBounds);
-    const cssReady = anchors.every((a) => a.radius > 8 && a.radius < sceneBounds.width * 0.42);
-    if (!cssReady) {
-      sync();
-      return;
-    }
 
     if (simulation) {
       simulation.resize(anchors, bounds, { preserveOffsets: true });
@@ -407,7 +419,7 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   }
 
   function expandBubble(sectionId, token) {
-    if (!spatialScene.matches || !simulation) {
+    if (!spatialLayout || !simulation) {
       return { spatial: false, immediate: true };
     }
     drag.cancel();
@@ -493,7 +505,7 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   }
 
   function collapseBubble(sectionId, token, { viaKeyboard = false } = {}) {
-    if (!spatialScene.matches || !simulation) {
+    if (!spatialLayout || !simulation) {
       activeState = null;
       collapsingMap.clear();
       return { spatial: false, immediate: true };
@@ -553,12 +565,12 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   document.addEventListener('pointerdown', (event) => {
     lastPointerDownTime = performance.now();
     pointerRestoredTarget = null;
-    if (event.pointerType !== 'touch' && keyboardFocus) {
+    if (keyboardFocus) {
       keyboardFocus = false;
       sync();
     }
     // Ensure animation loop runs during manual drag & release inertia even if autonomous float is paused
-    if (event.isPrimary && event.button === 0 && canDrag() && event.target.closest('button[data-bubble]')) {
+    if (event.isPrimary && (event.pointerType === 'touch' || event.button === 0) && canDrag() && event.target.closest('button[data-bubble]')) {
       queueMicrotask(() => {
         if (drag.target()) {
           settleRemaining = Math.max(settleRemaining, 1.5);
@@ -623,7 +635,7 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   });
   window.addEventListener('load', refresh);
   finePointer.addEventListener('change', refresh);
-  spatialScene.addEventListener('change', refresh);
+  coarsePointer.addEventListener('change', refresh);
   reduced.addEventListener('change', refresh);
   const observer = new ResizeObserver(refresh);
   observer.observe(scene);
@@ -633,9 +645,8 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   function getDiagnostics() {
     const sceneRect = scene.getBoundingClientRect();
     const suspensionReasons = [];
-    if (!spatialScene.matches) suspensionReasons.push('viewport-narrow');
+    if (!spatialLayout) suspensionReasons.push('viewport-narrow');
     else if (!sceneCapacityOk) suspensionReasons.push('scene-capacity-insufficient');
-    if (!finePointer.matches) suspensionReasons.push('no-fine-pointer');
     if (reduced.matches) suspensionReasons.push('reduced-motion');
     if (userPaused) suspensionReasons.push('user-paused');
     if (keyboardFocus) suspensionReasons.push('keyboard-focus');
@@ -654,18 +665,23 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
         bottom: Math.round(sceneRect.bottom)
       },
       layoutMode: layout.dataset.sceneMode || 'unknown',
-      spatialLayout: spatialScene.matches,
+      spatialLayout,
       sceneCapacityOk,
-      physicsSupported: spatialScene.matches,
+      physicsSupported: spatialLayout && sceneCapacityOk,
       physicsInitialized: Boolean(simulation),
+      autonomousMotionEligible: isMotionSupported(),
       continuousMotionRunning: isAutonomousRunning(),
       pointerDraggingEnabled: canDrag(),
+      mouseDraggingEligible: canDrag() && finePointer.matches,
+      touchDraggingEligible: canDrag() && (coarsePointer.matches || navigator.maxTouchPoints > 0),
       motionAttr: layout.dataset.motion,
       userPaused,
       reducedMotion: reduced.matches,
       pointerCapabilities: {
         fine: finePointer.matches,
-        desktopMotion: isMotionSupported()
+        coarse: coarsePointer.matches,
+        desktopMotion: isMotionSupported(),
+        mobileMotion: isMotionSupported()
       },
       pointerState: drag.getState(),
       expandedBubble: layout.dataset.expanded || null,
@@ -694,7 +710,7 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   return {
     expandBubble,
     collapseBubble,
-    isSpatial: () => spatialScene.matches,
+    isSpatial: () => spatialLayout,
     getSimulation: () => simulation,
     getDiagnostics
   };

@@ -94,9 +94,16 @@ export function resolveCollision(a, b, { gap = physics.gap, dampedContacts = fal
   b.vy += ny * impulse * inverseB;
 }
 
+function computeFloatScale(bounds) {
+  if (!bounds) return 1;
+  const width = bounds.right - bounds.left;
+  return width >= 680 ? 1 : Math.min(1, Math.max(0.58, width / 600));
+}
+
 export function createSimulation(anchors, initialBounds, { floating = true } = {}) {
   const bodies = anchors.map(makeBody);
   let bounds = initialBounds;
+  let floatScale = computeFloatScale(initialBounds);
   let time = 0;
   let remainder = 0;
   let paused = false;
@@ -130,7 +137,7 @@ export function createSimulation(anchors, initialBounds, { floating = true } = {
         continue;
       }
       const held = drag?.body === body;
-      const amplitude = floatEnabled && !pinnedBody ? body.float : 0;
+      const amplitude = floatEnabled && !pinnedBody ? body.float * floatScale : 0;
       const phase = time * body.frequency + body.phase;
       const targetX = held ? drag.x : body.anchorX + amplitude * Math.sin(phase);
       const targetY = held ? drag.y : body.anchorY + amplitude * Math.sin(phase * .79 + body.phase) * .7;
@@ -217,6 +224,7 @@ export function createSimulation(anchors, initialBounds, { floating = true } = {
     },
     resize(nextAnchors, nextBounds, { preserveOffsets = false } = {}) {
       bounds = nextBounds;
+      floatScale = computeFloatScale(nextBounds);
       nextAnchors.forEach(({ x, y, radius }, i) => {
         const body = bodies[i];
         const dx = preserveOffsets ? body.x - body.anchorX : 0;

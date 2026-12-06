@@ -1,11 +1,14 @@
 import { limitSpeed, physics } from './bubble-simulation.mjs';
 
-const threshold = 7;
+const mouseThreshold = 7;
+const touchThreshold = 9;
 
 export function bindBubbleDrag(layout, scene, bodyFor, canDrag, onActivity) {
   let gesture;
   let suppressedPointer;
+  let suppressedType;
   let pressedOutsideBubble = false;
+  const activeTouches = new Set();
 
   function startGesture(event, button, body) {
     const rect = scene.getBoundingClientRect();
@@ -35,6 +38,7 @@ export function bindBubbleDrag(layout, scene, bodyFor, canDrag, onActivity) {
     gesture = undefined;
     if (!previous.dragged) return;
     suppressedPointer = previous.pointerId;
+    suppressedType = previous.pointerType;
     const { body, button, pointerId } = previous;
     button.removeAttribute('data-dragging');
     try {
@@ -55,17 +59,33 @@ export function bindBubbleDrag(layout, scene, bodyFor, canDrag, onActivity) {
   document.addEventListener('selectstart', (event) => {
     if (gesture) event.preventDefault();
   });
+  document.addEventListener('keydown', () => {
+    suppressedPointer = undefined;
+    suppressedType = undefined;
+  }, true);
+  window.addEventListener('scroll', () => {
+    if (gesture && !gesture.dragged) finish(undefined, true);
+  }, { passive: true });
 
   document.addEventListener('pointerdown', (event) => {
+    if (event.pointerType === 'touch') {
+      activeTouches.add(event.pointerId);
+      if (activeTouches.size > 1 || !event.isPrimary) {
+        // Multi-touch / pinch gesture: abort any single-finger drag cleanly.
+        if (gesture) finish(undefined, true);
+        return;
+      }
+    }
     if (!event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) return;
     suppressedPointer = undefined;
+    suppressedType = undefined;
     const button = event.target.closest?.('button[data-bubble]');
     if (!button || !layout.contains(button)) {
       pressedOutsideBubble = true;
       return;
     }
     pressedOutsideBubble = false;
-    if (event.pointerType === 'touch' || !canDrag()) return;
+    if (!canDrag()) return;
     if (gesture) finish(undefined, true);
     const body = bodyFor(button);
     if (!body) return;
@@ -73,12 +93,16 @@ export function bindBubbleDrag(layout, scene, bodyFor, canDrag, onActivity) {
   }, true);
 
   document.addEventListener('pointermove', (event) => {
-    if (!event.isPrimary || event.pointerType === 'touch') return;
+    if (event.pointerType === 'touch' && activeTouches.size > 1) {
+      if (gesture) finish(undefined, true);
+      return;
+    }
+    if (!event.isPrimary) return;
 
     // Support touchpad tap-to-drag or OS-consumed window-activation press where pointermove
     // arrives with primary button held (buttons & 1) before any pointerdown was delivered to the page.
     if (!gesture) {
-      if (!pressedOutsideBubble && (event.buttons & 1) === 1 && canDrag()) {
+      if (event.pointerType !== 'touch' && !pressedOutsideBubble && (event.buttons & 1) === 1 && canDrag()) {
         const targetEl = event.target?.closest ? event.target : document.elementFromPoint(event.clientX, event.clientY);
         const button = targetEl?.closest?.('button[data-bubble]');
         if (button && layout.contains(button)) {
@@ -98,7 +122,8 @@ export function bindBubbleDrag(layout, scene, bodyFor, canDrag, onActivity) {
     }
 
     if (!gesture.dragged) {
-      if (Math.hypot(event.clientX - gesture.startX, event.clientY - gesture.startY) < threshold) return;
+      const moveThreshold = gesture.pointerType === 'touch' ? touchThreshold : mouseThreshold;
+      if (Math.hypot(event.clientX - gesture.startX, event.clientY - gesture.startY) < moveThreshold) return;
       gesture.dragged = true;
       gesture.button.dataset.dragging = '';
       try {
@@ -116,23 +141,32 @@ export function bindBubbleDrag(layout, scene, bodyFor, canDrag, onActivity) {
     onActivity?.();
   });
 
-  document.addEventListener('pointerup', (event) => finish(event));
-  document.addEventListener('pointercancel', (event) => finish(event, true));
-  // Note: do NOT abort on lostpointercapture while the primary button remains held, because
-  // laptop touchpads and first-load window-focus transitions can drop capture mid-gesture while
+  function onTouchEnd(event, cancelled = false) {
+    if (event.pointerType === 'touch') activeTouches.delete(event.pointerId);
+    finish(event, cancelled);
+  }
+  document.addEventListener('pointerup', (event) => onTouchEnd(event, false));
+  document.addEventListener('pointercancel', (event) => onTouchEnd(event, true));
+  // Note: do NOT abort mouse/touchpad drags on lostpointercapture while the primary button remains held,
+  // because laptop touchpads and first-load window-focus transitions can drop capture mid-gesture while
   // document pointermove continues delivering accurate coordinates.
 
   layout.addEventListener('click', (event) => {
-    if (event.detail > 0 && suppressedPointer !== undefined && (suppressedPointer === event.pointerId || event.pointerId === undefined)) {
+    const pointerDriven = event.detail > 0 || suppressedType === 'touch';
+    if (pointerDriven && suppressedPointer !== undefined && (suppressedPointer === event.pointerId || event.pointerId === undefined || event.pointerId === -1)) {
       event.preventDefault();
       event.stopImmediatePropagation();
       suppressedPointer = undefined;
+      suppressedType = undefined;
     }
   }, true);
 
   return {
     target: () => gesture,
-    cancel: () => finish(undefined, true),
+    cancel: () => {
+      activeTouches.clear();
+      finish(undefined, true);
+    },
     getState: () => ({
       active: Boolean(gesture),
       dragged: Boolean(gesture?.dragged),
