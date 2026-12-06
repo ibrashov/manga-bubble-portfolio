@@ -1,105 +1,58 @@
 # Project portfolio inventory
 
-The Step 02 brief supplies working titles only. Each project may be omitted after owner review. Confirm which work can be shared and get team or rights-holder permission where applicable. Verify result claims against available evidence, review links and screenshots for disclosures, and prepare all three language versions before publication.
+Updated in Step 11B (December 6, 2026) to reflect the five owner-selected repositories. Earlier Step 02 candidate proposals (`Study Materials Exchange`, `Smart Campus Booking System`, standalone `OCR Project`, `CNN vs MLP`, `RNN and LSTM`) were superseded by owner decision and removed from the public portfolio while preserving historical decision records.
 
-## PRJ-01 — AI Clip Finder
+## PRJ-01 — AI Video Production Pipeline (Featured)
 
-| Field | Draft value |
+| Field | Verified value |
 | --- | --- |
-| Project title | AI Clip Finder (working title) |
-| Short bubble preview | TBD |
-| Detailed description | TBD |
-| Problem statement | TBD |
-| Solution | TBD |
-| Personal contribution | TBD |
-| Technologies | TBD |
-| Results | TBD |
-| Screenshots | TBD |
-| Repository link | TBD |
-| Current status | TBD, candidate listing only |
-| Publication approval | Pending |
+| Project title | AI Video Production Pipeline |
+| Repository link | `https://github.com/ibrashov/video-maker` (Public) |
+| Category | Multi-Agent AI Filmmaking Studio |
+| Technologies | Python, Pillow, FFmpeg, Gemini Web, Nano Banana Pro, Veo 3.1 Lite, Omni 1.2 Flash, 8 AI Agent Skills |
+| Current status | Active pipeline with verified PoC Scene 4 / V2.1 remaster |
+| Publication approval | Approved in Step 11B (confidential media, cast names, and scripts excluded) |
 
-## PRJ-02 — Study Materials Exchange
+## PRJ-02 — AI Clip Finder (Featured)
 
-| Field | Draft value |
+| Field | Verified value |
 | --- | --- |
-| Project title | Study Materials Exchange (working title) |
-| Short bubble preview | TBD |
-| Detailed description | TBD |
-| Problem statement | TBD |
-| Solution | TBD |
-| Personal contribution | TBD |
-| Technologies | TBD |
-| Results | TBD |
-| Screenshots | TBD |
-| Repository link | TBD |
-| Current status | TBD, candidate listing only |
-| Publication approval | Pending |
+| Project title | AI Clip Finder |
+| Repository link | Private repository (`[private repository address omitted]` — no public link published) |
+| Category | Livestream Highlight Discovery & Shorts Workflow |
+| Technologies | Python, Streamlit, pandas, Altair, Faster-Whisper, PyTorch, scikit-learn, FFmpeg/Remotion |
+| Current status | Active local system (Private repository) |
+| Publication approval | Approved in Step 11B (non-sensitive high-level summary only) |
 
-## PRJ-03 — Smart Campus Booking System
+## PRJ-03 — DeepLearning
 
-| Field | Draft value |
+| Field | Verified value |
 | --- | --- |
-| Project title | Smart Campus Booking System (working title) |
-| Short bubble preview | TBD |
-| Detailed description | TBD |
-| Problem statement | TBD |
-| Solution | TBD |
-| Personal contribution | TBD |
-| Technologies | TBD |
-| Results | TBD |
-| Screenshots | TBD |
-| Repository link | TBD |
-| Current status | TBD, candidate listing only |
-| Publication approval | Pending |
+| Project title | DeepLearning |
+| Repository link | `https://github.com/ibrashov/DeepLearning` (Public) |
+| Category | Deep Learning Experimentation Portfolio |
+| Technologies | Python, NumPy, PyTorch, torchvision, pandas, Matplotlib, Pillow, scikit-learn, RapidFuzz, Jupyter Notebooks |
+| Current status | Active learning and experimentation portfolio |
+| Publication approval | Approved in Step 11B (student ID omitted) |
 
-## PRJ-04 — OCR Project
+## PRJ-04 — Free AI — VS Code Chat Extension
 
-| Field | Draft value |
+| Field | Verified value |
 | --- | --- |
-| Project title | OCR Project (working title) |
-| Short bubble preview | TBD |
-| Detailed description | TBD |
-| Problem statement | TBD |
-| Solution | TBD |
-| Personal contribution | TBD |
-| Technologies | TBD |
-| Results | TBD |
-| Screenshots | TBD |
-| Repository link | TBD |
-| Current status | TBD, candidate listing only |
-| Publication approval | Pending |
+| Project title | Free AI — VS Code Chat Extension |
+| Repository link | `https://github.com/ibrashov/Free-Ai` (Public) |
+| Category | Local Developer Tool & Multi-Provider Panel |
+| Technologies | JavaScript, VS Code Extension API, PowerShell, Node.js tests, free-claude-code gateway, Ollama, Odysseus Chat |
+| Current status | Working local developer tool v0.2.0 |
+| Publication approval | Approved in Step 11B (no credentials or local tokens exposed) |
 
-## PRJ-05 — CNN vs MLP classification experiment
+## PRJ-05 — UneBil
 
-| Field | Draft value |
+| Field | Verified value |
 | --- | --- |
-| Project title | CNN vs MLP classification experiment (working title) |
-| Short bubble preview | TBD |
-| Detailed description | TBD |
-| Problem statement | TBD |
-| Solution | TBD |
-| Personal contribution | TBD |
-| Technologies | TBD |
-| Results | TBD |
-| Screenshots | TBD |
-| Repository link | TBD |
-| Current status | TBD, candidate listing only |
-| Publication approval | Pending |
-
-## PRJ-06 — RNN and LSTM learning project
-
-| Field | Draft value |
-| --- | --- |
-| Project title | RNN and LSTM learning project (working title) |
-| Short bubble preview | TBD |
-| Detailed description | TBD |
-| Problem statement | TBD |
-| Solution | TBD |
-| Personal contribution | TBD |
-| Technologies | TBD |
-| Results | TBD |
-| Screenshots | TBD |
-| Repository link | TBD |
-| Current status | TBD, candidate listing only |
-| Publication approval | Pending |
+| Project title | UneBil |
+| Repository link | `https://github.com/ibrashov/UneBil` (Public) |
+| Category | AI-Assisted Mobile Learning Application |
+| Technologies | Flutter, Dart, Node.js, Express 5, REST API, flutter_local_notifications, shared_preferences, timezone |
+| Current status | Android prototype & Node.js backend; iOS config prepared |
+| Publication approval | Approved in Step 11B (live backend uptime and App Store/Play release not claimed) |

@@ -1,8 +1,8 @@
 # Manga Bubble Portfolio
 
-An interactive manga-inspired personal portfolio for KBTU Software Engineering TSIS #01, Vibe-Coded Personal Website. Bubble navigation and internal pages are available in English, Russian and Kazakh.
+An interactive manga-inspired personal portfolio for KBTU Software Engineering TSIS #01, Vibe-Coded Personal Website. Bubble navigation, confirmed personal content of Ibrashov Anuar, and five approved project case studies are available in English, Russian and Kazakh.
 
-Steps 10–11 provide nine internal sections and six candidate project pages per language. The local review build has 48 localized pages and one root entry. Personal and project details still require owner confirmation.
+Step 11B provides nine internal sections and five owner-approved project pages per language (45 localized HTML pages and one root entry, 46 HTML documents total). The global header removes the redundant Home menu item and keeps the `Manga Bubble Portfolio` wordmark as the localized homepage link.
 
 ## Run the local preview
 

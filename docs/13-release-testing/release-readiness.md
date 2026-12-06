@@ -1,17 +1,14 @@
-# Release readiness
+# Release readiness (Updated after Step 11B)
 
-**Local audit candidate available. Public release and submission remain blocked.**
+**Local Step 11B personal portfolio build is verified in Edge and Chrome. Public release and university submission remain open pending owner acceptance, independent user testing, InfinityFree deployment, and final submission packaging.**
 
 | Gate | Present outcome | Required next evidence |
 | --- | --- | --- |
-| Application and package | 49 physical HTML documents and ten shared assets. Build, exact case-sensitive manifest and local preview checked | Archive the final owner-approved bundle and revision |
-| Owner content | Approved site design and working candidate project titles available. Mandatory factual portfolio entries and current contact pending | Approve the introduction, KBTU attendance and major, previous school, coursework, achievement/activity and future-plan records, projects or skills evidence, contact and all three translations |
-| Independent testing | Protocol and blank results form prepared | At least one genuine participant's results, recorded defects and correction evidence |
-| Hosted release | Upload inventory, MIME contingency and rollback procedure prepared | Authorized InfinityFree publication and actual HTTPS, direct URLs, asset MIME, console, 404 and mobile checks |
-| Student evidence | Requirements traceability, audit and historical AI records available | Verify at least six complete AI exchanges and three accepted, one corrected and one rejected decisions. Assemble all required submission files and the 400–600 word reflection |
-| Remaining local quality coverage | Synthetic high refresh and local Chromium testing complete. Lighthouse mobile, physical hardware, screen readers and other engines remain open | Run three cold Lighthouse mobile audits and complete available physical and non-Chromium checks |
-| Historical checkpoint | Step 09 commit identified. Expected tag remains absent without a conclusive link to the final approval | Confirm exact owner-approved historical revision or preserve the final authorized release archive |
+| Application and package | 46 physical HTML documents (`45` localized + `1` root) and `10` shared assets (`56` files total). Obsolete candidate routes removed cleanly | Archive the final owner-approved bundle and commit/tag |
+| Owner content | Confirmed profile of `Ibrashov Anuar`, KBTU `Information Systems`, `178 Lyceum` & `University School SITE`, 5 approved projects (`PRJ-02` private status respected), verified skills, activities, future plans, GitHub/LinkedIn, Privacy, and streamlined header in EN/RU/KK | Final owner review and acceptance of Step 11B wording and visuals |
+| Independent testing | Protocol and blank results form prepared | At least one genuine participant's results, recorded defects, and correction evidence |
+| Hosted release | Upload inventory (`56` files), MIME contingency, and rollback procedure prepared | Authorized InfinityFree HTTPS publication and live route/asset/404/mobile checks |
+| Student evidence | Requirements traceability, audit, and Step 11B prompt/response records available | Verify 6+ complete AI exchanges, record student decisions/rationale, and assemble `01_Report.pdf`, `02_Source`, `03_AI_Evidence.pdf`, `04_Demo.txt`, and 400–600 word reflection |
+| Remaining local quality coverage | Local Edge, Chrome (including native 200% zoom and `axe-core`), and Section 29 checks verified | Lighthouse mobile audit, physical 144 Hz hardware, and screen-reader AT checks |
 
-Optional portraits and personal dates can remain omitted. The campus art and neutral emblem are already presented in the approved design. Real names and claims, project screenshots and repository links, and public contact destinations require explicit publication approval. Every newly approved entry needs English, Russian and Kazakh wording, including any accessibility labels.
-
-[Assignment compliance](../12-final-audit/assignment-compliance-matrix.md) · [Owner content](../10-internal-pages/owner-content-checklist.md) · [Deployment guide](../14-deployment/deployment-guide.md)
+[Assignment compliance](../12-final-audit/assignment-compliance-matrix.md) · [Step 11B verification](../11-owner-content/verification.md) · [Remaining requirements](../11-owner-content/remaining-content-requirements.md) · [Deployment guide](../14-deployment/deployment-guide.md)
