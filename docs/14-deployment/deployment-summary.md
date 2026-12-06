@@ -1,0 +1,21 @@
+# Step 14 — InfinityFree HTTPS Deployment Summary
+
+- **Public HTTPS URL:** `https://anuar-portfolio.infinityfreeapp.com/`
+- **Localized Entry URLs:**
+  - English: `https://anuar-portfolio.infinityfreeapp.com/en/`
+  - Russian: `https://anuar-portfolio.infinityfreeapp.com/ru/`
+  - Kazakh: `https://anuar-portfolio.infinityfreeapp.com/kk/`
+- **Hosting Provider & Plan:** InfinityFree Free Hosting (`$0`, account `if0_43625768`, status `Active`)
+- **Document Root:** `/htdocs/`
+- **Upload Method:** InfinityFree Web File Manager (`filemanager.ai`) — Zip & Extract of `dist/` (56 files, `1,229,290` bytes) + `.htaccess` (`AddType text/javascript .mjs` + HTTP-to-HTTPS redirect)
+- **HTTPS & MIME Verification:**
+  - Valid HTTPS connection (`200 OK`, no certificate warnings).
+  - `bubble-preview.mjs`, `bubble-physics.mjs`, `bubble-simulation.mjs` all served with `Content-Type: text/javascript` and zero console/MIME errors.
+- **Hosted Functional Verification:**
+  - Autonomous floating of all 8 bubbles on load before any click.
+  - Bubble drag, collision, in-place preview open/close, and immediate autonomous floating after returning via the `Manga Bubble Portfolio` wordmark.
+  - Verified `/en/`, `/ru/`, `/kk/`, and project pages (`/en/projects/ai-video-production-pipeline/`, `/en/projects/ai-clip-finder/`).
+  - Mobile viewport `375x812`: zero horizontal overflow.
+- **Remaining Limitations / University Items:**
+  - InfinityFree free hosting uses a browser security challenge requiring JavaScript and cookies for first-time visitors.
+  - Independent manual user testing (`docs/13-release-testing/independent-user-test-template.md`) remains pending owner-provided participant feedback.
