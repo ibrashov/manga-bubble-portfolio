@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <radialGradient id="sakura-bubble-bg" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#F3E6FC" stop-opacity="0.94"/>
+      <stop offset="82%" stop-color="#E5D4F8" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#B99BDC" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="sakura-petal-fill" x1="50%" y1="18%" x2="50%" y2="50%">
+      <stop offset="0%" stop-color="#F6D8FA"/>
+      <stop offset="100%" stop-color="#C7A0EC"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="44" fill="url(#sakura-bubble-bg)" stroke="#402A54" stroke-width="4.5"/>
+  <circle cx="50" cy="50" r="40" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+  <g fill="url(#sakura-petal-fill)" stroke="#68498B" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M50 47 C39 36 35 23 44 17 L50 23 L56 17 C65 23 61 36 50 47 Z"/>
+    <path d="M50 47 C39 36 35 23 44 17 L50 23 L56 17 C65 23 61 36 50 47 Z" transform="rotate(72 50 50)"/>
+    <path d="M50 47 C39 36 35 23 44 17 L50 23 L56 17 C65 23 61 36 50 47 Z" transform="rotate(144 50 50)"/>
+    <path d="M50 47 C39 36 35 23 44 17 L50 23 L56 17 C65 23 61 36 50 47 Z" transform="rotate(216 50 50)"/>
+    <path d="M50 47 C39 36 35 23 44 17 L50 23 L56 17 C65 23 61 36 50 47 Z" transform="rotate(288 50 50)"/>
+  </g>
+  <circle cx="50" cy="50" r="8" fill="#FFF2FF" stroke="#68498B" stroke-width="2.8"/>
+  <path d="M23 32 A31 31 0 0 1 39 18" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" opacity="0.92"/>
+  <circle cx="19" cy="41" r="2.6" fill="#FFFFFF" opacity="0.88"/>
+</svg>

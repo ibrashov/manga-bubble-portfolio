@@ -59,6 +59,9 @@ await writePage('', `<!doctype html>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
     <title>Open Manga Bubble Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=1.0.3">
+    <link rel="icon" href="/favicon.ico?v=1.0.3" sizes="any">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=1.0.3">
     <meta http-equiv="refresh" content="0; url=${homeUrl}">
   </head>
   <body><main><h1>Manga Bubble Portfolio</h1><p><a href="${homeUrl}">Open the portfolio</a></p></main></body>
@@ -78,5 +81,8 @@ const images = new URL('images/', assets);
 await mkdir(images, { recursive: true });
 for (const name of ['manga-campus-desktop.webp', 'manga-campus-mobile.webp']) {
   await copyFile(new URL(`../src/assets/images/${name}`, import.meta.url), new URL(name, images));
+}
+for (const name of ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png']) {
+  await copyFile(new URL(`../src/assets/${name}`, import.meta.url), new URL(name, output));
 }
 console.log(`Built ${supportedLocales.length * localizedPages.length + 1} static HTML files in dist/.`);

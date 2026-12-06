@@ -47,7 +47,13 @@ export function renderBubbleHub({ content, t, url, escapeHtml }) {
     + '<svg viewBox="0 0 64 50"><path d="M26 7c0 12 6 18 18 19-12 1-18 7-18 19-1-12-7-18-19-19 12-1 18-7 19-19Zm23-3c0 5 2 8 8 8-6 1-8 4-8 9-1-5-4-8-9-9 5 0 8-3 9-8Z"/></svg>'
     + '</div>';
   const motion = '<button class="motion-control" type="button" data-motion-control hidden'
-    + ' data-pause="' + t('motion.pause') + '" data-resume="' + t('motion.resume') + '">' + t('motion.pause') + '</button>';
+    + ' data-pause="' + t('motion.pause') + '" data-resume="' + t('motion.resume') + '"'
+    + ' aria-label="' + t('motion.pause') + '" aria-pressed="false">'
+    + '<svg class="motion-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path class="icon-pause" d="M7.2 5v10M12.8 5v10"/>'
+    + '<path class="icon-play" d="M6.8 4.8 15.2 10l-8.4 5.2Z"/>'
+    + '</svg>'
+    + '<span class="motion-label">' + t('motion.pause') + '</span></button>';
   return accents + '<div class="bubble-layout" data-bubble-layout>' + motion + '<nav aria-label="' + t('nav.bubbles') + '">'
     + '<ul class="bubble-hub">' + links.join('\n') + '</ul></nav>'
     + '<section id="bubble-preview" class="bubble-preview" hidden></section>'

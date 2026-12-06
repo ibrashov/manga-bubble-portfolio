@@ -99,6 +99,13 @@ a {
 .title-mark { width: 1.35em; height: 1.35em; flex: none; color: var(--chrome-accent); transition: transform var(--motion-micro) var(--ease-manga); }
 .site-title:hover .title-mark { transform: rotate(-6deg) scale(1.06); }
 .header-tools { display: flex; align-items: center; gap: .65rem; }
+
+@media (max-width: 24rem) {
+  .site-header .container { gap: .25rem; }
+  .site-title { min-width: 0; font-size: clamp(13px, 4.3vw, .96rem); }
+  .header-tools { gap: .25rem; flex: none; }
+  :is(.section-menu, .locale-menu) > summary { padding-inline: .2rem; font-size: clamp(12.5px, 3.8vw, .88rem); }
+}
 .wide-navigation { display: none; }
 
 .locale-code {
@@ -242,15 +249,20 @@ a {
   }
 
   .home-page .bubble:not(.profile .bubble) .bubble-label {
-    font-size: clamp(.66rem, 13.5cqi, 1.35rem);
+    font-size: clamp(9.5px, 13cqi, 1.35rem);
   }
 
   .home-page .bubble-projects .bubble-label {
-    font-size: clamp(.92rem, 17.5cqi, 1.75rem);
+    font-size: clamp(11px, 17cqi, 1.75rem);
   }
 
-  .home-page .bubble-achievements .bubble-label {
-    font-size: clamp(.64rem, 11.6cqi, 1.15rem);
+  .home-page .bubble-achievements .bubble-label,
+  .home-page .bubble-activities .bubble-label {
+    font-size: clamp(8.5px, 11.4cqi, 1.15rem);
+  }
+
+  .home-page .bubble-education .bubble-label {
+    font-size: clamp(8.5px, 11.6cqi, 1.15rem);
   }
 }
 
@@ -316,9 +328,9 @@ h1, h2 {
 .bubble-hub {
   display: block;
   position: relative;
-  width: min(100%, 30rem);
+  width: min(100%, 27rem);
   margin-inline: auto;
-  aspect-ratio: 10 / 18.2;
+  aspect-ratio: 10 / 17.6;
 }
 
 .bubble-hub li,
@@ -335,14 +347,14 @@ h1, h2 {
   will-change: translate;
 }
 
-.bubble-hub .profile { --x: 52%; --y: 47%; --size: 42%; }
-.bubble-skills { --x: 22%; --y: 16%; --size: 27%; }
-.bubble-projects { --x: 77%; --y: 25%; --size: 31%; }
-.bubble-achievements { --x: 17%; --y: 35%; --size: 27%; }
-.bubble-activities { --x: 18%; --y: 66%; --size: 27%; }
-.bubble-future { --x: 83%; --y: 64%; --size: 28%; }
-.bubble-contact { --x: 40%; --y: 86%; --size: 26%; }
-.bubble-education { --x: 72%; --y: 85%; --size: 28%; }
+.bubble-hub .profile { --x: 50%; --y: 48%; --size: 38%; }
+.bubble-skills { --x: 24%; --y: 16%; --size: 26%; }
+.bubble-projects { --x: 76%; --y: 24%; --size: 29.5%; }
+.bubble-achievements { --x: 18%; --y: 38%; --size: 26.5%; }
+.bubble-activities { --x: 21%; --y: 68%; --size: 26.5%; }
+.bubble-future { --x: 80%; --y: 63%; --size: 27%; }
+.bubble-contact { --x: 37%; --y: 86%; --size: 25%; }
+.bubble-education { --x: 70%; --y: 85%; --size: 27%; }
 
 .bubble-hub > li {
   --soap: #e1d1ff;
@@ -452,14 +464,14 @@ h1, h2 {
 }
 
 .profile .bubble-label {
-  font-size: clamp(.95rem, 8.8cqi, 2.05rem);
+  font-size: clamp(12.5px, 8.6cqi, 2.05rem);
   line-height: 1.04;
 }
 
 .profile .bubble-role {
   position: relative;
   padding-inline: .35em;
-  font: 650 clamp(.68rem, 4.3cqi, .98rem)/1.14 system-ui, sans-serif;
+  font: 650 clamp(9px, 4.3cqi, .98rem)/1.14 system-ui, sans-serif;
   letter-spacing: 0;
   color: var(--ink-muted);
   text-wrap: balance;
@@ -481,6 +493,14 @@ h1, h2 {
     padding: 12px 10px;
     background-image: url("images/manga-campus-mobile.webp");
     background-position: 37% center;
+  }
+  .bubble {
+    gap: .16em;
+    padding: .22rem;
+  }
+  .bubble:not(.profile .bubble) .section-icon {
+    width: clamp(14px, 24cqi, 1.35em);
+    height: clamp(14px, 24cqi, 1.35em);
   }
 }
 

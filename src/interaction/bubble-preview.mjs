@@ -1,4 +1,4 @@
-import { mountBubblePhysics } from './bubble-physics.mjs?v=1.0.2';
+import { mountBubblePhysics } from './bubble-physics.mjs?v=1.0.3';
 
 const layout = document.querySelector('[data-bubble-layout]');
 const panel = layout.querySelector('.bubble-preview');

@@ -25,7 +25,8 @@ const approvedExternalLinks = new Set([
 const assetPaths = [
   '/assets/site.css', '/assets/internal-pages.css', '/assets/bubble-preview.css', '/assets/bubble-motion.css',
   '/assets/bubble-preview.mjs', '/assets/bubble-physics.mjs', '/assets/bubble-drag.mjs', '/assets/bubble-simulation.mjs', '/assets/page-motion.mjs',
-  '/assets/images/manga-campus-desktop.webp', '/assets/images/manga-campus-mobile.webp'
+  '/assets/images/manga-campus-desktop.webp', '/assets/images/manga-campus-mobile.webp',
+  '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'
 ];
 
 function entries(value, prefix = '') {
@@ -120,7 +121,7 @@ test('The preview serves 46 UTF-8 documents with complete equivalent routes, met
       if (link === '#main') assert.match(html, /id="main"/);
       else if (link.startsWith('https://')) {
         assert.ok(approvedExternalLinks.has(link), 'Only owner-approved external links allowed: ' + link);
-      } else if (link !== 'data:,') {
+      } else {
         const normalized = link.split('?')[0];
         assert.ok(expected.has(link) || assetPaths.includes(normalized), 'Canonical, case-sensitive path: ' + link);
         links.add(normalized);
@@ -191,7 +192,7 @@ test('The preview serves 46 UTF-8 documents with complete equivalent routes, met
   for (const path of assetPaths) {
     const bytes = await check(path);
     const suffix = path.split('.').at(-1);
-    if (suffix === 'webp') continue;
+    if (['webp', 'ico', 'png'].includes(suffix)) continue;
     const code = decoder.decode(bytes);
     const references = suffix === 'mjs'
       ? [...code.matchAll(/\bfrom\s+['"]([^'"]+)['"]/g)]

@@ -58,9 +58,11 @@ export function renderPage({ locale, page, strings, content }) {
     <meta name="description" content="${description}">
     <title>${isHome ? title : `${title} | ${t('site.title')}`}</title>
     ${alternateLinks}
-    <link rel="stylesheet" href="/assets/site.css?v=1.0.2">
-    ${isHome ? '<link rel="stylesheet" href="/assets/bubble-preview.css?v=1.0.2">\n    <link rel="stylesheet" href="/assets/bubble-motion.css?v=1.0.2">\n    <script type="module" src="/assets/bubble-preview.mjs?v=1.0.2"></script>' : '<link rel="stylesheet" href="/assets/internal-pages.css?v=1.0.2">\n    <script type="module" src="/assets/page-motion.mjs?v=1.0.2"></script>'}
-    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/assets/site.css?v=1.0.3">
+    ${isHome ? '<link rel="stylesheet" href="/assets/bubble-preview.css?v=1.0.3">\n    <link rel="stylesheet" href="/assets/bubble-motion.css?v=1.0.3">\n    <script type="module" src="/assets/bubble-preview.mjs?v=1.0.3"></script>' : '<link rel="stylesheet" href="/assets/internal-pages.css?v=1.0.3">\n    <script type="module" src="/assets/page-motion.mjs?v=1.0.3"></script>'}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=1.0.3">
+    <link rel="icon" href="/favicon.ico?v=1.0.3" sizes="any">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=1.0.3">
   </head>
   <body class="${isHome ? 'home-page' : 'inner-page'}">
     <a class="skip-link" href="#main">${t('nav.skip')}</a>

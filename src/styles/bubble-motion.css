@@ -2,6 +2,9 @@
   position: absolute;
   inset: .5rem 1rem auto auto;
   z-index: 8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: 44px;
   padding: .42rem .75rem;
   border: 1px solid #edcfff;
@@ -13,6 +16,11 @@
   transition: background-color 150ms ease, box-shadow 150ms ease;
 }
 .motion-control:hover { background: #54316d; }
+.motion-control[hidden] { display: none; }
+.motion-icon { display: none; width: 1.15rem; height: 1.15rem; flex: none; }
+.motion-control[aria-pressed="false"] .icon-play,
+.motion-control[aria-pressed="true"] .icon-pause { display: none; }
+
 [data-motion="running"] .bubble,
 [data-draggable="true"] .bubble { cursor: grab; user-select: none; -webkit-user-select: none; touch-action: none; }
 [data-motion="running"] .bubble:active,
@@ -23,10 +31,27 @@
 }
 
 @media (max-width: 45.99rem) {
+  .bubble-layout:has([data-motion-control]:not([hidden])) {
+    padding-top: 3.1rem;
+  }
   .motion-control {
-    inset: .4rem .5rem auto auto;
-    padding: .35rem .6rem;
-    font-size: .74rem;
+    inset: .15rem .25rem auto auto;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px #2818373d;
+  }
+  .motion-icon {
+    display: block;
+  }
+  .motion-label {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 

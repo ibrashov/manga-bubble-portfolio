@@ -1,5 +1,5 @@
-import { clampCenterToBounds, createSimulation } from './bubble-simulation.mjs?v=1.0.2';
-import { bindBubbleDrag } from './bubble-drag.mjs?v=1.0.2';
+import { clampCenterToBounds, createSimulation } from './bubble-simulation.mjs?v=1.0.3';
+import { bindBubbleDrag } from './bubble-drag.mjs?v=1.0.3';
 
 const pauseKey = 'manga-bubble-motion-paused';
 
@@ -75,9 +75,10 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
 
   function computeBounds(sceneBounds) {
     if (sceneBounds.width < 680) {
+      const topMargin = !control.hidden ? 56 : 10;
       return {
         left: 6,
-        top: 10,
+        top: topMargin,
         right: Math.max(80, sceneBounds.width - 6),
         bottom: Math.max(120, sceneBounds.height - 10)
       };
@@ -98,8 +99,8 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
     const isAbout = sectionId === 'about';
     const isContact = sectionId === 'contact';
     if (availW < 450) {
-      const maxSceneDiameter = Math.min(availW - 4, availH - 8);
-      const desired = isProjects ? 375 : isAbout ? 368 : isContact ? 315 : 340;
+      const maxSceneDiameter = Math.min(availW - 12, availH - 16);
+      const desired = isProjects ? 368 : isAbout ? 360 : isContact ? 310 : 336;
       const diameter = Math.max(240, Math.min(desired, maxSceneDiameter));
       return diameter / 2;
     }
@@ -295,7 +296,12 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   function sync() {
     const supported = isMotionSupported();
     control.hidden = !supported;
-    control.textContent = userPaused ? control.dataset.resume : control.dataset.pause;
+    const labelText = userPaused ? control.dataset.resume : control.dataset.pause;
+    const labelEl = control.querySelector('.motion-label');
+    if (labelEl) labelEl.textContent = labelText;
+    else control.textContent = labelText;
+    control.setAttribute('aria-label', labelText);
+    control.setAttribute('aria-pressed', userPaused ? 'true' : 'false');
     const autonomous = isAutonomousRunning();
     layout.dataset.motion = autonomous
       ? 'running'
@@ -640,6 +646,7 @@ export function mountBubblePhysics(layout, triggers, { onContentReveal, onTransi
   const observer = new ResizeObserver(refresh);
   observer.observe(scene);
   if (hub) observer.observe(hub);
+  window.visualViewport?.addEventListener('resize', refresh);
   refresh();
 
   function getDiagnostics() {

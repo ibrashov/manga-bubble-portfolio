@@ -62,12 +62,20 @@ test('Step 14B: responsive spatial geometry, relative ordering, and zero clippin
     [600, 960, true],
     [430, 932, true],
     [414, 896, true],
+    [412, 915, true],
+    [393, 873, true],
     [390, 844, true],
     [375, 812, true],
+    [375, 667, true],
     [360, 800, true],
+    [360, 780, true],
+    [360, 640, true],
+    [340, 720, true],
     [320, 640, true],
+    [320, 568, true],
     [844, 390, true],
-    [812, 375, true]
+    [812, 375, true],
+    [640, 360, true]
   ];
 
   for (const locale of supportedLocales) {
@@ -85,11 +93,19 @@ test('Step 14B: responsive spatial geometry, relative ordering, and zero clippin
         }).map((el) => el.textContent.trim());
         const footerRect = document.querySelector('.site-footer').getBoundingClientRect();
         const sceneRect = document.querySelector('.manga-scene').getBoundingClientRect();
+        const ctrlRect = document.querySelector('[data-motion-control]').getBoundingClientRect();
+        const ctrlHit = [...document.querySelectorAll('button[data-bubble]')].filter((b) => {
+          const r = b.getBoundingClientRect();
+          return !(ctrlRect.right <= r.left || ctrlRect.left >= r.right || ctrlRect.bottom <= r.top || ctrlRect.top >= r.bottom);
+        }).map((b) => b.dataset.bubble);
+        const profileIsLargest = diag.bodies.filter((b) => b.id !== 'about').every((b) => map.about.radius > b.radius);
         return {
           overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
           layoutMode: diag.layoutMode,
           bodyCount: diag.bodyCount,
           clipped,
+          ctrlHit,
+          profileIsLargest,
           footerOverlap: sceneRect.bottom > footerRect.top + 1,
           relativeOrder: {
             profileCentered: map.about.x > map.achievements.x && map.about.x < map.future.x && map.about.y > map.skills.y && map.about.y < map.education.y,
@@ -108,6 +124,8 @@ test('Step 14B: responsive spatial geometry, relative ordering, and zero clippin
       assert.equal(check.layoutMode, 'spatial', `${label} stays spatial`);
       assert.equal(check.bodyCount, 8, `${label} has 8 bodies`);
       assert.deepEqual(check.clipped, [], `${label} label clipping`);
+      assert.deepEqual(check.ctrlHit, [], `${label} motion control bubble overlap`);
+      assert.equal(check.profileIsLargest, true, `${label} Profile remains largest`);
       assert.equal(check.footerOverlap, false, `${label} footer not covered by scene`);
       for (const [rule, ok] of Object.entries(check.relativeOrder)) {
         assert.equal(ok, true, `${label} spatial order ${rule}`);
@@ -291,7 +309,52 @@ test('Step 14B: scrolling, multi-touch pinch/cancel safety, orientation/resize, 
   const kkHome1 = await page.center('button[data-bubble="projects"]');
   assert.ok(Math.hypot(kkHome1.x - kkHome0.x, kkHome1.y - kkHome0.y) > 0.2, 'Mobile wordmark return in Kazakh restores autonomous floating');
 
-  // 5. Pause and resume on mobile
+  // 5. Compact pause/resume control and scaled Kazakh text at 393x873 & 320x568
+  await page.viewport(393, 873, true);
+  await page.navigate('/kk/');
+  const kkCompact = await page.evaluate(() => {
+    const ctrl = document.querySelector('[data-motion-control]');
+    const r = ctrl.getBoundingClientRect();
+    return { w: Math.round(r.width), h: Math.round(r.height), label: ctrl.getAttribute('aria-label') };
+  });
+  assert.ok(kkCompact.w >= 44 && kkCompact.w <= 46, `Mobile motion icon compact width=${kkCompact.w}`);
+  assert.ok(kkCompact.h >= 44 && kkCompact.h <= 46, `Mobile motion icon compact height=${kkCompact.h}`);
+  await touchTap(page, await page.center('button[data-bubble="projects"]'));
+  await previewPhase(page, 'open');
+  const kkPreviewShape = await page.evaluate(() => {
+    const p = document.querySelector('#bubble-preview');
+    const r = p.getBoundingClientRect();
+    return { br: getComputedStyle(p).borderRadius, diff: Math.abs(r.width - r.height) };
+  });
+  assert.equal(kkPreviewShape.br, '50%');
+  assert.ok(kkPreviewShape.diff <= 1.5, 'Expanded preview remains circular on 393x873');
+  await touchTap(page, await page.center('#bubble-preview .preview-close'));
+  await until(() => page.evaluate(() => document.querySelector('#bubble-preview').hidden), Boolean, 'Close 393x873 preview');
+
+  // Address-bar viewport height shrink simulation preserves spatial mode cleanly
+  await page.viewport(393, 760, true);
+  await wait(160);
+  assert.equal(await page.evaluate(() => window.__bubbleDiagnostics().layoutMode), 'spatial');
+
+  // Text scaling at 20px keeps Kazakh bubbles unclipped and header overflow <= 1 on 320x568
+  await page.viewport(320, 568, true);
+  await page.evaluate(() => { document.documentElement.style.fontSize = '20px'; window.dispatchEvent(new Event('resize')); });
+  await wait(160);
+  const scaledKk = await page.evaluate(() => ({
+    ovf: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+    clipped: [...document.querySelectorAll('.bubble-label')].filter((el) => {
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      const b = el.closest('.bubble').getBoundingClientRect();
+      return [...range.getClientRects()].some((cr) => cr.left < b.left || cr.right > b.right);
+    }).length
+  }));
+  assert.ok(scaledKk.ovf <= 1, `320x568 font=20px overflow=${scaledKk.ovf}`);
+  assert.equal(scaledKk.clipped, 0, '320x568 font=20px zero Kazakh label clipping');
+  await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
+  await page.viewport(390, 844, true);
+
+  // 6. Pause and resume on mobile
   await page.click('[data-motion-control]');
   const paused = await page.evaluate(() => window.__bubbleDiagnostics());
   assert.equal(paused.continuousMotionRunning, false);
@@ -300,7 +363,7 @@ test('Step 14B: scrolling, multi-touch pinch/cancel safety, orientation/resize, 
   const resumed = await page.evaluate(() => window.__bubbleDiagnostics());
   assert.equal(resumed.continuousMotionRunning, true);
 
-  // 6. Reduced motion respected on mobile
+  // 7. Reduced motion respected on mobile
   await page.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
   await page.reload();
   const reduced = await page.evaluate(() => window.__bubbleDiagnostics());
