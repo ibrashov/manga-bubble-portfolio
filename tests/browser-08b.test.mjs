@@ -1,13 +1,16 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { spawn } from 'node:child_process';
+import { mkdtemp } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
-const EDGE_PATH = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
-const BASE_URL = 'http://127.0.0.1:4210';
+const EDGE_PATH = process.env.EDGE_PATH || 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
+const BASE_URL = process.env.TEST_BASE_URL || 'http://127.0.0.1:4216';
 
 async function launchEdge(port = 9234) {
-  const userDataDir = `C:\\Users\\Ануар\\.gemini\\antigravity\\brain\\931837b2-1c1b-4fd5-9fba-04bcb25f4622\\scratch\\edge-profile-${port}-${Date.now()}`;
+  const userDataDir = await mkdtemp(join(tmpdir(), 'manga-08b-edge-'));
   const proc = spawn(EDGE_PATH, [
     '--headless=new',
     `--remote-debugging-port=${port}`,
