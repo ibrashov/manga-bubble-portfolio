@@ -97,3 +97,18 @@ Passed the build, 12 simulation checks, four existing Edge suites, three new reg
 The owner subsequently reported the same symptom while using port 4210 because port 4216 was unavailable. Direct HTTP requests showed that 4210 served the current files through Python's standard static server without a cache policy. The owner's earlier browser cache state remains unverified. Restored port 4216 and added `scripts/preview.py` so local preview consistently serves the current build with `no-store`, including after conditional requests. All 21 asset responses matched the build. An isolated browser run again observed first-load movement and movement after header and history returns.
 
 The owner rejected the Step 09C motion and requested a rollback. Restored the interaction controllers to v0.5.1-physics-stable and the styles to the saved Step 09B build. The build and both local URLs responded successfully. The owner-reported startup stall on Step 09B remains open. Earlier results are historical evidence.
+
+
+## 2026-12-06 — Steps 10–11 internal pages and trilingual portfolio
+
+The coordinated stage brief records the owner's 10/10 homepage acceptance. The expected `v0.6.0-premium-homepage` tag was absent locally. Codex captured and tested the pre-change `main` build at `8254342` and kept the physics controllers byte-identical.
+
+Implemented nine internal sections, a numbered project catalogue and six case-study pages per locale. Physical EN, RU and KK routes share templates, assets and stable project IDs. The native language selector preserves the current page, and the existing Projects preview links to all six case studies. Recorded [internal-page implementation](10-internal-pages/implementation-summary.md), [localization architecture](11-localization/localization-architecture.md), [verification and measurements](11-localization/verification.md), and the [exact prompt](ai-evidence/10-11-internal-pages-localization-prompt.md).
+
+Verified the local production build and localized browser paths. The synthetic 144 Hz Forward-drag check also failed on the preserved pre-change build. The owner checklist records the unconfirmed major, high school, academic affiliation, coursework and other portfolio details. Owner review, final quality checks and deployment are pending.
+
+## 2026-12-06 — Steps 12–13 final technical audit and release testing
+
+Compared local and remote checkpoint evidence, identified the Step 09 comparison revision and documented the unresolved relationship between the expected historical tag and the latest owner acceptance. Reproduced the 144 Hz Forward-drag test's mixed-clock artifact, synchronized its synthetic frame scheduling to native pointer time and retained the original displacement threshold. The production physics modules and reviewed visual design were preserved.
+
+Passed 32 tests in the Edge run and 11 in Chrome. Verified the clean 59-file SHA-256 inventory, exact routes, Chrome's native 200% zoom, keyboard focus, touch emulation, axe-core and local performance. Saved the [assignment matrix](12-final-audit/assignment-compliance-matrix.md), [technical results](13-release-testing/test-results.md), [diagnosis](13-release-testing/defect-register.md), [performance report](13-release-testing/performance-report.md), [agentic review](12-final-audit/agentic-review.md), [independent-user protocol](13-release-testing/independent-user-test-template.md) and [deployment instructions](14-deployment/deployment-guide.md). Owner-approved content, independent feedback, final submission evidence and live hosting remain pending.

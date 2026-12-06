@@ -1,0 +1,11 @@
+# InfinityFree deployment guide
+
+Proceed after owner approval and separate deployment authorization. Use the exact [inventory](deployment-file-inventory.md). The artifact runs from the web root without a backend.
+
+1. Prepare a clean copy of the approved source. Record its revision or archive checksum. Run `npm.cmd run build` and the [test plan](../13-release-testing/test-plan.md). Save an archive and SHA-256 inventory of the approved payload. Preserve a separate source backup and, if replacing a site, download the current `htdocs` and host settings.
+2. Select the free InfinityFree subdomain. The provider documents a system certificate for free subdomains. Verify the actual hostname and certificate before launch. [InfinityFree HTTPS documentation](https://forum.infinityfree.com/t/how-to-get-free-ssl-https-on-infinityfree/49323/)
+3. Upload the contents of `dist/` with File Manager or the documented FTP method into the domain's `htdocs`. Keep the root, locale directories and assets together. Compare the uploaded set with the manifest and current provider limits. [FTP documentation](https://forum.infinityfree.com/t/how-to-upload-files-with-ftp/49306) · [Upload limits](https://forum.infinityfree.com/t/why-are-my-files-deleted-after-uploading-them/49310/)
+4. Check direct and reloaded Home and project URLs in all languages. Each ES module must return JavaScript content and correct bytes. If an existing module returns a wrong MIME type, the host administrator documents `AddType text/javascript .mjs` in `.htaccess` as a hosted contingency. Verify the header and actual behavior after any host change. [Module MIME guidance](https://forum.infinityfree.com/t/module-js/102693)
+5. Run the hosted checklist for language switches, assets, 404 behavior, keyboard and mobile navigation, motion, mixed content, console/request failures and privacy. Save actual URL, date, revision, screenshots and remaining differences. Complete the launch checkpoint and reflection.
+
+For rollback, restore the previously archived files and host configuration to the same web root. Remove only paths specific to the failed release. Recheck HTTPS, every locale entry, a project detail, module MIME and a missing URL. Record what was restored and why. For a first launch, keep the launch marked incomplete until a corrected upload passes.

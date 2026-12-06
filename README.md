@@ -1,19 +1,26 @@
 # Manga Bubble Portfolio
 
-An interactive manga-inspired personal portfolio for KBTU Software Engineering TSIS #01, Vibe-Coded Personal Website. The planned experience uses bubble navigation with Kazakh, Russian and English content.
+An interactive manga-inspired personal portfolio for KBTU Software Engineering TSIS #01, Vibe-Coded Personal Website. Bubble navigation and internal pages are available in English, Russian and Kazakh.
 
-Step 04 provides the local functional prototype v0.1.0. It uses static links and draft English content. Teacher review and publication approval are pending.
+Steps 10–11 provide nine internal sections and six candidate project pages per language. The local review build has 48 localized pages and one root entry. Personal and project details still require owner confirmation.
 
-## Run the prototype
+## Run the local preview
 
 Use Node.js 22 or later and Python 3. No package installation is needed. From the repository root in PowerShell:
 
 ```powershell
 npm.cmd run build
-python -m http.server 4173 --bind 127.0.0.1 --directory dist
+python scripts/preview.py
 ```
 
-Open [the local preview](http://127.0.0.1:4173/en/). Rebuild after editing content or styles. The build writes static HTML and CSS to `dist/`. The prototype contains development placeholders and is intended for local review.
+Open [English](http://127.0.0.1:4216/en/), [Russian](http://127.0.0.1:4216/ru/) or [Kazakh](http://127.0.0.1:4216/kk/). The preview serves the production `dist/` directory with `Cache-Control: no-store`. Rebuild after editing content or styles. The language selector retains the current section or project.
+
+With the preview running, run `node --test --test-isolation=none tests/localization.test.mjs tests/bubble-simulation.test.mjs` for route, translation and simulation checks. The browser suites use local Edge. Set `EDGE_PATH` or `TEST_BASE_URL` when needed. See the [Steps 10–11 verification](docs/11-localization/verification.md) for the browser command and evidence.
+
+- [Internal-page implementation](docs/10-internal-pages/implementation-summary.md) and [owner content checklist](docs/10-internal-pages/owner-content-checklist.md)
+- [Localization architecture](docs/11-localization/localization-architecture.md) and [route inventory](docs/11-localization/route-inventory.md)
+- [Assignment compliance](docs/12-final-audit/assignment-compliance-matrix.md), [technical test results](docs/13-release-testing/test-results.md), and [public release blockers](docs/13-release-testing/release-readiness.md)
+- [Independent test form](docs/13-release-testing/independent-user-test-template.md) and [InfinityFree deployment guide](docs/14-deployment/deployment-guide.md)
 
 - [Prototype implementation](docs/04-prototype/implementation-summary.md), [requirements status](docs/04-prototype/requirements-status.md), and [verification](docs/04-prototype/baseline-verification.md)
 

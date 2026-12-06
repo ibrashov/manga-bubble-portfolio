@@ -18,6 +18,20 @@
 - [Step 09A first-load & touchpad regression prompt](09a-regression-fix-prompt.md), [Antigravity response](09a-regression-fix-response.md), [root-cause analysis](../09-premium-design/09a-regression-fixes.md) and [Step 09A verification](../09-premium-design/09a-verification.md)
 - [Step 09B handover and exact redesign prompt](09b-major-redesign-prompt.md), [Codex response](09b-major-redesign-response.md), [design decisions](../09-premium-design/09b-design-decisions.md), [browser verification](../09-premium-design/09b-verification.md), [comparison captures](../09-premium-design/09b-before-after.md) and [browser recording](../09-premium-design/09b-browser-demonstration.mp4)
 - [Step 09C exact lifecycle prompt](09c-lifecycle-fix-prompt.md), [Codex response](09c-lifecycle-fix-response.md), [lifecycle diagnosis](../09-premium-design/09c-lifecycle-fix.md), [animation measurements](../09-premium-design/09c-animation-analysis.md), [verification](../09-premium-design/09c-verification.md) and [browser recording](../09-premium-design/09c-browser-demonstration.mp4)
+- [Steps 10–11 exact prompt](10-11-internal-pages-localization-prompt.md), [Codex response](10-11-internal-pages-localization-response.md), [internal-page verification](../10-internal-pages/verification.md), [localization verification](../11-localization/verification.md) and [browser demonstration](../11-localization/localized-portfolio-demo.mp4)
+- [Steps 12–13 exact prompt](12-13-final-audit-prompt.md), [Codex response](12-13-final-audit-response.md), [agentic review](../12-final-audit/agentic-review.md) and [release tests](../13-release-testing/test-results.md)
+
+## December 6, 2026 evidence audit
+
+| Stage group | Evidence present | Remaining verification |
+| --- | --- | --- |
+| Steps 01–04, planning through prototype | Dated log, planning, content and design prompts, exact initial implementation brief, first usable prototype tag and verification | Original response transcripts are not present for every prompt. Use available original exports for exact pairs |
+| Steps 05A–06B, design and image | Prompt and response records, Taste Skill experiment tag, Antigravity comparison and owner selection, asset provenance and tested captures | The Step 05C prompt is a summary. Validate exact experiment transcripts before selecting them for the graded package |
+| Steps 07–09C, implementation and debugging | Prompt/report pairs, tool handoff notes, test traces, before/after captures, real failure and rollback records | Check each proposed exchange against its source transcript. Exact tool-model versions are not known for every historical run |
+| Steps 10–11, content structures and localization | SHA-matched exact prompt, final Codex response, responsive and route evidence, browser walkthrough | Student reviews the output and records specific acceptance decisions |
+| Steps 12–13, audit and release verification | SHA-matched exact prompt, full Codex response, Chrome/Edge audit artifacts, timing diagnosis and structured agentic recommendations | Student records reasons and evidence for the graded accepted, corrected and rejected decisions |
+
+The repository distinguishes recorded exchanges, reports, first usable source and prompt summaries. Select at least six complete authentic exchanges for `03_AI_Evidence.pdf`. Where an exact reply is unavailable, obtain the original or choose another recorded exchange. Preserve unsuccessful attempts and clearly label any gaps. The development log supplies dates and tools where recorded. [Owner review form](../12-final-audit/owner-review-decisions.md)
 
 The [Step 03 experiment protocol](../03-design/design-experiment-plan.md) sets the comparison conditions and weights. The Step 05C prompt record provides the available summary.
 
