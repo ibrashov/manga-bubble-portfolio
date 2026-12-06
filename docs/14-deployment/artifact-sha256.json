@@ -1,23 +1,28 @@
 {
-  "release_tag": "v1.0.2",
+  "release_tag": "v1.0.3",
   "note": "Generated dist/ website payload only; server-side /htdocs/.htaccess is preserved separately on InfinityFree.",
-  "total_files": 57,
-  "total_bytes": 1335526,
+  "total_files": 60,
+  "total_bytes": 1395237,
   "files": [
+    {
+      "path": "apple-touch-icon.png",
+      "size_bytes": 36925,
+      "sha256": "df726b71eb9588b290d48fdb7595e8df42c09f5f863aa8bcef83507fd5ecabe2"
+    },
     {
       "path": "assets/bubble-drag.mjs",
       "size_bytes": 6734,
-      "sha256": "3c16d407456d7e237f6bca8b7021e8fd1ffb5db67466508929407e4cf1ea1bc0"
+      "sha256": "133b682bbdbfa63aa779e3fca276a3923790de50462d8ee38840cfec572d2a71"
     },
     {
       "path": "assets/bubble-motion.css",
-      "size_bytes": 1039,
-      "sha256": "7545972570df82de2f6a8ee2c94036841b54f46b096ff2bb5b7b157f98682ba2"
+      "size_bytes": 1710,
+      "sha256": "d2669b1508919566e807c68268d98a7c6866e7a4694ba8fc6d6b04135b055a88"
     },
     {
       "path": "assets/bubble-physics.mjs",
-      "size_bytes": 24606,
-      "sha256": "ef40f8e0d14c6588fa9f419ef8b3f83f51077adb7e8e32c5e769d2d74820ae80"
+      "size_bytes": 25007,
+      "sha256": "6ebb8909c8b75fb6b407b176c1aedf3bf922b8df9d0f27dedff22fcd2f203f72"
     },
     {
       "path": "assets/bubble-preview.css",
@@ -27,7 +32,7 @@
     {
       "path": "assets/bubble-preview.mjs",
       "size_bytes": 8646,
-      "sha256": "e4b68445c6d98aac48308540317e3cb2c07f76267cd3151b924ff34645fc4597"
+      "sha256": "dd2ebfe00b79febda062fa80159ddb1e3c9f8a5c2cdc5e769cf5538284673233"
     },
     {
       "path": "assets/bubble-simulation.mjs",
@@ -56,238 +61,248 @@
     },
     {
       "path": "assets/site.css",
-      "size_bytes": 16638,
-      "sha256": "3897e47333c8d26ca48558ee6657ccb173ccb9c32f53bc7b7f4328c8bfb64d68"
+      "size_bytes": 17286,
+      "sha256": "ec2b4be51fb450c3208c1890406665bce94185108ce4064b7eae865fc56be5c0"
     },
     {
       "path": "en/about/index.html",
-      "size_bytes": 8967,
-      "sha256": "7f5276827940a08bf4884d45fdb5a5e82ffe337cbc47402c6e47bea870d3578f"
+      "size_bytes": 9151,
+      "sha256": "145d166a0ca68b7c032040818eac2e1058eaf13ada627cb086c772129d266d82"
     },
     {
       "path": "en/achievements/index.html",
-      "size_bytes": 5796,
-      "sha256": "e1a925acf99e702834e3cfc4bd458e919349519865b25bea81ff2e8c8763d12f"
+      "size_bytes": 5980,
+      "sha256": "d4bd0b15e063c05f4ac86016ae743a6aed99bdf584a822693573a8a07a21589c"
     },
     {
       "path": "en/activities/index.html",
-      "size_bytes": 8673,
-      "sha256": "e4cc8e17a1fbb4f501006fcfbd42b4006d5a19531cd7385167b0e7f5b687e1c4"
+      "size_bytes": 8857,
+      "sha256": "ca7fd33d83c2dd3303754e0343cc9c7f7d8509b3be324056e8a4eeb3e1d74c8e"
     },
     {
       "path": "en/contact/index.html",
-      "size_bytes": 7268,
-      "sha256": "9a8a72a98173e363914bcef242ce62172e2e0f07e0e4780e71ca932c279d5396"
+      "size_bytes": 7452,
+      "sha256": "f196a72b9f498176cf1116e2cc6a6d313ed574352ba9fc24afc931774af39d8d"
     },
     {
       "path": "en/education/index.html",
-      "size_bytes": 7496,
-      "sha256": "3c884c01a816b3fb25bf0b0cf56e2f85bcd0cc8b55b91651633ec45603c3cca3"
+      "size_bytes": 7680,
+      "sha256": "41fff9b7b277418375fe669f26a47cfc0beb1620bb40c45449bc7cbcc6005045"
     },
     {
       "path": "en/future/index.html",
-      "size_bytes": 7128,
-      "sha256": "8e1b8323ca175fb7f18db21295ec503f2e41d86da21767f1e14af5cb8eb96dce"
+      "size_bytes": 7312,
+      "sha256": "188d9411fc1b0fd2cb2fc39da8283b71abe2a4d21f538aaf8af61ba6749131a0"
     },
     {
       "path": "en/index.html",
-      "size_bytes": 19166,
-      "sha256": "8d165e1a361ce5506aa07eeef4f9aad9d764707b7639f3d8aaab3a7aaa154b19"
+      "size_bytes": 19737,
+      "sha256": "e2d46059f5e4eebb58d3e9a0fda97c347d0d5a695f223154cc374a48dc7ba081"
     },
     {
       "path": "en/privacy/index.html",
-      "size_bytes": 7043,
-      "sha256": "849267d5ad74152ce5f81f3d17652241fc45dedb26b09ff72dae181668480b50"
+      "size_bytes": 7227,
+      "sha256": "253e70f92e38564acf3eeb91b4d99c8811c6e1d50d0075df57fad3be706c8cfc"
     },
     {
       "path": "en/projects/ai-clip-finder/index.html",
-      "size_bytes": 12837,
-      "sha256": "53a40db3d0fc8bdad71e727c3e8bf9210e70885d6121aca7064cd420549aa726"
+      "size_bytes": 13021,
+      "sha256": "5f91b08b1a65782a9e5def324adbef17b91a52c8f405a3a1117145464bda935c"
     },
     {
       "path": "en/projects/ai-video-production-pipeline/index.html",
-      "size_bytes": 14987,
-      "sha256": "1e9d79f6a5e149aefca2ec90b32c117d9cded3ed2b160f23d8e943c160becdfc"
+      "size_bytes": 15171,
+      "sha256": "8b209b9c8632e441419a779d6321734c8dd1b7f6c9ea21481039b92eb0aec82c"
     },
     {
       "path": "en/projects/deep-learning/index.html",
-      "size_bytes": 13079,
-      "sha256": "eca8efedf9ab8a355832d183f727a2625fe8e9b7156ce7a6db336588a789148b"
+      "size_bytes": 13263,
+      "sha256": "6db57465b64f1bb425a70e3c8678083399bba571bed01563072fb6e37f63fa6d"
     },
     {
       "path": "en/projects/free-ai/index.html",
-      "size_bytes": 13145,
-      "sha256": "4baa046297bd6f120d25a464fc994bcee9125a591a935220479a2d467ae88465"
+      "size_bytes": 13329,
+      "sha256": "31e51156c56b985047ebef56017a44636c4bad078ed6d697501ba828b8c104bc"
     },
     {
       "path": "en/projects/index.html",
-      "size_bytes": 11164,
-      "sha256": "fae6f0c57239c8b0d070a495d152ab9441cc70920343f54bf5405a4a3df26cba"
+      "size_bytes": 11348,
+      "sha256": "dec470e1b57bf79b7a382c928677dfcc5f4bd060f10f5207044fddfd64cdffa7"
     },
     {
       "path": "en/projects/unebil/index.html",
-      "size_bytes": 12531,
-      "sha256": "8af275d2d33b7ce123ac472d6aa403e30e8b393a3aa158da5653b45f44ae133b"
+      "size_bytes": 12715,
+      "sha256": "117fec6e1175a10097bbd83a421396cee96f5fdfbafd1971b75162d94e4c1563"
     },
     {
       "path": "en/skills/index.html",
-      "size_bytes": 9828,
-      "sha256": "d43b9a180f7e58d3427b32dae73e83dae0f46c357b6785f0279417864d9e1016"
+      "size_bytes": 10012,
+      "sha256": "e81bb64df262156c856bbe66325637b0f526a39178514156da64a7ea834eb631"
+    },
+    {
+      "path": "favicon.ico",
+      "size_bytes": 9601,
+      "sha256": "c4815525eef725e36eb816012b575d25f0a038a95ac2eb49665dcd33935fc0a1"
+    },
+    {
+      "path": "favicon.svg",
+      "size_bytes": 1764,
+      "sha256": "a9bd0c90086e81bcec4b08bd997c30141db2c7b36c4506ef4ee06ded41d14118"
     },
     {
       "path": "index.html",
-      "size_bytes": 408,
-      "sha256": "60bede826f28bfa8422f74332fc71d5bd3da0ed213397fe975f08ca873eaa6ac"
+      "size_bytes": 628,
+      "sha256": "08acd331bff3a5d2932b661286f9332fd4ef123babe56bf282480fb74fb0253b"
     },
     {
       "path": "kk/about/index.html",
-      "size_bytes": 10438,
-      "sha256": "6417cfdbcd2e58b745ce4218bf059e8401eed44f133824ba4cab101d20793fa2"
+      "size_bytes": 10622,
+      "sha256": "5517ac7b8e1396f67b5e64b1a04427ce158a650b313c5b8670eff49cd73ce2d7"
     },
     {
       "path": "kk/achievements/index.html",
-      "size_bytes": 6288,
-      "sha256": "21369b27854b6e84d671f086fc09c5aaa4809aa9308a565869e8c137bc95834d"
+      "size_bytes": 6472,
+      "sha256": "4207a72e79607bd01e2447fa98ebeda0e749577910c14cbf451e26227ada36ba"
     },
     {
       "path": "kk/activities/index.html",
-      "size_bytes": 9741,
-      "sha256": "cdef8c8e98241faa62e2ac025ac40e4b7e799924cfc35d3b220f42a9d9e0053b"
+      "size_bytes": 9925,
+      "sha256": "2ac8fcde6317e7b054945da0372e4105fc8be4299ad76d99d6898aed5b0a4788"
     },
     {
       "path": "kk/contact/index.html",
-      "size_bytes": 7897,
-      "sha256": "a6b27f28fa5bb00c808d142e6f5f63b94d37bd2430ffc7f8a40486471f90bc51"
+      "size_bytes": 8081,
+      "sha256": "3755784d824e437aba861d043ef82aa444b52d28c926e0c9eae51a0bea8a83eb"
     },
     {
       "path": "kk/education/index.html",
-      "size_bytes": 8933,
-      "sha256": "52c7424779a2497b66facd7027fbcb149268abb5f9d1e38abfc2baa7092ef023"
+      "size_bytes": 9117,
+      "sha256": "f67561c87fabb98b06341b43108609f14a0ffb0fc795e83e8848a3648bcd5409"
     },
     {
       "path": "kk/future/index.html",
-      "size_bytes": 8010,
-      "sha256": "4a83fc7a0463d7b1eff35ee6dfed9e219aa41132e98cbe423709a0f0a45128b8"
+      "size_bytes": 8194,
+      "sha256": "b8dcbf76c73519a09b37c679ee3c9d5c6802226a1862b1d979ced376319e1e62"
     },
     {
       "path": "kk/index.html",
-      "size_bytes": 20486,
-      "sha256": "8941e1723bfba07c592914c5e85562866dcee45085b00b224140d1462a352ad5"
+      "size_bytes": 21073,
+      "sha256": "bba8d32867e0f530a6023ce9f90df3e10627577ec6386465fce95f0e763b7a25"
     },
     {
       "path": "kk/privacy/index.html",
-      "size_bytes": 8426,
-      "sha256": "90f3f1815c1dde93e27b0afb378cb503036fbaf896d4c169d04af6fe5ea72833"
+      "size_bytes": 8610,
+      "sha256": "b5b1c09d3364b76603698723303c0f1697478ac031b0b8ec907509cdfe8dca7e"
     },
     {
       "path": "kk/projects/ai-clip-finder/index.html",
-      "size_bytes": 15629,
-      "sha256": "4624496870747c9d700698ee685d11763335a2339a06133b1dc8abb5eb1188a1"
+      "size_bytes": 15813,
+      "sha256": "5248c0e8d8bfe82908caa482b69aaec11f1b7082a1796e39d7eb402a00ba921b"
     },
     {
       "path": "kk/projects/ai-video-production-pipeline/index.html",
-      "size_bytes": 18118,
-      "sha256": "34924a0e84c3169f45d4f22be95ffb630b9163f54e8540d83bbca67033b12fb7"
+      "size_bytes": 18302,
+      "sha256": "2f3bcfceb3de2a66e5f19762a7fc7e4e8d225ca9d9258a45359326b199f1a771"
     },
     {
       "path": "kk/projects/deep-learning/index.html",
-      "size_bytes": 15389,
-      "sha256": "ca997f0d5d0636a9fbced75def00d05b5ac6c893f7b22ef0a010928f5b91e531"
+      "size_bytes": 15573,
+      "sha256": "67be02e2dcc4b494dc25ea3d4335f6859983b2b9fd4ec37ca6dae7ad07274071"
     },
     {
       "path": "kk/projects/free-ai/index.html",
-      "size_bytes": 15682,
-      "sha256": "8890bcfe13c312d149d46e1f9e1b72b9621deb40f119a5fd9182ca4390737655"
+      "size_bytes": 15866,
+      "sha256": "9580ece3b133d6f3b5b6b82f94a7d1d352ffb96e9d3bbae95c504288570a7368"
     },
     {
       "path": "kk/projects/index.html",
-      "size_bytes": 13056,
-      "sha256": "b8a938a37e1fd507a7b6d4d57e88b0a80f51ccd7e1c89d9edd9a1bd221868506"
+      "size_bytes": 13240,
+      "sha256": "7c6f2ed4a8c69e2623f289b9215b67f09da2cdf12ee3cdf40ec18148056a21bf"
     },
     {
       "path": "kk/projects/unebil/index.html",
-      "size_bytes": 15147,
-      "sha256": "ed82451f9693f1055a7f63ed55bf1640bf15a9691897d90ae9b16e2481b9a433"
+      "size_bytes": 15331,
+      "sha256": "46f8f146eb12dd5cd19920e06760941cbb6c622cdf0b148cf5e9798022e0ef40"
     },
     {
       "path": "kk/skills/index.html",
-      "size_bytes": 11869,
-      "sha256": "4a39187bf962b7c10d479294b075bf6cbce2d9631c35cc1e932f48aad57c3721"
+      "size_bytes": 12053,
+      "sha256": "a774f0b93c808ec6f1c584e92ae95c1430fee2dc6a6f8853cdcfede599815e85"
     },
     {
       "path": "ru/about/index.html",
-      "size_bytes": 10643,
-      "sha256": "2b40bbcabb2864f4fdacd5d9bb1dc1fa9e0dfde764738cf35a51fed02f95e4d7"
+      "size_bytes": 10827,
+      "sha256": "567cc6ea83d65bbd5933ba17b07582f54981d9915d5d81c9db454ff04b3cb027"
     },
     {
       "path": "ru/achievements/index.html",
-      "size_bytes": 6345,
-      "sha256": "b915605323614d56dc00101473822668bbc3b38dc6ba433ad1794a1cc06dfa5c"
+      "size_bytes": 6529,
+      "sha256": "12d2920b95b10829a926519a579e9b62bc142861ee3c312eeaee2a40990afa3f"
     },
     {
       "path": "ru/activities/index.html",
-      "size_bytes": 9791,
-      "sha256": "c40ec1b152a58d61d6cf7349090cc2d7f755641323f89132842d82dbcc5b571b"
+      "size_bytes": 9975,
+      "sha256": "340ff5bef57bdc54c883f5c7b61f537e46d099c5f4c786b06ffafd58c4aebcf8"
     },
     {
       "path": "ru/contact/index.html",
-      "size_bytes": 7949,
-      "sha256": "463fb3080a6c8913d4c64e252f1da15e565a509c49328814de5620adf5d5ed80"
+      "size_bytes": 8133,
+      "sha256": "c2ec45cac5eef9c3957e26bfbd76a5ab351a59e196f4046ea4075d8560a276c6"
     },
     {
       "path": "ru/education/index.html",
-      "size_bytes": 9165,
-      "sha256": "f377964333fca917b8217fae71cc4fd859b23f85f636affc406a92877d84e333"
+      "size_bytes": 9349,
+      "sha256": "627304b13edff70622d80d29bdbb6fccee405c790d6a23c56d6bc457bea8cb62"
     },
     {
       "path": "ru/future/index.html",
-      "size_bytes": 8139,
-      "sha256": "5e4df63dfa9f0f7374da4c761e201f42f088218793b5c8f6a9b9e3c4c9178633"
+      "size_bytes": 8323,
+      "sha256": "46599172579ee97e6918728b23902deaf35bcc34bae6294340312ec9a0830d40"
     },
     {
       "path": "ru/index.html",
-      "size_bytes": 20635,
-      "sha256": "781386d36e95cb86f584f8d3e1a7641e096c039174c8117f0904b7e0ba3b4e62"
+      "size_bytes": 21230,
+      "sha256": "bb336b8eabed3717f8a3f0134d2b316241e4d1c8451bc3e0f3f7c7a1a0c2f18b"
     },
     {
       "path": "ru/privacy/index.html",
-      "size_bytes": 8522,
-      "sha256": "3d227e46270069cc686f3f7cbe793a0056adb9429b969094976a9d05d177e3b5"
+      "size_bytes": 8706,
+      "sha256": "58780857c4a10ba0a979089268bb9138145621e91312e86e4b86a37e759f65af"
     },
     {
       "path": "ru/projects/ai-clip-finder/index.html",
-      "size_bytes": 15720,
-      "sha256": "a98269143b99f0c7601ba07360743b499c81971460a7f7b4803910ff95e19e45"
+      "size_bytes": 15904,
+      "sha256": "ed55af85a845d46d788c28e08cf30f4cbad43745c28776f0139f6bcee7e432a6"
     },
     {
       "path": "ru/projects/ai-video-production-pipeline/index.html",
-      "size_bytes": 18454,
-      "sha256": "1184c6a896eff860299d254adefbaf599352a2e0526aaa85ec65a0ccf6a26e36"
+      "size_bytes": 18638,
+      "sha256": "68296f9f55a3ff98c273d88b4204f40eca6fa28a00dd4b49251759620e5389ad"
     },
     {
       "path": "ru/projects/deep-learning/index.html",
-      "size_bytes": 15608,
-      "sha256": "914a6a8a7c5e95989e7997bdc67f9ece3effd2e78b185ce13baf3bba91c06521"
+      "size_bytes": 15792,
+      "sha256": "8be16df54a8afe8f794ea913beabbdb22401c2c116328dbf2b6cbed3cc690181"
     },
     {
       "path": "ru/projects/free-ai/index.html",
-      "size_bytes": 15868,
-      "sha256": "1d49f578edd20ce6389bb74c65f1b01ee3cfb9dd4d5564fa5bd0457b653d4b86"
+      "size_bytes": 16052,
+      "sha256": "532be8f44c36b0caaf8b70691ca0694cd1d2a03df7ab4370d4f99535628d0b08"
     },
     {
       "path": "ru/projects/index.html",
-      "size_bytes": 13363,
-      "sha256": "b0f0394e5e853bef6f3861062d0a92e0bd9434f84bb7e1b276389bfc385fc57f"
+      "size_bytes": 13547,
+      "sha256": "293780f0ce2d8ae9bf84258ea1824353dd2ef94f6d6707edb02379ce01a8565d"
     },
     {
       "path": "ru/projects/unebil/index.html",
-      "size_bytes": 15238,
-      "sha256": "4fc75ebbc65f12c811e52a29c8fbfa8b8fb90944fce2971a25fa4d2e2cd2dcc6"
+      "size_bytes": 15422,
+      "sha256": "9463aecb92982f7a464d738a91c8d745b1117e3c53b976be68370618db7ea8f1"
     },
     {
       "path": "ru/skills/index.html",
-      "size_bytes": 12065,
-      "sha256": "2c1577e7aa9fda5f49405034407ec5ff237d571ab417a2998fe777abe3805743"
+      "size_bytes": 12249,
+      "sha256": "90f324735c36601f253493128ff795f09e1e612c8d14576ef142e1ec1e4783d4"
     }
   ]
 }

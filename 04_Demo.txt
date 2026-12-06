@@ -18,13 +18,13 @@ Source repository:
 https://github.com/ibrashov/manga-bubble-portfolio
 
 Release tag:
-v1.0.2
+v1.0.3
 
 Final deployed source commit:
-5ad422bfa6023df44a47f68d1e15e9ad55b1c269
+e399520d149c56f01d16757c3f6b0029cb81b0d3
 
 Deployment date:
-2026-12-06 15:38 (UTC+5, Kazakhstan local time)
+2026-12-06 16:35 (UTC+5, Kazakhstan local time)
 
 Test credentials:
 Not required.
